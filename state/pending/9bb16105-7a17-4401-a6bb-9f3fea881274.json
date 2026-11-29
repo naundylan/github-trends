@@ -1,0 +1,28 @@
+{
+  "id": "9bb16105-7a17-4401-a6bb-9f3fea881274",
+  "repo": "wealthfolio/wealthfolio",
+  "url": "https://github.com/wealthfolio/wealthfolio",
+  "category": "Desktop App",
+  "summary": "Một ứng dụng tài chính cá nhân đẹp mắt, chạy trên macOS và được xây dựng với Tauri, tập trung vào tính riêng tư và hoạt động local-first, giúp theo dõi đầu tư, tài sản ròng, chi tiêu và mô phỏng tài chính.",
+  "usecases": [
+    "Quản lý tài chính cá nhân trên macOS mà không cần kết nối internet, đảm bảo dữ liệu riêng tư.",
+    "Theo dõi đầu tư và tính tài sản ròng với các mô phỏng tài chính tương tác.",
+    "Nhập liệu chi tiêu nhanh và xuất báo cáo tài chính cho mục đích cá nhân hoặc kế toán."
+  ],
+  "ideas": [
+    "Kết hợp với API ngân hàng để nhập giao dịch tự động vẫn giữ lưu trữ local.",
+    "Phát triển phiên bản đồng bộ nhẹ giữa nhiều thiết bị sử dụng công nghệ peer-to-peer.",
+    "Thêm tính năng phân tích xu hướng chi tiêu bằng dữ liệu lịch sử cục bộ."
+  ],
+  "stars": 9823,
+  "starsToday": 21,
+  "language": "Rust",
+  "topics": [
+    "macos-app",
+    "portfolio-tracker",
+    "tauri-app",
+    "self-hosted"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-11-29T01:46:53.208Z"
+}

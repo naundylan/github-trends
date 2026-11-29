@@ -1,0 +1,43 @@
+{
+  "id": "412d2c84-68e7-40bd-a2ab-e993458753c1",
+  "repo": "XiaoYouChR/Ghost-Downloader-3",
+  "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "category": "Desktop App",
+  "summary": "Ghost-Downloader-3 là một ứng dụng downloader đa nền tplatform viết bằng Python, tích hợp nhiều giao thức như HTTP/3, QUIC, BitTorrent, FTP và hỗ trợ liên kết magnet, cung cấp giao diện đồ họa hiện đại với PySide6/Qt và thiết kế Fluency.",
+  "usecases": [
+    "Tải nhanh các file lớn qua giao thức HTTP/3 và QUIC trên nhiều nền tảng.",
+    "Tải torrent và magnet links trực tiếp với giao diện đồ họa trên desktop.",
+    "Quản lý nhiều tác vụ download đồng thời với khả năng theo dõi tiến độ trực quan."
+  ],
+  "ideas": [
+    "Phát triển plugin cho trình duyệt web để tự bắt và tải video/links tự động.",
+    "Kết hợp với CLI headless mode để xây dựng hệ thống download tự động dựa trên lịch trình.",
+    "Tích hợp AI để dự đoán tốc độ download và tối ưu đường truyền theo thời gian thực."
+  ],
+  "stars": 20534,
+  "starsToday": 654,
+  "language": "Python",
+  "topics": [
+    "downloader",
+    "pyside6",
+    "python",
+    "qt",
+    "software",
+    "streaming",
+    "async",
+    "asyncio",
+    "cross-platform",
+    "pyqt",
+    "quic",
+    "http3",
+    "bittorent",
+    "fluent-design",
+    "ftp",
+    "react",
+    "magnet",
+    "download-manager",
+    "bt"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-11-29T01:46:53.208Z"
+}

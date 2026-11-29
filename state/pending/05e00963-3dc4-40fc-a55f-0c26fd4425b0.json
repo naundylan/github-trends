@@ -1,0 +1,30 @@
+{
+  "id": "05e00963-3dc4-40fc-a55f-0c26fd4425b0",
+  "repo": "SWE-agent/mini-swe-agent",
+  "url": "https://github.com/SWE-agent/mini-swe-agent",
+  "category": "AI Agent/Automation",
+  "summary": "mini-swe-agent là agent AI siêu nhẹ (chỉ 100 dòng code) có thể giải quyết các issue GitHub hoặc hỗ trợ tác vụ trên command line, đạt kết quả >74% trên SWE-bench verified mà không cần cấu hình khổng lồ.",
+  "usecases": [
+    "Tự động giải quyết và comment trên các issue GitHub liên quan đến bugs hoặc feature requests.",
+    "Giúp lập trình viên tự động hóa các tác vụ CLI lặp đi lặp lại như tạo file cấu hình hoặc deploy cơ bản.",
+    "Tích hợp trong quy trình CI/CD để tự động sửa lỗi và push commit."
+  ],
+  "ideas": [
+    "Tạo ra một 'AI pair programmer' chạy trên terminal để review code và sửa bug tự động.",
+    "Kết hợp với các repo khác để xây dựng hệ thống ticket tự động xử lý và đóng issue.",
+    "Sử dụng làm nền tảng để tạo các agent chuyên biệt cho ngôn ngữ lập trình hoặc framework cụ thể."
+  ],
+  "stars": 10163,
+  "starsToday": 23,
+  "language": "Python",
+  "topics": [
+    "agent",
+    "agentic-ai",
+    "agentic-ai-cli",
+    "ai",
+    "ai-agent",
+    "textual"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-11-29T01:46:53.208Z"
+}
