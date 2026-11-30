@@ -1,0 +1,30 @@
+{
+  "id": "dc42411c-d6b2-4edd-83ad-ce036131f8d8",
+  "repo": "opensandbox-group/OpenSandbox",
+  "url": "https://github.com/opensandbox-group/OpenSandbox",
+  "category": "AI Agent/Automation",
+  "summary": "OpenSandbox là runtime sandbox bảo mật, nhanh và mở rộng, viết bằng Go, cho phép AI agents chạy trong môi trường cô lập trên Kubernetes. Nó được thiết kế để cô lập và quản lý các tác vụ AI một cách hiệu quả.",
+  "usecases": [
+    "Chạy mô hình LLM trong môi trường cô lập để giảm rủi ro bảo mật",
+    "Tự động hoá triển khai và quản lý các agent AI trên cluster Kubernetes",
+    "Cô lập các experiment AI trong môi trường CI/CD để đảm bảo tính nhất quán"
+  ],
+  "ideas": [
+    "Kết hợp OpenSandbox với LangChain để tạo pipeline AI tự động và có thể mở rộng",
+    "Sử dụng OpenSandbox làm môi trường test cho các model mới trước khi triển khai production",
+    "Tích hợp OpenSandbox vào các hệ thống IoT để chạy inference tại edge với bảo mật cao"
+  ],
+  "stars": 18012,
+  "starsToday": 17,
+  "language": "Go",
+  "topics": [
+    "ai",
+    "ai-infra",
+    "kubernetes",
+    "sandbox",
+    "ai-agent",
+    "aaif"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-11-30T02:23:03.762Z"
+}
