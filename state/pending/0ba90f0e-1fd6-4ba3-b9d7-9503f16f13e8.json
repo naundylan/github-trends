@@ -1,0 +1,34 @@
+{
+  "id": "0ba90f0e-1fd6-4ba3-b9d7-9503f16f13e8",
+  "repo": "DietrichGebert/ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "category": "AI Agent/Automation",
+  "summary": "Ponytail giúp agent AI tư duy như lập trình viên senior lười nhất, áp dụng nguyên tắc YAGNI để tối ưu code bằng cách tránh viết code không cần thiết.",
+  "usecases": [
+    "Automating repetitive coding tasks while maintaining code minimalism",
+    "Assisting AI agents in deciding what NOT to implement",
+    "Integrating with LLM workflows to enforce lazy development principles"
+  ],
+  "ideas": [
+    "Combine with prompt engineering for self-refactoring codebases",
+    "Use as a rule set in IDE extensions for real-time YAGNI feedback",
+    "Create a \"lazy mode\" for CI pipelines that skips unnecessary feature flags"
+  ],
+  "stars": 202401,
+  "starsToday": 857,
+  "language": "JavaScript",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm",
+    "prompt-engineering",
+    "yagni"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-01T05:21:22.232Z"
+}

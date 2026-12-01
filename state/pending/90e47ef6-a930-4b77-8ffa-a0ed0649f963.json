@@ -1,0 +1,32 @@
+{
+  "id": "90e47ef6-a930-4b77-8ffa-a0ed0649f963",
+  "repo": "Imbad0202/academic-research-skills",
+  "url": "https://github.com/Imbad0202/academic-research-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Cung cấp bộ kỹ năng và luồng tự động hóa nghiên cứu học thuật sử dụng Claude Code, từ tìm tài liệu, viết bài, review cho đến finalize.",
+  "usecases": [
+    "Automating literature review and citation gathering for academic theses",
+    "Generating and iterating research drafts with AI-assisted prompt engineering",
+    "Facilitating rapid peer review cycles through structured feedback loops"
+  ],
+  "ideas": [
+    "Extending the pipeline to support multi-LLM comparison (Claude, GPT, etc.)",
+    "Building a CLI tool for researchers to trigger the research workflow",
+    "Integrating with reference management software for seamless document handling"
+  ],
+  "stars": 59163,
+  "starsToday": 127,
+  "language": "Python",
+  "topics": [
+    "academic-writing",
+    "ai-research",
+    "claude",
+    "claude-code",
+    "literature-review",
+    "peer-review",
+    "prompt-engineering",
+    "academic-pipeline"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-01T05:21:22.233Z"
+}

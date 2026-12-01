@@ -1,0 +1,23 @@
+{
+  "id": "558ade9d-cbfc-4b2c-8f9c-5ed1231bb65c",
+  "repo": "google-labs-code/stitch-skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Stitch-skills là thư viện kỹ năng agent AI tuân theo chuẩn open standard, tương thích với các công cụ coding agent như Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "usecases": [
+    "Extending coding agent capabilities with reusable skills for specific tasks",
+    "Enabling interoperability between different AI coding tools via open standard",
+    "Automating complex multi-step development workflows across agents"
+  ],
+  "ideas": [
+    "Build a marketplace of certified stitch skills for agent ecosystems",
+    "Create domain-specific skills (e.g., testing, debugging) for vertical integration",
+    "Develop a skill composition engine to chain multiple agents seamlessly"
+  ],
+  "stars": 14952,
+  "starsToday": 571,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-01T05:21:22.232Z"
+}
