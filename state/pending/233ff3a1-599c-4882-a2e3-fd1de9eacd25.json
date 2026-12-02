@@ -1,0 +1,44 @@
+{
+  "id": "233ff3a1-599c-4882-a2e3-fd1de9eacd25",
+  "repo": "Tencent/LoopForge",
+  "url": "https://github.com/Tencent/LoopForge",
+  "category": "AI Agent/Automation",
+  "summary": "LoopForge là một nền tảng tự-hosted cho việc điều phối các công cụ AI coding như CodeBuddy, Codex và Claude Code, cho phép tự động hóa quy trình phát triển phần mềm với các cổng phê duyệt con người và quy trình chạy trên địa phương.",
+  "usecases": [
+    "Tự động hóa code review và refactoring cho các dự án phát triển phần mềm lớn.",
+    "Điều phối nhiều LLM coding agents cùng lúc để tăng tốc độ viết code và giảm công sức thủ công.",
+    "Triển khai quy trình CI/CD tùy chỉnh với kiểm soát con người cho mã nhạy cảm hoặc doanh nghiệp."
+  ],
+  "ideas": [
+    "Kết hợp LoopForge với hệ thống quản lý ticket để tự động xử lý issues bằng coding agents.",
+    "Tạo dashboard giám sát hiệu suất, chi phí và độ chính xác của các LLM agents khác nhau trong thời gian thực.",
+    "Cho phép team định nghĩa SOP (Tiêu chuẩn vận hành) để điều phối agents theo quy trình doanh nghiệp cụ thể."
+  ],
+  "stars": 6005,
+  "starsToday": 131,
+  "language": "Go",
+  "topics": [
+    "agent-orchestration",
+    "agentic-workflow",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "code-review",
+    "codebuddy",
+    "codex",
+    "coding-agents",
+    "cursor",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "sdlc",
+    "self-hosted",
+    "sop",
+    "workflow-automation",
+    "workflow-engine",
+    "human-on-the-loop"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-02T00:48:48.517Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "a47110a6-54e7-4b0b-ae85-e18c11bea83b",
+  "repo": "oxc-project/tsrs",
+  "url": "https://github.com/oxc-project/tsrs",
+  "category": "Developer Tool",
+  "summary": "tsrs là phiên bản viết bằng Rust của trình kiểm tra kiểu TypeScript 7, cung cấp một cơ sở hạ tầng kiểm tra kiểu nhanh và hiện đại cho các công cụ phát triển.",
+  "usecases": [
+    "Tích hợp vào các trình soạn thảo code và IDE để kiểm tra kiểu trong thời gian thực cho các dự án TypeScript.",
+    "Dùng làm nền tảng cho các công cụ tối ưu hóa và sửa lỗi kiểu tự động trong quy trình phát triển.",
+    "Cho phép nghiên cứu và tùy chỉnh hành vi kiểm tra kiểu mà không phụ thuộc vào implement TypeScript gốc."
+  ],
+  "ideas": [
+    "Kết hợp tsrs với hệ thống plugin để cung cấp các thông báo sửa chữa tự động nâng cao và giải thích lỗi.",
+    "Phát triển một chế độ 'type debugging' hiển thị đường dẫn logic và phạm vi cho các lỗi kiểu phức tạp.",
+    "Sử dụng tsrs làm engine kiểm tra kiểu cho các ngôn ngữ mới hoặc dialect dựa trên TypeScript."
+  ],
+  "stars": 3512,
+  "starsToday": 19,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-02T00:48:48.517Z"
+}
