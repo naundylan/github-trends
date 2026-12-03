@@ -1,0 +1,44 @@
+{
+  "id": "ad6ea6f2-cd1e-4124-9f23-fce4f95b0945",
+  "repo": "appwrite/appwrite",
+  "url": "https://github.com/appwrite/appwrite",
+  "category": "Serverless",
+  "summary": "Appwrite là một nền tảng backend mã nguồn mở đầy đủ, cung cấp Auth, Databases, Storage, Functions, Messaging, Hosting và Realtime, hoạt động như một Firebase tự hosting, giúp developers xây dựng ứng dụng nhanh chóng mà không cần quản lý infrastructure.",
+  "usecases": [
+    "Xây dựng ứng dụng mobile (iOS/Android) và web với backend tích hợp auth, database và storage ngay lập tức.",
+    "Triển khai serverless functions để xử lý logic backend mà không cần server, hỗ trợ nhiều ngôn ngữ và SDK.",
+    "Tự hosting ứng dụng web với realtime database và WAF bảo mật cho doanh nghiệp hoặc dự án cá nhân."
+  ],
+  "ideas": [
+    "Kết hợp Appwrite với các framework frontend như Next.js hoặc Flutter để tạo một full-stack app có backend đồng bộ và authentication tự động.",
+    "Sử dụng Appwrite Functions để xây dựng các bot tự động hoặc tích hợp với các dịch vụ bên ngoài (như Telegram, Slack) thông qua webhooks.",
+    "Triển khai một platform học tập online nơi người dùng có thể lưu trữ tài liệu, điểm số và tương tác realtime sử dụng Auth và Database của Appwrite."
+  ],
+  "stars": 58780,
+  "starsToday": 49,
+  "language": "TypeScript",
+  "topics": [
+    "appwrite",
+    "docker",
+    "backend-as-a-service",
+    "javascript",
+    "flutter",
+    "backend",
+    "firebase",
+    "self-hosted",
+    "selfhosted",
+    "android",
+    "ios",
+    "swift",
+    "web",
+    "nextjs",
+    "react",
+    "reactnative",
+    "react-native",
+    "hosting",
+    "supabase",
+    "firewall"
+  ],
+  "notePath": "notes/Serverless.md",
+  "createdAt": "2026-12-03T01:23:21.598Z"
+}
