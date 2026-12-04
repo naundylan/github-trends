@@ -1,0 +1,38 @@
+{
+  "id": "48089f5d-c0ef-4b5b-a918-84a14fdfdfe3",
+  "repo": "jiwoochris/artex-global",
+  "url": "https://github.com/jiwoochris/artex-global",
+  "category": "Security/Pentest",
+  "summary": "ARTEX Global là framework thử nghiệm xâm nhập tự động dựa trên LLM đa tác nhân, hỗ trợ đa ngôn ngữ (English, Korean, Chinese, Japanese), dùng cho mục đích bảo vệ an ninh và phát hiện xâm nhập được ủy quyền.",
+  "usecases": [
+    "Automated security testing and vulnerability discovery in controlled environments.",
+    "Blue team training and detection rule generation for threat monitoring.",
+    "Multilingual security reporting and analysis for international teams."
+  ],
+  "ideas": [
+    "Integrate with SIEM platforms for real-time threat detection and alert enrichment.",
+    "Develop custom plugins for specific industry compliance checks (e.g., PCI-DSS, HIPAA).",
+    "Combine with honeypot systems to autonomously analyze attacker behavior patterns."
+  ],
+  "stars": 5843,
+  "starsToday": 135,
+  "language": "Go",
+  "topics": [
+    "ai-agent",
+    "autonomous-agents",
+    "blue-team",
+    "cybersecurity",
+    "detection-engineering",
+    "i18n",
+    "korean",
+    "llm",
+    "penetration-testing",
+    "security",
+    "security-research",
+    "security-tools",
+    "sigma-rules",
+    "threat-detection"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-04T03:46:59.845Z"
+}

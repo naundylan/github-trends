@@ -1,0 +1,37 @@
+{
+  "id": "ea6836d1-6bc7-4288-bdab-4cbe5b713fca",
+  "repo": "rtk-ai/rtk",
+  "url": "https://github.com/rtk-ai/rtk",
+  "category": "Developer Tool",
+  "summary": "Giảm tiêu thụ token LLM 60-90% cho các lệnh phát triển thông qua proxy CLI, đóng gói thành binary đơn lẻ Rust không phụ thuộc.",
+  "usecases": [
+    "Optimizing token usage in daily developer workflows with LLM assistants.",
+    "Reducing API costs for teams using Claude, GPT, or other LLM tools via command line.",
+    "Enabling offline/low-bandwidth development workflows by minimizing data sent to LLMs."
+  ],
+  "ideas": [
+    "Integrate with VS Code extension for real-time token optimization suggestions.",
+    "Combine with AI coding agents to automatically pre-process prompts before sending to LLMs.",
+    "Extend to support multiple LLM providers with provider-specific token optimization rules."
+  ],
+  "stars": 88728,
+  "starsToday": 140,
+  "language": "Rust",
+  "topics": [
+    "agentic-coding",
+    "ai-coding",
+    "anthropic",
+    "claude-code",
+    "cli",
+    "command-line-tool",
+    "cost-reduction",
+    "developer-tools",
+    "llm",
+    "open-source",
+    "productivity",
+    "rust",
+    "token-optimization"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-04T03:46:59.845Z"
+}
