@@ -1,0 +1,32 @@
+{
+  "id": "f9112852-0f48-4496-972e-7ae1827a2468",
+  "repo": "margelo/nitro-ui",
+  "url": "https://github.com/margelo/nitro-ui",
+  "category": "Mobile (iOS/Android)",
+  "summary": "Nitro-ui là framework cho phép xây dựng ứng dụng native iOS và Android sử dụng React và TypeScript, kết hợp hiệu năng native với tính năng web.",
+  "usecases": [
+    "Phát triển ứng dụng thương mại điện tử native cho cả hai nền tảng từ một codebase duy nhất.",
+    "Tạo prototype app nhanh mà không cần học Swift hoặc Kotlin ban đầu.",
+    "Chia sẻ logic giữa web và mobile, giảm thiểu code trùng lặp."
+  ],
+  "ideas": [
+    "Kết hợp với Capacitor để truy cập các native APIs chưa được hỗ trợ sẵn trong Nitro.",
+    "Xây dựng plugin tự động chuyển đổi UI web thành native components tùy nền tảng.",
+    "Sử dụng cho các dự án IoT cần giao diện mobile cross-platform với logic phức tạp."
+  ],
+  "stars": 1604,
+  "starsToday": 120,
+  "language": "TypeScript",
+  "topics": [
+    "android",
+    "ios",
+    "mobile",
+    "native",
+    "nitro",
+    "react",
+    "ui",
+    "web"
+  ],
+  "notePath": "notes/Mobile-iOS-Android.md",
+  "createdAt": "2026-12-04T22:18:31.823Z"
+}

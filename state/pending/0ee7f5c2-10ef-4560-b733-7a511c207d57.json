@@ -1,0 +1,40 @@
+{
+  "id": "0ee7f5c2-10ef-4560-b733-7a511c207d57",
+  "repo": "e2e-inc/e2e",
+  "url": "https://github.com/e2e-inc/e2e",
+  "category": "Testing/QA",
+  "summary": "Khung thử nghiệm e2e hiện đại cho ứng dụng web và mobile, hỗ trợ tự động hóa và kiểm thử AI.",
+  "usecases": [
+    "Tự động hóa kiểm thử giao diện web trên nhiều trình duyệt",
+    "Kiểm thử cross-platform cho ứng dụng mobile",
+    "Sinh test case tự động bằng AI cho quy trình QA"
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để kiểm tự động trên mỗi pull request",
+    "Phát triển plugin phân tích lỗi trực quan từ kết quả test",
+    "Mở rộng hỗ trợ cho các framework game hoặc desktop app testing"
+  ],
+  "stars": 14760,
+  "starsToday": 96,
+  "language": "TypeScript",
+  "topics": [
+    "e2e",
+    "e2e-testing",
+    "end-to-end-testing",
+    "mobile",
+    "mobile-testing",
+    "playwright",
+    "web",
+    "ai-testing",
+    "automation-testing",
+    "qa",
+    "test-automation",
+    "testing",
+    "testing-framework",
+    "testing-tools",
+    "ui-testing",
+    "agentic-testing"
+  ],
+  "notePath": "notes/Testing-QA.md",
+  "createdAt": "2026-12-04T22:18:31.824Z"
+}

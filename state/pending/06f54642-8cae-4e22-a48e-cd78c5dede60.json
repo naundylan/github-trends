@@ -1,0 +1,28 @@
+{
+  "id": "06f54642-8cae-4e22-a48e-cd78c5dede60",
+  "repo": "likec4/likec4",
+  "url": "https://github.com/likec4/likec4",
+  "category": "Developer Tool",
+  "summary": "Likec4 trực quan hóa và đồng bộ tự động các sơ đồ kiến trúc phần mềm từ code, giúp team luôn theo dõi trạng thái thiết kế cập nhật theo thời gian thực.",
+  "usecases": [
+    "Phân tích và trực quan hóa hệ thống legacy để lên kế hoạch tái cấu trúc",
+    "Hỗ trợ review kiến trúc trong code review cho dự án microservices",
+    "Giúp new developer nhanh chóng hiểu cấu trúc hệ thống mà không đọc nhiều code"
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD tự động cập nhật diagram mỗi khi merge pull request",
+    "Phát triển tính năng so sánh architecture giữa các branch theo dạng đồ thị",
+    "Sử dụng dữ liệu diagram để tự động tạo tài liệu thiết kế hệ thống"
+  ],
+  "stars": 6439,
+  "starsToday": 112,
+  "language": "TypeScript",
+  "topics": [
+    "architecture",
+    "architecture-as-code",
+    "c4",
+    "diagrams"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-04T22:18:31.823Z"
+}

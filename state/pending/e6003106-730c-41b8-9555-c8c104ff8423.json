@@ -1,0 +1,37 @@
+{
+  "id": "e6003106-730c-41b8-9555-c8c104ff8423",
+  "repo": "flyhero/antumi",
+  "url": "https://github.com/flyhero/antumi",
+  "category": "Developer Tool",
+  "summary": "Antumi là ứng dụng desktop cho công tác phối hợp nhiều agent AI viết code như Claude Code, Codex, Cursor, hỗ trợ theo dõi quota và chạy tác vụ song song.",
+  "usecases": [
+    "Quản lý và phối hợp nhiều agent AI cho cùng một dự án code, tăng hiệu suất phát triển phần mềm.",
+    "Giám sát sử dụng quota API và tự động tiếp tục làm việc khi vượt qua giới hạn, tránh gián đoạn công việc.",
+    "Chạy song song các tác vụ code độc lập để tận dụng tối đa tài nguyên và thời gian."
+  ],
+  "ideas": [
+    "Tích hợp hệ thống thanh toán tự động để nạp quota trực tiếp trong ứng dụng mà không cần thoát.",
+    "Phát triển plugin cho IDE phổ biến để đồng bộ trạng thái agent giữa desktop và môi trường code.",
+    "Tạo chế độ 'agent delegate' phân phối tác vụ code dựa trên kỹ năng và khả năng của từng agent."
+  ],
+  "stars": 888,
+  "starsToday": 190,
+  "language": "TypeScript",
+  "topics": [
+    "acp",
+    "agent-orchestration",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-assistant",
+    "cursor",
+    "desktop-app",
+    "developer-tools",
+    "electron",
+    "git-worktree",
+    "mcp",
+    "multi-agent"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-04T22:18:31.823Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "9e9a09e3-79c6-400b-8fc8-a87e1ffd98d9",
+  "repo": "pmndrs/react-three-rapier",
+  "url": "https://github.com/pmndrs/react-three-rapier",
+  "category": "Game Dev",
+  "summary": "Kết hợp động cơ vật lý Rapier với React Three Fiber để thực hiện tính năng vật lý 3D trong ứng dụng React.",
+  "usecases": [
+    "Tạo các cảnh 3D tương tác có vật lý thực tế cho web game",
+    "Phát triển cơ chế chuyển động và va chạm cho nhân vật trong React",
+    "Prototype tương tác vật lý cho sản phẩm hoặc kiến trúc 3D"
+  ],
+  "ideas": [
+    "Xây dựng sandbox vật lý tương tác để giáo dục hoặc demo hiệu ứng",
+    "Kết hợp với animation Three.js tạo hiệu ứng động vật lý đẹp mắt",
+    "Phát triển game physics puzzle đơn giản chạy hoàn toàn trên web React"
+  ],
+  "stars": 2009,
+  "starsToday": 76,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Game-Dev.md",
+  "createdAt": "2026-12-04T22:18:31.824Z"
+}

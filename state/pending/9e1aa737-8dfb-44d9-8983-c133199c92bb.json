@@ -1,0 +1,29 @@
+{
+  "id": "9e1aa737-8dfb-44d9-8983-c133199c92bb",
+  "repo": "ManimCommunity/manim",
+  "url": "https://github.com/ManimCommunity/manim",
+  "category": "Developer Tool",
+  "summary": "Manim là một framework Python mã nguồn mở cho phép tạo các hoạt hình toán học động, thường dùng trong giáo dục và nghiên cứu để trực quan hóa các khái niệm phức tạp.",
+  "usecases": [
+    "Tạo hoạt hình minh họa cho các khái niệm vi phân và đại số trong bài giảng trực tuyến.",
+    "Sinh động các biểu đồ toán học cho sách giáo khoa điện tử và nghiên cứu khoa học.",
+    "Tự động hóa tạo video giải thích toán học cho kênh YouTube hoặc nền tảng e-learning."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tự động sinh hoạt hình giải bài toán từ câu lệnh văn bản.",
+    "Phát triển plugin cho VS Code để preview hoạt hình trực tiếp trong editor.",
+    "Sử dụng Manim tạo nội dung tương tác cho các ứng dụng AR/Vật lý học mô phỏng."
+  ],
+  "stars": 43455,
+  "starsToday": 104,
+  "language": "Python",
+  "topics": [
+    "math",
+    "python",
+    "manim",
+    "animations",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-04T22:18:31.823Z"
+}

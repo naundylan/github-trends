@@ -1,0 +1,30 @@
+{
+  "id": "dd4bb765-ed18-4070-8296-1f0139b239bc",
+  "repo": "Hao0321/Editkin",
+  "url": "https://github.com/Hao0321/Editkin",
+  "category": "Desktop App",
+  "summary": "Editkin là video editor local-first nguồn mở với timeline có thể sửa đổi và lệnh AI có cấu trúc, cho phép tự động hóa chỉnh video trên máy tính cá nhân.",
+  "usecases": [
+    "Tự động hóa tác vụ chỉnh sửa video cho nội dung creator bằng lệnh AI",
+    "Sản xuất video doanh nghiệp với timeline tùy chỉnh và tự động hóa trên desktop",
+    "Xây dựng quy trình editing an toàn dữ liệu không gửi lên đám mây do tính local-first"
+  ],
+  "ideas": [
+    "Kết hợp nhận dạng giọng nói tạo caption tự động cùng chỉnh sửa video",
+    "Phát triển plugin cho DAW để đồng bộ audio-video editing",
+    "Xây dựng dashboard quản lý dự án video cho teams dùng Editkin làm engine core"
+  ],
+  "stars": 731,
+  "starsToday": 116,
+  "language": "TypeScript",
+  "topics": [
+    "ai-video-editing",
+    "local-first",
+    "open-source",
+    "tauri",
+    "typescript",
+    "video-editor"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-04T22:18:31.823Z"
+}

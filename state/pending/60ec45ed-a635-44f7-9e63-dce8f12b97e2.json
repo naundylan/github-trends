@@ -1,0 +1,44 @@
+{
+  "id": "60ec45ed-a635-44f7-9e63-dce8f12b97e2",
+  "repo": "Infisical/infisical",
+  "url": "https://github.com/Infisical/infisical",
+  "category": "Security/Pentest",
+  "summary": "Infisical là nền tảng mã nguồn mở quản lý bí mật, chứng chỉ và quyền truy cập an toàn, hỗ trợ tích hợp với Kubernetes, DevSecOps và AI Agents để bảo mật môi trường phát triển.",
+  "usecases": [
+    "Quản lý biến môi trường an toàn cho ứng dụng web và containerized deployment trên Kubernetes.",
+    "Tích hợp với pipeline CI/CD để tự động xoay vòng bí mật và truy cập có quyền hạn (privileged-access-management).",
+    "Cung cấp giải pháp bí mật cho AI Agents truy cập tài nguyên và dịch vụ an toàn trong môi trường DevSecOps."
+  ],
+  "ideas": [
+    "Triển khai 'secret-less' development cho AI Agents bằng cách tự động cung cấp credentials cần thiết thông qua PKI.",
+    "Mở rộng Infisical để quản lý khóa mã hóa cho các thiết bị IoT tại edge.",
+    "Tạo dashboard thống nhất cho việc theo dõi và audit truy cập bí mật across nhiều cluster Kubernetes."
+  ],
+  "stars": 31301,
+  "starsToday": 102,
+  "language": "TypeScript",
+  "topics": [
+    "environment-variables",
+    "secret-management",
+    "secrets",
+    "security",
+    "open-source",
+    "secret-manager",
+    "postgres",
+    "security-tools",
+    "certificate-management",
+    "private-ca",
+    "pki",
+    "acme",
+    "secrets-management",
+    "vault",
+    "agents",
+    "pam",
+    "devsecops",
+    "ai-agents",
+    "kubernetes",
+    "privileged-access-management"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-04T22:18:31.823Z"
+}

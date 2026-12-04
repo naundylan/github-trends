@@ -1,0 +1,32 @@
+{
+  "id": "010d1678-4668-479f-ba6e-cdf9e277bc25",
+  "repo": "ravindu644/Droidspaces-OSS",
+  "url": "https://github.com/ravindu644/Droidspaces-OSS",
+  "category": "Operating System/Kernel",
+  "summary": "Droidspaces-OSS là container runtime nhẹ cho Android và Linux, cho phép chạy toàn bộ phân phối Linux native trên Android với gần như không có chi phí hiệu suất.",
+  "usecases": [
+    "Chạy Ubuntu hoặc Debian trực tiếp trên Android mà không cần cài đặt dual-boot.",
+    "Cung cấp môi trường 격離ted để test kernel modules và hệ thống files an toàn.",
+    "Hỗ trợ ứng dụng cần 격離ted cao trên mobile mà không dùng Docker truyền thống."
+  ],
+  "ideas": [
+    "Tích hợp với KernelSU để cấp container quyền root cho các tính năng nâng cao.",
+    "Phát triển giao diện quản lý container trực tiếp trên Android cho developer.",
+    "Áp dụng cho edge computing, chạy service nhẹ trên thiết bị client."
+  ],
+  "stars": 3047,
+  "starsToday": 134,
+  "language": "Kotlin",
+  "topics": [
+    "android",
+    "containerization",
+    "docker",
+    "kernelsu",
+    "lxc",
+    "namespaces",
+    "rooting",
+    "droidspaces"
+  ],
+  "notePath": "notes/Operating-System-Kernel.md",
+  "createdAt": "2026-12-04T22:18:31.823Z"
+}

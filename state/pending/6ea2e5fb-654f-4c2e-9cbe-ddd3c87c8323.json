@@ -1,0 +1,38 @@
+{
+  "id": "6ea2e5fb-654f-4c2e-9cbe-ddd3c87c8323",
+  "repo": "jiwoochris/artex-global",
+  "url": "https://github.com/jiwoochris/artex-global",
+  "category": "AI Agent/Automation",
+  "summary": "ARTEX Global là khung công tác tự động hóa kiểm thử xâm nhập (penetration testing) dựa trên nhiều agent LLM, hỗ trợ đa ngôn ngữ English, Korean, Chinese, Spanish, Japanese, dành cho mục đích bảo vệ và phát hiện an ninh.",
+  "usecases": [
+    "Tự động hóa kiểm tra xâm nhập cho mục đích đánh giá lỗ hổng an ninh và bảo vệ hệ thống.",
+    "Phát triển khả năng phát hiện mối đe dọa (threat detection) và phân tích kỹ thuật detection engineering.",
+    "Nghiên cứu an ninh mạng sử dụng đa dạng mô hình LLM và tự động hóa quy trình kiểm thử bảo mật."
+  ],
+  "ideas": [
+    "Kết hợp với các hệ thống SIEM/SOAR để tự động phản ứng với các mối đe dọa được phát hiện bởi ARTEX.",
+    "Phát triển chế độ 'chân áo trắng' cho doanh nghiệp kiểm tra an ninh nội bộ tuân thủ quy định.",
+    "Tạo giao diện trực quan hóa kết quả kiểm thử xâm nhập theo thời gian thực để theo dõi bảo mật."
+  ],
+  "stars": 5954,
+  "starsToday": 203,
+  "language": "Go",
+  "topics": [
+    "ai-agent",
+    "autonomous-agents",
+    "blue-team",
+    "cybersecurity",
+    "detection-engineering",
+    "i18n",
+    "korean",
+    "llm",
+    "penetration-testing",
+    "security",
+    "security-research",
+    "security-tools",
+    "sigma-rules",
+    "threat-detection"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-04T22:18:31.823Z"
+}
