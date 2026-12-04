@@ -1,0 +1,23 @@
+{
+  "id": "20ad26d1-b196-4f47-9749-0e3d5b7be781",
+  "repo": "meta/astryx",
+  "url": "https://github.com/meta/astryx",
+  "category": "UI/Component Library",
+  "summary": "Hệ thống thiết kế mã nguồn mở (design system) linh hoạt và sẵn sàng cho agent, giúp duy trì tính nhất quán giao diện và dễ dàng tùy chỉnh cho các dự án phần mềm.",
+  "usecases": [
+    "Duy trì hệ thống design system thống nhất cho các dự án frontend lớn.",
+    "Tích hợp vào workflow tự động hóa (agent-ready) để tạo component tự động.",
+    "Chia sẻ và tái sử dụng component UI giữa nhiều team/project."
+  ],
+  "ideas": [
+    "Sử dụng làm base cho công cụ thiết kế AI-generated UI.",
+    "Tích hợp với các framework CSS như Tailwind để tự động sinh style.",
+    "Phát triển plugin cho Figma/Sketch để đồng bộ component tự động."
+  ],
+  "stars": 34873,
+  "starsToday": 269,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-04T14:12:04.241Z"
+}

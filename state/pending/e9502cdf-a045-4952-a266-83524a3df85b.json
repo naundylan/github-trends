@@ -1,0 +1,44 @@
+{
+  "id": "e9502cdf-a045-4952-a266-83524a3df85b",
+  "repo": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "category": "Developer Tool",
+  "summary": "Archify là công cụ developer tự động tạo diagram tương tác và bản phân hệ từ codebase hoặc ý tưởng, hỗ trợ 10 loại diagram và tích hợp với AI agents như Claude Code và Codex.",
+  "usecases": [
+    "Tự động sinh diagram kiến trúc hệ thống từ mã nguồn hiện có.",
+    "Giúp team hiểu nhanh cấu trúc hệ thống cho dự án legacy.",
+    "Tích hợp vào pipeline CI/CD để tạo tài liệu diagram tự động mỗi khi deploy."
+  ],
+  "ideas": [
+    "Kết hợp với Figma API để xuất diagram trực tiếp vào thiết kế giao diện.",
+    "Tạo plugin cho VS Code hiển thị diagram trực tiếp trong code editor.",
+    "Sử dụng để tạo video trình bày hệ thống architecture cho khách hàng hoặc sinh viên."
+  ],
+  "stars": 103251,
+  "starsToday": 441,
+  "language": "JavaScript",
+  "topics": [
+    "architecture-diagram",
+    "developer-tools",
+    "system-design",
+    "agent-skills",
+    "codex",
+    "opencode",
+    "deepseek-harness",
+    "dsh-plugin",
+    "coding-agents",
+    "diagrams",
+    "diagrams-as-code",
+    "software-architecture",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "flowchart",
+    "llm",
+    "mermaid",
+    "visualization",
+    "code-analysis"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-04T14:12:04.241Z"
+}

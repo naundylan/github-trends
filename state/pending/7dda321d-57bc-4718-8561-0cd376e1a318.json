@@ -1,0 +1,40 @@
+{
+  "id": "7dda321d-57bc-4718-8561-0cd376e1a318",
+  "repo": "WhiteTowerAI/ohmygame",
+  "url": "https://github.com/WhiteTowerAI/ohmygame",
+  "category": "Game Dev",
+  "summary": "Nền tảng mã nguồn mở tích hợp AI để tạo game, cho phép phát triển game hoàn toàn bằng AI với canvas và các công cụ tích hợp, phù hợp cho một người làm game độc lập.",
+  "usecases": [
+    "Phát triển game đơn-player nhanh chỉ với lệnh văn bản và AI.",
+    "Tạo assets và đồ họa cho game bằng AI trong quá trình phát triển.",
+    "Nghiên cứu và prototyping cơ chế game mới với AI generator."
+  ],
+  "ideas": [
+    "Kết hợp với voice AI để tạo game tương tác bằng giọng nói.",
+    "Tạo nền tự động cho game dựa trên câu chuyện người dùng nhập vào.",
+    "Phát triển game multiplayer nhỏ bằng cách kết hợp nhiều instance AI cùng làm việc."
+  ],
+  "stars": 5275,
+  "starsToday": 282,
+  "language": "TypeScript",
+  "topics": [
+    "ai-coding",
+    "ai-coding-agent",
+    "ai-game-design",
+    "ai-game-dev",
+    "ai-game-development",
+    "ai-image",
+    "ai-video",
+    "game-ai",
+    "game-assets",
+    "game-development",
+    "gamedev",
+    "open-game",
+    "pi-agent",
+    "canvas",
+    "pi-coding-agent-theme",
+    "open-google-playground"
+  ],
+  "notePath": "notes/Game-Dev.md",
+  "createdAt": "2026-12-04T14:12:04.241Z"
+}

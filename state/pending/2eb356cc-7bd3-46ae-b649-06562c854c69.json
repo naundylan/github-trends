@@ -1,0 +1,44 @@
+{
+  "id": "2eb356cc-7bd3-46ae-b649-06562c854c69",
+  "repo": "stablyai/orca",
+  "url": "https://github.com/stablyai/orca",
+  "category": "AI Agent/Automation",
+  "summary": "Orca là nền tảng điều phối cho phép chạy bộ đội bot AI với bản quyền riêng, hỗ trợ trên desktop, mobile và runtime từ xa, phù hợp cho tự động hóa và phát triển code bằng AI.",
+  "usecases": [
+    "Tự động hóa quy trình phát triển code với nhiều model AI như Claude, Codex, Grok.",
+    "Triển khai và quản lý agent AI trên nhiều thiết bị và môi trường remote.",
+    "Tạo ra các swarm bot cho các tác vụ phức tạp như research, testing hoặc deployment."
+  ],
+  "ideas": [
+    "Kết hợp Orca với CI/CD để tự động test và deploy code qua các agent AI.",
+    "Tạo ra một AI workforce cá nhân chạy trên các thiết bị di động hoặc máy chủ riêng.",
+    "Phát triển plugin cho terminal/code editor để điều khiển Orca agents trực tiếp từ môi trường làm việc hàng ngày."
+  ],
+  "stars": 155797,
+  "starsToday": 2417,
+  "language": "TypeScript",
+  "topics": [
+    "claude-code",
+    "codex",
+    "ghostty",
+    "terminal",
+    "opencode",
+    "orchestration",
+    "worktrees",
+    "pi",
+    "mobile-app",
+    "agent-ide",
+    "ai-agents",
+    "yc-backed",
+    "automation",
+    "bot",
+    "grok-bot",
+    "hermes-agent",
+    "muse",
+    "openclaw",
+    "runtime",
+    "swarm"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-04T14:12:04.241Z"
+}

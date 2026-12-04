@@ -1,0 +1,34 @@
+{
+  "id": "3d3702ce-1c4b-4549-b26b-83a4db3c2c78",
+  "repo": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "category": "UI/Component Library",
+  "summary": "Tiêu chuẩn mở cho Generative UI, cho phép tạo giao diện người dùng qua AI và LLM.",
+  "usecases": [
+    "Tự động tạo giao diện UI từ prompt hoặc thiết kế",
+    "Kết hợp với React/TypeScript để sinh component động",
+    "Cho phép designers mô tả UI và thu được code sẵn sàng sử dụng"
+  ],
+  "ideas": [
+    "Xây dựng công cụ chuyển đổi design Figma sang code Generative UI",
+    "Tích hợp với các framework CSS như Tailwind để tùy chỉnh tự động",
+    "Phát triển mẫu theme đa nền tảng dựa trên tiêu chuẩn OpenUI"
+  ],
+  "stars": 16808,
+  "starsToday": 222,
+  "language": "TypeScript",
+  "topics": [
+    "agents",
+    "generative-ui",
+    "ai",
+    "agent",
+    "javascript",
+    "llm",
+    "ag-ui",
+    "langchain",
+    "mastra",
+    "react"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-04T14:12:04.241Z"
+}

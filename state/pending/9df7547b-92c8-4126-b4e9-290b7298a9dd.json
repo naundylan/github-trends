@@ -1,0 +1,30 @@
+{
+  "id": "9df7547b-92c8-4126-b4e9-290b7298a9dd",
+  "repo": "addyosmani/agent-skills",
+  "url": "https://github.com/addyosmani/agent-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Một bộ kỹ năng kỹ thuật production-grade cho các AI coding agents, giúp các agent tự viết, sửa và quản lý mã nguồn.",
+  "usecases": [
+    "Tự động hóa việc viết code cho dự án lớn",
+    "Giúp AI coding agents tuân theo quy trình và best practices",
+    "Tích hợp với các tool như Claude Code, Cursor, Codex để mở rộng khả năng"
+  ],
+  "ideas": [
+    "Kết hợp với local LLMs để tạo ra một developer agent hoàn toàn offline",
+    "Phát triển plugin cho IDE để agentSkills hoạt động trực tiếp trong editor",
+    "Tạo dashboard theo dõi hiệu suất và chất lượng code do agent tạo ra"
+  ],
+  "stars": 122571,
+  "starsToday": 257,
+  "language": "JavaScript",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "cursor",
+    "skills",
+    "codex"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-04T14:12:04.241Z"
+}

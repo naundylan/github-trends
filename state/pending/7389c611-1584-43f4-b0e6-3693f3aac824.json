@@ -1,0 +1,23 @@
+{
+  "id": "7389c611-1584-43f4-b0e6-3693f3aac824",
+  "repo": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "category": "CLI Tool",
+  "summary": "Skills là tập hợp các kỹ năng và tiện ích cho kỹ sư từ thư mục .agents, tập trung vào các lệnh shell và công cụ dòng lệnh để提升 hiệu suất làm việc.",
+  "usecases": [
+    "Tích hợp vào workflow hàng ngày để thực hiện nhanh các tác vụ lặp đi lặp lại như file management, git ops, system monitoring.",
+    "Sử dụng làm reference hoặc library cho các script shell cá nhân và automation.",
+    "Phát triển nhanh các công cụ CLI cho các dự án engineer-specific mà không cần build từ đầu."
+  ],
+  "ideas": [
+    "Packaging skills này thành một package manager riêng để dễ dàng cài đặt và cập nhật trên nhiều máy.",
+    "Kết hợp với dotfiles management (như chezmoi, stow) để đồng bộ skills trên các môi trường khác nhau.",
+    "Mở rộng skills với các lệnh AI-assisted để generate code thông qua shell."
+  ],
+  "stars": 339059,
+  "starsToday": 743,
+  "language": "Shell",
+  "topics": [],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-04T14:12:04.241Z"
+}

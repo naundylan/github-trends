@@ -1,0 +1,28 @@
+{
+  "id": "189fd41f-0574-461d-87be-b2a8f7f95af1",
+  "repo": "dmtrKovalenko/fframes",
+  "url": "https://github.com/dmtrKovalenko/fframes",
+  "category": "Developer Tool",
+  "summary": "Framework Rust cho video rendering chương trình hóa với tốc độ cao, dùng để tạo động hình và video một cách tự động.",
+  "usecases": [
+    "Tạo video tự động cho báo cáo dữ liệu và dashboard",
+    "Render động hình cho ứng dụng web hoặc game trong pipeline CI",
+    "Xử lý frame video trong hệ thống AI agent để visualize kết quả"
+  ],
+  "ideas": [
+    "Kết hợp với Remotion để render server-side nhanh hơn so với JavaScript",
+    "Xây dựng API render video tùy chỉnh cho SaaS tạo clip ngắn",
+    "Sử dụng để generate video training data cho mô hình AI"
+  ],
+  "stars": 5022,
+  "starsToday": 552,
+  "language": "Rust",
+  "topics": [
+    "agentic-ai",
+    "motion-graphics",
+    "remotion",
+    "video"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-04T14:12:04.241Z"
+}
