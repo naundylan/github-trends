@@ -1,0 +1,23 @@
+{
+  "id": "26d7f6a5-e9d9-4a98-86cb-bcd79a3185b7",
+  "repo": "ankitects/anki",
+  "url": "https://github.com/ankitects/anki",
+  "category": "Desktop App",
+  "summary": "Anki là phần mềm flashcard lặp lại khoảng cách thông minh dùng để tối ưu ghi nhớ thông qua thuật toán spaced repetition, được viết bằng Rust và hỗ trợ nhiều nền tảng.",
+  "usecases": [
+    "Học từ vựng và kiến thức dài hạn thông qua spaced repetition",
+    "Dùng cho y học, luật hoặc kiến thức phức tạp cần ghi nhớ lâu dài",
+    "Đồng bộ hóa giữa các thiết bị để học tập linh hoạt"
+  ],
+  "ideas": [
+    "Kết hợp API cá nhân hóa lịch lặp lại dựa trên hiệu suất cá nhân",
+    "Tích hợp tạo flashcard tự động từ tài liệu PDF với hình ảnh/âm thanh",
+    "Xây dựng plugin hiển thị tiến độ học tập bằng biểu đồ thời gian thực"
+  ],
+  "stars": 33254,
+  "starsToday": 30,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-05T05:30:49.855Z"
+}

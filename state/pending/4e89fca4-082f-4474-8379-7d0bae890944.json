@@ -1,0 +1,23 @@
+{
+  "id": "4e89fca4-082f-4474-8379-7d0bae890944",
+  "repo": "andrewyng/openworker",
+  "url": "https://github.com/andrewyng/openworker",
+  "category": "Developer Tool",
+  "summary": "Một framework Python cho quản lý và thực thi các worker/background jobs trong ứng dụng.",
+  "usecases": [
+    "Xử lý tác vụ nền như gửi email, xử lý tệp lớn trong ứng dụng web.",
+    "Phân tán công việc giữa nhiều worker instances để tăng khả năng mở rộng.",
+    "Tích hợp với queue systems như Redis hoặc RabbitMQ cho xử lý bất đồng bộ."
+  ],
+  "ideas": [
+    "Tạo dashboard giám sát hiệu suất worker real-time.",
+    "Phát triển plugin cho các framework web phổ biến để trigger worker qua API.",
+    "Kết hợp với container orchestration (Kubernetes) để tự scale worker dựa trên tải."
+  ],
+  "stars": 20497,
+  "starsToday": 297,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-05T05:30:49.855Z"
+}

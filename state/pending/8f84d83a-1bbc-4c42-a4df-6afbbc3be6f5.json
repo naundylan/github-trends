@@ -1,0 +1,27 @@
+{
+  "id": "8f84d83a-1bbc-4c42-a4df-6afbbc3be6f5",
+  "repo": "bitcoin/bitcoin",
+  "url": "https://github.com/bitcoin/bitcoin",
+  "category": "Other",
+  "summary": "Bitcoin Core integration/staging tree",
+  "usecases": [
+    "Khám phá và đánh giá bitcoin/bitcoin cho các dự án phần mềm phù hợp.",
+    "Tham khảo cách dự án được tổ chức và triển khai."
+  ],
+  "ideas": [
+    "Kết hợp dự án này với các công cụ AI hoặc automation để xây dựng workflow mới.",
+    "Phân tích source code để tìm các thành phần có thể tái sử dụng trong dự án khác."
+  ],
+  "stars": 91091,
+  "starsToday": 49,
+  "language": "C++",
+  "topics": [
+    "bitcoin",
+    "c-plus-plus",
+    "p2p",
+    "cryptocurrency",
+    "cryptography"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-05T05:30:49.855Z"
+}

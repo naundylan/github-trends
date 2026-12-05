@@ -1,0 +1,26 @@
+{
+  "id": "8d364fec-2643-46c2-89e6-87059179b4fd",
+  "repo": "FiloSottile/age",
+  "url": "https://github.com/FiloSottile/age",
+  "category": "Cryptography",
+  "summary": "Công cụ mã hóa hiện đại và bảo mật viết bằng Go, cung cấp khóa rõ ràng nhỏ, không có tùy chọn cấu hình, và khả năng kết hợp theo phong cách UNIX cho cả tool và library.",
+  "usecases": [
+    "Mã hóa tệp tin nhạy cảm với quản lý khóa đơn giản trong cá nhân hoặc doanh nghiệp",
+    "Tích hợp vào quy trình DevOps để mã hóa/giải mã tài liệu tự động",
+    "Sử dụng như library Go trong ứng dụng cần mã hóa end-to-end với kích thước khóa tối thiểu"
+  ],
+  "ideas": [
+    "Tích hợp với hệ thống quản lý mật khẩu cho luồng làm việc mã hóa toàn diện",
+    "Phát triển wrapper cho các ngôn ngữ không phải Go",
+    "Tạo kịch bản tự động sao lưu mã hóa cho repository Git với chữ ký age"
+  ],
+  "stars": 24728,
+  "starsToday": 51,
+  "language": "Go",
+  "topics": [
+    "built-at-rc",
+    "age-encryption"
+  ],
+  "notePath": "notes/Cryptography.md",
+  "createdAt": "2026-12-05T05:30:49.855Z"
+}

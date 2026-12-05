@@ -1,0 +1,23 @@
+{
+  "id": "1e2fe5c7-d784-4388-9349-fdfb74138974",
+  "repo": "elder-plinius/OBLITERATUS",
+  "url": "https://github.com/elder-plinius/OBLITERATUS",
+  "category": "Security/Pentest",
+  "summary": "Công cụ Python nhằm mục đích phá vỡ các chuỗi hạn chế, cung cấp giải pháp trực tiếp để giải phóng constraint trong môi trường bảo mật hoặc phát triển phần mềm.",
+  "usecases": [
+    "Tự động hóa việc loại bỏ ràng buộc hệ thống trong nghiên cứu bảo mật",
+    "Phân tích và phá vỡ chuỗi phụ thuộc trong môi trường Python",
+    "Cung cấp giao diện dòng lệnh quản lý chuỗi cấu hình"
+  ],
+  "ideas": [
+    "Kết hợp với phân tích mã để tự động hóa việc làm sạch chuỗi phụ thuộc",
+    "Tạo plugin cho framework bảo mật quản lý chuỗi",
+    "Phát triển phiên bản tích hợp container để quản lý ràng buộc"
+  ],
+  "stars": 10087,
+  "starsToday": 57,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-05T05:30:49.855Z"
+}

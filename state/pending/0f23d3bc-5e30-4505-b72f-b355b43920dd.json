@@ -1,0 +1,36 @@
+{
+  "id": "0f23d3bc-5e30-4505-b72f-b355b43920dd",
+  "repo": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "category": "AI Agent/Automation",
+  "summary": "Decepticon là agent tự hành độc lập cho Red Team, sử dụng LLM và LangChain/LangGraph để thực hiện các tác vụ hacking, khai thác và kiểm tra xâm nhập tự động.",
+  "usecases": [
+    "Tự động hóa quy trình kiểm tra xâm nhập (pentest) theo kịch bản",
+    "Phát hiện và khai thác lỗ hổng trong môi trường mạng một cách tự động",
+    "Giúp Red Team mô phỏng các cuộc tấn công phức tạp để đánh giá an ninh mạng"
+  ],
+  "ideas": [
+    "Kết hợp với threat intelligence feeds để tự động điều chỉnh chiến thuật tấn công",
+    "Phát triển module báo cáo tự động sau mỗi cuộc tấn công",
+    "Sử dụng để tạo training scenarios an toàn cho nhân viên an ninh mạng"
+  ],
+  "stars": 7282,
+  "starsToday": 28,
+  "language": "Python",
+  "topics": [
+    "agent",
+    "ai",
+    "cybersecurity",
+    "hacking",
+    "langchain",
+    "langgraph",
+    "llm",
+    "generative-ai",
+    "pentesting",
+    "pentest",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-05T05:30:49.855Z"
+}
