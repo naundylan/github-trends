@@ -1,0 +1,38 @@
+{
+  "id": "0fdd2e88-a852-4c6e-ad70-7176f49b0bf2",
+  "repo": "ollama/ollama",
+  "url": "https://github.com/ollama/ollama",
+  "category": "AI/LLM",
+  "summary": "Ollama là công cụ chạy các mô hình ngôn ngữ lớn cục bộ trên máy tính, hỗ trợ nhiều mô hình như DeepSeek, Qwen, Gemma thông qua API và dòng lệnh đơn giản.",
+  "usecases": [
+    "Chạy mô hình AI cục bộ để xử lý dữ liệu nhạy cảm mà không cần gửi lên đám mây.",
+    "Tích hợp LLM vào ứng dụng qua API REST cục bộ để xây dựng chatbot hoặc trợ lý ảo.",
+    "Thử nghiệm và so sánh hiệu năng các mô hình ngôn ngữ khác nhau trên phần cứng cá nhân."
+  ],
+  "ideas": [
+    "Kết hợp Ollama với trình duyệt web để tạo trợ lý viết email AI chạy hoàn toàn cục bộ.",
+    "Xây dựng hệ thống phân tích mã nguồn tự động sử dụng Ollama làm engine suy luận cục bộ.",
+    "Kết hợp Ollama với thiết bị IoT để điều khiển nhà thông minh bằng ngôn ngữ tự nhiên."
+  ],
+  "stars": 189210,
+  "starsToday": 162,
+  "language": "Go",
+  "topics": [
+    "llama",
+    "llm",
+    "llms",
+    "go",
+    "golang",
+    "ollama",
+    "mistral",
+    "gemma",
+    "deepseek",
+    "qwen",
+    "gpt-oss",
+    "glm",
+    "minimax",
+    "muse"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-05T15:01:17.097Z"
+}

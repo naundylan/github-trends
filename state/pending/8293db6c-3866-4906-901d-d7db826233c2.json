@@ -1,0 +1,23 @@
+{
+  "id": "8293db6c-3866-4906-901d-d7db826233c2",
+  "repo": "Alishahryar1/free-claude-code",
+  "url": "https://github.com/Alishahryar1/free-claude-code",
+  "category": "AI/LLM",
+  "summary": "Cho phép truy cập Claude Code, Codex và các harness AI khác miễn phí (1.3B+ tokens) từ terminal, IDE, app hoặc trình duyệt với các phiên bản đa mô hình.",
+  "usecases": [
+    "Phát triển code nhanh chóng trên thiết bị di động hoặc terminal mà không cần trả phí.",
+    "Sử dụng nhiều mô hình AI cùng lúc (multi-model) để so sánh kết quả và tối ưu code.",
+    "Tích hợp vào workflow CI/CD để tự động sinh code hoặc test."
+  ],
+  "ideas": [
+    "Phát triển một browser extension sử dụng các harness này để hỗ trợ code trực tiếp trên web.",
+    "Tạo một hệ thống tự động hóa viết code kết hợp nhiều mô hình AI.",
+    "Sử dụng trong môi trường có hạn chế mạng hoặc chính sách ToS khắt khe (nhờ tính ToS friendly)."
+  ],
+  "stars": 76969,
+  "starsToday": 388,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-05T15:01:17.097Z"
+}

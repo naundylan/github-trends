@@ -1,0 +1,23 @@
+{
+  "id": "4d5f910b-4339-4228-af0f-032b997fe53b",
+  "repo": "karpathy/autoresearch",
+  "url": "https://github.com/karpathy/autoresearch",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ thống tự động chạy nghiên cứu và huấn luyện nanochat trên GPU đơn lẻ, tối ưu cho các experiment nhanh.",
+  "usecases": [
+    "Nghiên cứu viên nhanh prototyping các kiến thức mới mà không cần GPU lớn",
+    "Tự động hóa training cho các experiment liên tục trong dự án AI cá nhân",
+    "Giáo dục và demo cách huấn luyện model từ zero trên hardware tiêu dùng"
+  ],
+  "ideas": [
+    "Kết hợp quantization và LoRA để huấn luyện model dưới 1B parameter real-time",
+    "Tạo AI agent tự tìm dataset và tự huấn luyện model cho bài toán mới",
+    "Sử dụng trong nghiên cứu efficient training techniques như pruning, distillation tự động"
+  ],
+  "stars": 101341,
+  "starsToday": 246,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-05T15:01:17.097Z"
+}

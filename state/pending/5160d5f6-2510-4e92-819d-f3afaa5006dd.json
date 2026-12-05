@@ -1,0 +1,30 @@
+{
+  "id": "5160d5f6-2510-4e92-819d-f3afaa5006dd",
+  "repo": "ayghri/i-have-adhd",
+  "url": "https://github.com/ayghri/i-have-adhd",
+  "category": "Developer Tool",
+  "summary": "Plugin kỹ năng cho Claude Code hiển thị output theo định dạng ADHD-friendly, giúp giảm nhiễm thông tin và tập trung vào câu trả lời cốt lõi.",
+  "usecases": [
+    "Lập trình viên ADHD sử dụng Claude Code để nhận câu trả lời ngắn gọn, không gây phân tâm",
+    "Tăng tốc độ review code bằng cách loại bỏ các chi tiết không liên quan",
+    "Tích hợp vào quy trình làm việc hàng ngày để giảm fatigue mental"
+  ],
+  "ideas": [
+    "Kích hoạt tự động chế độ ADHD-friendly khi phát hiện lỗi attention trong code review",
+    "Tạo chế độ 'focus sprint' tóm tắt chỉ logic cốt lõi và kết quả chạy",
+    "Phát triển dashboard theo dõi mức độ tập trung dựa trên cấu hình output"
+  ],
+  "stars": 64544,
+  "starsToday": 338,
+  "language": "Python",
+  "topics": [
+    "adhd",
+    "claude-",
+    "claude-code-plugin",
+    "claude-skills",
+    "developer-tools",
+    "productivity"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-05T15:01:17.097Z"
+}

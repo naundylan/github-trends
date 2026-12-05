@@ -1,0 +1,23 @@
+{
+  "id": "5fb489c7-fcfd-48ce-bf80-d9f6a9398a58",
+  "repo": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "category": "AI/LLM",
+  "summary": "Cung cấp inference engine cho các mô hình AI lớn, cho phép chạy trên phần cứng tiêu dùng (Intel, AMD, Nvidia, Apple) với cài đặt một click trên Windows, Linux, Mac.",
+  "usecases": [
+    "Chạy LLM trên laptop hoặc PC không cần GPU cao cấp",
+    "Tối ưu hóa chi phí triển khai ứng dụng AI cho cá nhân và doanh nghiệp nhỏ",
+    "Hỗ trợ nghiên cứu và phát triển AI trên đa nền tảng phần cứng"
+  ],
+  "ideas": [
+    "Kết hợp với các mô hình AI nhúng để tạo các thiết bị thông minh offline",
+    "Phát triển nền tảng chia sẻ mô hình AI tối ưu cho từng loại phần cứng",
+    "Tạo giao diện quản lý đa mô hình cho việc chuyển đổi giữa CPU/GPU tự động"
+  ],
+  "stars": 51596,
+  "starsToday": 787,
+  "language": "C++",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-05T15:01:17.097Z"
+}

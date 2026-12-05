@@ -1,0 +1,43 @@
+{
+  "id": "706bc342-4338-4b80-9f33-58a053a9bb60",
+  "repo": "debpalash/VoiceStudio",
+  "url": "https://github.com/debpalash/VoiceStudio",
+  "category": "AI/LLM",
+  "summary": "Open-source thay thế ElevenLabs, cung cấp cloning giọng nói, dubbing video, chuyển đổi văn thành giọng nói và tạo audiobook với hỗ trợ 646 ngôn ngữ, chạy hoàn toàn cục bộ trên máy tính cá nhân.",
+  "usecases": [
+    "Tạo nội giọng đọc sách nói với giọng clone cá nhân cho nội dung sáng tạo",
+    "Dubbing tự động cho phim và video đa ngôn ngữ trong sản xuất truyền thông",
+    "Hỗ trợ người khiếm thính hoặc người bị đọc viết khó khăn thông qua chuyển đổi giọng nói thực thời"
+  ],
+  "ideas": [
+    "Phát triển ứng dụng học ngôn ngữ với giọng nói cá nhân thích nghi với trình độ người dùng",
+    "Kết hợp với mô hình nhận diện ngôn ngữ để tạo hệ thống giao tiếp hai chiều đa ngôn ngữ",
+    "Tạo nền tảng sản xuất âm nhạc hoặc effects âm thanh bằng giọng AI tùy chỉnh"
+  ],
+  "stars": 123294,
+  "starsToday": 738,
+  "language": "Python",
+  "topics": [
+    "tts",
+    "voice-cloning",
+    "voice-generation",
+    "voice-ai",
+    "ai",
+    "cuda",
+    "mlx",
+    "huggingface",
+    "transcription",
+    "translate",
+    "workflow",
+    "omnivoice-studio",
+    "dubbing",
+    "audiobook",
+    "elevenlabs-alternative",
+    "local-first",
+    "speech-to-text",
+    "text-to-speech",
+    "voicestudio"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-05T15:01:17.097Z"
+}

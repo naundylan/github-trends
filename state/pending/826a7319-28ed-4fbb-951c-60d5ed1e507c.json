@@ -1,0 +1,33 @@
+{
+  "id": "826a7319-28ed-4fbb-951c-60d5ed1e507c",
+  "repo": "VoltAgent/awesome-design-md",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Bộ sưu tập phân tích DESIGN.md từ các hệ thống thiết kế thương hiệu nổi tiếng. Cho phép đưa file DESIGN.md vào dự án và coding agents tạo UI phù hợp theo phong cách đó.",
+  "usecases": [
+    "Tự động tạo giao diện trang landing page theo thiết kế thương hiệu nhất định.",
+    "Giúp coding agents hiểu và tuân theo tokens/thuật ngữ thiết kế của hệ thống design system.",
+    "Tích hợp vào quy trình vibe-coding để tạo nhanh UI từ các file DESIGN.md."
+  ],
+  "ideas": [
+    "Kết hợp với các AI agent để sinh code frontend hoàn toàn từ một DESIGN.md đơn lẻ.",
+    "Tạo một CLI tool để chuyển DESIGN.md thành component React/Vue tự động.",
+    "Sử dụng làm cơ sở dữ liệu tokens để đồng bộ giữa Figma và code."
+  ],
+  "stars": 134218,
+  "starsToday": 687,
+  "language": "",
+  "topics": [
+    "awesome-list",
+    "design-md",
+    "design-system",
+    "landing-page",
+    "design-tokens",
+    "figma",
+    "vibe-coding",
+    "vibe-design",
+    "vibecoding"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-05T15:01:17.097Z"
+}
