@@ -1,0 +1,41 @@
+{
+  "id": "a55e800b-4735-4a2b-8b62-d6f84ca9deba",
+  "repo": "ethanplusai/sellbird",
+  "url": "https://github.com/ethanplusai/sellbird",
+  "category": "AI Agent/Automation",
+  "summary": "Nền tảng outreach mã nguồn mở tự động hóa tìm kiếm công ty, xác minh email, viết email cold cá nhân và xử lý hồi đáp qua Claude hoặc ChatGPT.",
+  "usecases": [
+    "Automated B2B sales prospecting and lead generation",
+    "Personalized cold email campaigns via LLM integration",
+    "AI-powered outreach workflow automation replacing manual SDR tasks"
+  ],
+  "ideas": [
+    "Integration with CRM platforms like HubSpot for deal tracking",
+    "Multilingual email generation using localized LLMs",
+    "Dashboard for outreach metrics and reply rate analytics"
+  ],
+  "stars": 8517,
+  "starsToday": 180,
+  "language": "Python",
+  "topics": [
+    "ai-agent",
+    "autonomous-agent",
+    "claude",
+    "cold-email",
+    "prospecting",
+    "python",
+    "sales-automation",
+    "claude-code",
+    "codex",
+    "email-verification",
+    "harvey",
+    "lead-generation",
+    "outreach",
+    "sellbird",
+    "sales-agent",
+    "grok",
+    "grok-bot"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-05T22:12:20.531Z"
+}

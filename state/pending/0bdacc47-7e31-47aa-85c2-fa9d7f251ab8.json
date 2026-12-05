@@ -1,0 +1,26 @@
+{
+  "id": "0bdacc47-7e31-47aa-85c2-fa9d7f251ab8",
+  "repo": "FiloSottile/age",
+  "url": "https://github.com/FiloSottile/age",
+  "category": "CLI Tool",
+  "summary": "Một công cụ mã hóa hiện đại và an toàn với thư viện Go, nổi bật về khóa rõ ràng nhỏ và khả năng kết hợp kiểu UNIX cho mã hóa tệp tin.",
+  "usecases": [
+    "Mã hóa dữ liệu nhạy cảm trong scripts tự động trên hệ điều hành UNIX",
+    "Kết nối với các pipeline khác qua pipe để tạo chuỗi xử lý mã hóa an toàn",
+    "Quản lý khóa mã hóa cho môi trường phát triển và sản xuất"
+  ],
+  "ideas": [
+    "Tích hợp vào hệ thống CI/CD để mã hóa bí mật trước khi deploy ứng dụng",
+    "Xây dựng script tự động xoay vòng khóa định kỳ dựa trên thời gian",
+    "Sử dụng kết hợp với SSH để tạo kênh truyền dữ liệu mã hóa end-to-end"
+  ],
+  "stars": 24755,
+  "starsToday": 49,
+  "language": "Go",
+  "topics": [
+    "built-at-rc",
+    "age-encryption"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-05T22:12:20.531Z"
+}

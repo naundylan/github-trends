@@ -1,0 +1,30 @@
+{
+  "id": "c14e9eef-f998-4794-9ae5-db3e0e1fcbb7",
+  "repo": "jundot/omlx",
+  "url": "https://github.com/jundot/omlx",
+  "category": "AI/LLM",
+  "summary": "Server inference LLM chạy trên Apple Silicon với continuous batching và SSD caching, quản lý trực tiếp từ thanh menu bar macOS.",
+  "usecases": [
+    "Chạy các mô hình LLM cục bộ trên Mac với latency thấp và hiệu suất cao",
+    "Tích hợp với OpenAI API cho inference phân tán và quản lý token",
+    "Tối ưu xử lý nhiều request cùng lúc cho các ứng dụng AI"
+  ],
+  "ideas": [
+    "Tạo chat assistant cá nhân chạy hoàn toàn trên thiết bị không cần internet",
+    "Deploy làm inference service cho các dự án AI trên môi trường macOS",
+    "Phát triển plugin kết nối với các tool AI hiện có thông qua API"
+  ],
+  "stars": 24445,
+  "starsToday": 75,
+  "language": "Python",
+  "topics": [
+    "apple-silicon",
+    "inference-server",
+    "llm",
+    "macos",
+    "mlx",
+    "openai-api"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-05T22:12:20.531Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "d86f3c15-a9a6-456e-8463-13f95e8babb8",
+  "repo": "m14r41/PentestingEverything",
+  "url": "https://github.com/m14r41/PentestingEverything",
+  "category": "Security/Pentest",
+  "summary": "Một hướng dẫn toàn diện VAPT và AppSec bao bọc web, mobile, API, network và source code review cho các chuyên gia bảo mật.",
+  "usecases": [
+    "Thực hiện đánh giá bảo mật ứng dụng web và API trước khi deploy",
+    "Sử dụng làm tài liệu tham khảo cho kiểm tra 침 hệ thống nguồn code và SAST/DAST",
+    "Tích hợp vào pipeline DevSecOps để tự động hóa kiểm tra bảo mật định kỳ"
+  ],
+  "ideas": [
+    "Phát triển dashboard trực quan hóa kết quả kiểm tra bảo mật từ các bài test",
+    "Tạo plugin tự động cho CI/CD pipeline chạy các bài pentest đã định nghĩa",
+    "Sử dụng làm cơ sở training bảo mật cho đội ngũ phát triển mới"
+  ],
+  "stars": 2463,
+  "starsToday": 48,
+  "language": "TypeScript",
+  "topics": [
+    "appsec",
+    "api-pentesting",
+    "vapt",
+    "active-directory",
+    "cybersecurity",
+    "devsecops",
+    "mobile-penetration-testing",
+    "networking",
+    "osint-resources",
+    "pentesting",
+    "sast",
+    "sourcecode-analysis",
+    "wifi-security"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-05T22:12:20.531Z"
+}

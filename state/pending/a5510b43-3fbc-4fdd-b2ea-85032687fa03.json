@@ -1,0 +1,23 @@
+{
+  "id": "a5510b43-3fbc-4fdd-b2ea-85032687fa03",
+  "repo": "nicobailon/visual-explainer",
+  "url": "https://github.com/nicobailon/visual-explainer",
+  "category": "Developer Tool",
+  "summary": "Một skill agent JavaScript tạo ra các trang HTML đẹp hoặc bộ slide cho sơ đồ, đánh giá diff, kiểm tra kế hoạch, bảng dữ liệu và bản recap dự án.",
+  "usecases": [
+    "Tự động tạo báo cáo trực quan cho review code (diff reviews).",
+    "Sinh bộ slide trình bày cho kế hoạch dự án (plan audits).",
+    "Đồ họa hóa bảng dữ liệu và sơ đồ hệ thống cho tài liệu kỹ thuật."
+  ],
+  "ideas": [
+    "Kết hợp với AI để tự động sinh slide từ nội dung Jira/Notion.",
+    "Sử dụng làm dashboard cá nhân cho tiến độ developer.",
+    "Export kết quả thành PDF để share với stakeholder không kỹ thuật."
+  ],
+  "stars": 11520,
+  "starsToday": 39,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-05T22:12:20.532Z"
+}

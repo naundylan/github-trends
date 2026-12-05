@@ -1,0 +1,29 @@
+{
+  "id": "2fb4c483-f281-4d86-86b5-22680707b6e4",
+  "repo": "bitcoin/bitcoin",
+  "url": "https://github.com/bitcoin/bitcoin",
+  "category": "Blockchain/Web3",
+  "summary": "Nền tắc triển khai Bitcoin Core, giao thức tiền điện tử phi tập trung cho mạng lưới blockchain và xử lý giao dịch.",
+  "usecases": [
+    "Chạy node Bitcoin để tham gia xác thực và truyền tải giao dịch trên mạng lưới P2P",
+    "Phát triển và thử nghiệm các cải tiến giao thức an toàn cho cryptocurrency",
+    "Phân tích lưu lượng giao thức và tối ưu hiệu năng cho blockchain"
+  ],
+  "ideas": [
+    "Triển khai layer 2 trên Bitcoin Core để tăng tốc độ giao dịch và giảm phí",
+    "Sử dụng để nghiên cứu và phòng thủ chống các cuộc tấn công 51% hoặc double-spending",
+    "Kết hợp thư viện cryptography hiện đại để nâng cao hiệu năng xác thực ký số"
+  ],
+  "stars": 91286,
+  "starsToday": 309,
+  "language": "C++",
+  "topics": [
+    "bitcoin",
+    "c-plus-plus",
+    "p2p",
+    "cryptocurrency",
+    "cryptography"
+  ],
+  "notePath": "notes/Blockchain-Web3.md",
+  "createdAt": "2026-12-05T22:12:20.531Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "33346017-8ef5-4d64-8444-90c324838596",
+  "repo": "donutbrowser/donutbrowser",
+  "url": "https://github.com/donutbrowser/donutbrowser",
+  "category": "Security/Pentest",
+  "summary": "Trình duyệt anti-detect mã nguồn mở tập trung vào quyền riêng tư, hỗ trợ quản lý profile và bypass fingerprint browser.",
+  "usecases": [
+    "Quản lý nhiều profile browser cho campaigns marketing đa kênh",
+    "Automation test web mà không bị phát hiện bởi anti-bot systems",
+    "Nghiên cứu và test chống fingerprinting cho bảo mật"
+  ],
+  "ideas": [
+    "Kết hợp với Playwright/Cypress cho automation test chống detect",
+    "Phát triển extension tùy chỉnh cho anti-detect browser",
+    "Sử dụng cho research phân tán về kỹ thuật browser fingerprint"
+  ],
+  "stars": 4634,
+  "starsToday": 66,
+  "language": "Rust",
+  "topics": [
+    "browser",
+    "chromium",
+    "management",
+    "manager",
+    "orchestrator",
+    "privacy",
+    "browser-management",
+    "orchestration",
+    "anti-detect",
+    "anti-detect-browser",
+    "anti-detection",
+    "browser-automation",
+    "browser-fingerprint-bypass",
+    "browser-fingerprinting",
+    "profile-management"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-05T22:12:20.531Z"
+}

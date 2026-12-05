@@ -1,0 +1,40 @@
+{
+  "id": "d62a1204-b3fd-44b7-b3a7-0e8dbb838d95",
+  "repo": "ArnasDon/wacrm",
+  "url": "https://github.com/ArnasDon/wacrm",
+  "category": "Boilerplate/Starter Template",
+  "summary": "Mẫu template CRM self-hostable cho WhatsApp với shared inbox, quản lý liên hệ, đường ống bán hàng và tự động hóa no-code.",
+  "usecases": [
+    "Small businesses managing customer interactions via WhatsApp without SaaS",
+    "Agencies white-labeling WhatsApp CRM for multiple clients",
+    "Teams automating broadcast messages and lead nurturing workflows"
+  ],
+  "ideas": [
+    "Integrate WhatsApp Business API for keyword-triggered automated replies",
+    "Add AI-powered contact scoring and LLM-based follow-up suggestions",
+    "Support multi-language locales and regional WhatsApp compliance features"
+  ],
+  "stars": 3237,
+  "starsToday": 156,
+  "language": "TypeScript",
+  "topics": [
+    "crm",
+    "nextjs",
+    "no-code",
+    "sales-pipeline",
+    "self-hosted",
+    "shared-inbox",
+    "supabase",
+    "typescript",
+    "whatsapp",
+    "whatsapp-business-api",
+    "crm-template",
+    "mcp-server",
+    "open-source-crm",
+    "team-inbox",
+    "whatsapp-cloud-api",
+    "whatsapp-crm"
+  ],
+  "notePath": "notes/Boilerplate-Starter-Template.md",
+  "createdAt": "2026-12-05T22:12:20.531Z"
+}

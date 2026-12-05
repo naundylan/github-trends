@@ -1,0 +1,38 @@
+{
+  "id": "b75d8931-25c8-42bd-8052-c62019c1790a",
+  "repo": "traefik/traefik",
+  "url": "https://github.com/traefik/traefik",
+  "category": "DevOps/CI-CD",
+  "summary": "Một proxy ứng dụng đám mây mã nguồn mở hoạt động như reverse proxy và load balancer cho các microservice, Docker và Kubernetes.",
+  "usecases": [
+    "Route và cân bằng tải traffic cho ứng dụng Docker và Kubernetes trong môi trường sản xuất.",
+    "Cung cấp HTTPS tự động qua Let's Encrypt cho các service micro.",
+    "Tích hợp với ingress controllers để quản lý truy cập API trong clusters cloud native."
+  ],
+  "ideas": [
+    "Triển khai làm gateway cho các microservice trên các platform không có Kubernetes (như Docker Swarm hoặc bare metal).",
+    "Kết hợp với service mesh để theo dõi traffic và opentelemetry tracing.",
+    "Sử dụng làm reverse proxy nội bộ cho các ứng dụng monolith đang chuyển sang architecture micro."
+  ],
+  "stars": 65987,
+  "starsToday": 38,
+  "language": "Go",
+  "topics": [
+    "microservice",
+    "docker",
+    "consul",
+    "kubernetes",
+    "load-balancer",
+    "reverse-proxy",
+    "letsencrypt",
+    "golang",
+    "go",
+    "traefik",
+    "gateway",
+    "gatewayapi",
+    "ingress-nginx",
+    "opentelemetry"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-05T22:12:20.532Z"
+}
