@@ -1,0 +1,39 @@
+{
+  "id": "7516bc38-ec9e-4b1b-bdf4-d6a9f3f2f4d1",
+  "repo": "gofiber/fiber",
+  "url": "https://github.com/gofiber/fiber",
+  "category": "Web Framework",
+  "summary": "GoFiber 是一个受Express.js启发的高性能Go Web框架，专注于快速、灵活和友好的REST API和Web应用开发。",
+  "usecases": [
+    "快速搭建高并发RESTful API服务，替代传统的Net HTTP库。",
+    "构建需要路由、中间件和模板渲染的Web应用，利用其友好的中间件链。",
+    "作为微服务的轻量级网关或路由层，利用其性能优势处理外部请求。"
+  ],
+  "ideas": [
+    "结合Go的生态，开发一个统一的企业内部服务治理平台，使用Fiber作为统一入口。",
+    "作为AI代理的Web前端框架，提供/OpenAI兼容的API接口供前端调用。",
+    "开发即时通讯或WebSocket-based实时应用，利用Fiber的连接管理能力。"
+  ],
+  "stars": 40420,
+  "starsToday": 24,
+  "language": "Go",
+  "topics": [
+    "go",
+    "golang",
+    "fiber",
+    "web",
+    "fast",
+    "flexible",
+    "friendly",
+    "rest-api",
+    "performance",
+    "nodejs",
+    "express",
+    "framework",
+    "expressjs",
+    "hacktoberfest",
+    "hacktoberfest2020"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}

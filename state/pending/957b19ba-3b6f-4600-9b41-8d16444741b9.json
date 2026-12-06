@@ -1,0 +1,23 @@
+{
+  "id": "957b19ba-3b6f-4600-9b41-8d16444741b9",
+  "repo": "Jakeschincariol/instagram-agent-skill",
+  "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "category": "AI Agent/Automation",
+  "summary": "Một bộ 13 kỹ năng Claude tự động hóa Instagram, bao gồm 26 công thức hook đã điểm số, nghiên cứu viral, linter chú thích và humanizer, được phân phối dưới license MIT.",
+  "usecases": [
+    "Tự động tạo và đăng Reels Instagram dựa trên các công thức hook viral để tăng tương tác.",
+    "Lọc và cải thiện caption Instagram theo các tiêu chuẩn điểm số chất lượng.",
+    "Tạo nội dung có phong cách tự nhiên để tránh phát hiện là nội dung do AI tạo."
+  ],
+  "ideas": [
+    "Kết hợp dữ liệu thực tế từ Instagram API để tinh chỉnh các công thức hook theo từng niche cụ thể.",
+    "Mở rộng agent hỗ trợ nhiều nền tảng xã hội (TikTok, Twitter) cùng một lúc.",
+    "Thêm module phân tích hiệu quả bài đăng và tự động điều chỉnh chiến lược nội dung."
+  ],
+  "stars": 12252,
+  "starsToday": 159,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "c42e039b-53ea-4443-b0b0-af9dabf27761",
+  "repo": "k3s-io/k3s",
+  "url": "https://github.com/k3s-io/k3s",
+  "category": "Embedded/IoT",
+  "summary": "Phiên bản Kubernetes nhẹweight tối ưu cho biên giới (edge) và các thiết bị IoT, cung cấp khả năng orchestrate container trên tài nguyên hạn chế.",
+  "usecases": [
+    "Triển khai ứng dụng tại các trạm ngoại bang hoặc nhà máy",
+    "Chạy container trên các thiết bị Raspberry Pi hoặc server edge",
+    "Hỗ trợ cập nhật OTA cho các ứng dụng deployed tại biên giới"
+  ],
+  "ideas": [
+    "Kết hợp với rustls để cung cấp TLS an toàn cho các cluster edge",
+    "Xây dựng hệ thống giám sát centralized cho nhiều cluster k3s phân tán",
+    "Sử dụng k3s làm nền tảng cho các dự án AI edge computing"
+  ],
+  "stars": 34667,
+  "starsToday": 20,
+  "language": "Go",
+  "topics": [
+    "kubernetes",
+    "k8s"
+  ],
+  "notePath": "notes/Embedded-IoT.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}

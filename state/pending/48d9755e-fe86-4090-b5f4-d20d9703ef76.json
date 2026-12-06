@@ -1,0 +1,23 @@
+{
+  "id": "48d9755e-fe86-4090-b5f4-d20d9703ef76",
+  "repo": "karpathy/autoresearch",
+  "url": "https://github.com/karpathy/autoresearch",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ thống AI agents tự động chạy nghiên cứu và training mô hình nanochat trên một GPU đơn lẻ, tự động hóa quy trình phát triển LLM.",
+  "usecases": [
+    "Tự động training và fine-tuning các mô hình LLM nhỏ cho các dự án cụ thể.",
+    "Tự động hóa nghiên cứu AI, tạo báo cáo và so sánh kết quả thử nghiệm.",
+    "Giúp nhà phát triển nhanh chóng prototyping các mô hình ngôn ngữ mà không cần cluster GPU lớn."
+  ],
+  "ideas": [
+    "Kết hợp với hệ thống version control để tự động training mô hình mỗi khi có commit code mới.",
+    "Sử dụng agents để tự động thu thập dữ liệu và tạo ra các bộ dữ liệu training.",
+    "Triển khai làm service quản lý vòng đời LLM cho startup nhỏ."
+  ],
+  "stars": 101445,
+  "starsToday": 277,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}

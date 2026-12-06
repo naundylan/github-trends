@@ -1,0 +1,28 @@
+{
+  "id": "0834e473-3533-4a29-8774-67dab11e95fb",
+  "repo": "rustls/rustls",
+  "url": "https://github.com/rustls/rustls",
+  "category": "Cryptography",
+  "summary": "Thư viện TLS hiện đại viết bằng Rust, cung cấp bảo mật cao và hiệu suất tốt thay thế cho OpenSSL.",
+  "usecases": [
+    "Xác thực kết nối an toàn cho ứng dụng web",
+    "Bảo mật giao tiếp giữa microservices",
+    "TLS termination cho reverse proxy"
+  ],
+  "ideas": [
+    "Tích hợp vào các ứng dụng IoT có hạn chế tài nguyên",
+    "Xây dựng library TLS tùy chỉnh cho các kịch bản bảo mật riêng",
+    "Sử dụng trong các dự án blockchain cần giao thức TLS riêng"
+  ],
+  "stars": 7933,
+  "starsToday": 23,
+  "language": "Rust",
+  "topics": [
+    "tls",
+    "cryptography",
+    "rust",
+    "ssl"
+  ],
+  "notePath": "notes/Cryptography.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}

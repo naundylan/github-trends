@@ -1,0 +1,44 @@
+{
+  "id": "d57e8b58-de25-49d6-9b2c-d6b5a69881ef",
+  "repo": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "category": "Developer Tool",
+  "summary": "Ứng dụng UI local cho phép chạy và huấn luyện các mô hình LLM và diffusion một cách dễ dàng, hỗ trợ nhiều định dạng như GGUF, MLX, Gemma, FLUX và hơn thế nữa.",
+  "usecases": [
+    "Huấn luyện và tinh chỉnh LLM trên máy local mà không cần cloud.",
+    "Chạy các mô hình diffusion để sinh ảnh trong ứng dụng desktop.",
+    "Giám sát và quản lý các tác vụ AI trên máy chủ cá nhân."
+  ],
+  "ideas": [
+    "Kết hợp với Voice UI để tạo ra một trợ lý AI cá nhân hoàn toàn self-hosted.",
+    "Phát triển plugin cho Visual Studio Code để huấn luyện model trực tiếp từ editor.",
+    "Tạo nền tảng học tập từ xa nơi sinh viên có thể huấn luyện model cá nhân của họ một cách trực quan."
+  ],
+  "stars": 81296,
+  "starsToday": 181,
+  "language": "Python",
+  "topics": [
+    "fine-tuning",
+    "llama",
+    "llms",
+    "gemma",
+    "unsloth",
+    "llm",
+    "deepseek",
+    "text-to-speech",
+    "tts",
+    "qwen",
+    "agent",
+    "openai",
+    "reinforcement-learning",
+    "self-hosted",
+    "ui",
+    "image-generation",
+    "stable-diffusion",
+    "chatgpt",
+    "ai",
+    "python"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}

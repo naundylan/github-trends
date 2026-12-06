@@ -1,0 +1,25 @@
+{
+  "id": "29945afd-7be5-4ce5-a9b0-2fd7439c8a71",
+  "repo": "ggml-org/llama.cpp",
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "category": "Backend Framework",
+  "summary": "Thư viện C/C++ tối ưu hóa cho inference các mô hình LLM, cho phép chạy trên CPU/GPU với độ trễ thấp và tài nguyên ít.",
+  "usecases": [
+    "Chạy inference LLM trên thiết bị di động hoặc máy tính cá nhân (on-device AI).",
+    "Tích hợp khả năng chatbot hoặc assistant vào ứng dụng với overhead thấp.",
+    "Phân tích văn bản hoặc sinh văn bản trong môi trường có hạn chế tài nguyên (edge computing)."
+  ],
+  "ideas": [
+    "Xây dựng ứng dụng chat offline trên iOS/Android sử dụng llama.cpp runtime.",
+    "Tích hợp vào hệ thống giám sát để phân tích log tự động với AI cục bộ.",
+    "Phát triển bot trò chuyện cho các khu vực có kết nối internet hạn chế."
+  ],
+  "stars": 137703,
+  "starsToday": 173,
+  "language": "C++",
+  "topics": [
+    "ggml"
+  ],
+  "notePath": "notes/Backend-Framework.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}

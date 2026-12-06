@@ -1,0 +1,30 @@
+{
+  "id": "62813aba-ad90-4b3b-a282-5f5d45794f6e",
+  "repo": "GTAI-1/flow-mcp",
+  "url": "https://github.com/GTAI-1/flow-mcp",
+  "category": "AI Agent/Automation",
+  "summary": "Trình điều khiển Google Flow hoạt động với Claude, Codex hoặc panel cục bộ trên Mac/Windows, sử dụng tín chỉ Google AI thay vì API trả phí theo lượt, không cần extension trình duyệt.",
+  "usecases": [
+    "Tự động hóa quy trình tạo video và nội dung AI bằng Google Flow từ môi trường cục bộ.",
+    "Kết hợp Claude/Codex với Google AI credits để chạy các tác vụ tạo nội dung hàng loạt.",
+    "Quản lý và theo dõi luồng Model Context Protocol (MCP) mà không cần mở trình duyệt."
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng tự động hóa như n8n/Zapier để kích hoạt luồng AI qua lệnh hoặc lịch trình.",
+    "Phát triển dashboard riêng để theo dõi sử dụng credits và hiệu suất các luồng AI.",
+    "Mở rộng hỗ trợ cho các provider AI khác ngoài hệ sinh thái Google Gemini/Flash."
+  ],
+  "stars": 1033,
+  "starsToday": 35,
+  "language": "TypeScript",
+  "topics": [
+    "ai-video",
+    "claude",
+    "codex",
+    "google-flow",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "27965d1d-5968-41e4-a097-19448be479f4",
+  "repo": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "category": "AI/LLM",
+  "summary": "Hệ thống inference AI cho các mô hình lớn chạy trên phần cứng tiêu dùng, hỗ trợ cài đặt một-click trên Windows, Linux, Mac và các nền tảng Intel, AMD, Nvidia, Apple.",
+  "usecases": [
+    "Chạy các mô hình LLM lớn trên PC gaming hoặc workstation không cần cloud.",
+    "Phát triển và triển khai ứng dụng AI trên các thiết bị có GPU tiêu dùng.",
+    "Nghiên cứu và prototyping nhanh các mô hình AI trên hardware đa dạng."
+  ],
+  "ideas": [
+    "Kết hợp với các framework local AI để tạo ra một personal assistant hoàn toàn offline.",
+    "Tối ưu hóa inference cho các thiết bị Apple Silicon (M-series) hơn nữa.",
+    "Tạo một marketplace mô hình cho hardware consumer."
+  ],
+  "stars": 52193,
+  "starsToday": 804,
+  "language": "C++",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-06T05:07:58.941Z"
+}
