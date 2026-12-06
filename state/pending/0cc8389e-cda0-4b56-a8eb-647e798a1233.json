@@ -1,0 +1,21 @@
+{
+  "id": "0cc8389e-cda0-4b56-a8eb-647e798a1233",
+  "repo": "CodebuffAI/freebuff",
+  "url": "https://github.com/CodebuffAI/freebuff",
+  "category": "AI Agent/Automation",
+  "summary": "Free coding agent mã nguồn mở cho phép AI viết, sửa, refactor code tự do trong repository.",
+  "usecases": [
+    "Tự động sinh code feature, fix bug từ issue GitHub",
+    "Refactor codebase lớn, viết test, cập nhật dependency"
+  ],
+  "ideas": [
+    "Tích hợp vào CI/CD để auto-review PR, gợi ý cải tiến",
+    "Kết hợp với RAG trên docs nội bộ để AI hiểu ngữ cảnh dự án"
+  ],
+  "stars": 14516,
+  "starsToday": 45,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

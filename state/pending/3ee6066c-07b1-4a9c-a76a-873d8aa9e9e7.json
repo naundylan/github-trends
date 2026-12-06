@@ -1,0 +1,27 @@
+{
+  "id": "3ee6066c-07b1-4a9c-a76a-873d8aa9e9e7",
+  "repo": "nickrunning/wechat-selkies",
+  "url": "https://github.com/nickrunning/wechat-selkies",
+  "category": "Desktop App",
+  "summary": "Phiên bản web Linux của WeChat/QQ chạy trên Docker/VNC, hỗ trợ AI Agent tự động hóa thao tác và nhập tiếng Việt bản địa.",
+  "usecases": [
+    "Chạy WeChat/QQ trên server Linux headless qua trình duyệt",
+    "Tự động hóa nhắn tin, chăm sóc khách hàng bằng AI Agent"
+  ],
+  "ideas": [
+    "Kết hợp với n8n/Zapier để tự động chuyển tin nhắn sang CRM",
+    "Xây dựng chatbot đa nền tảng統一 quản lý WeChat, QQ, Telegram"
+  ],
+  "stars": 4946,
+  "starsToday": 54,
+  "language": "Python",
+  "topics": [
+    "wechat",
+    "docker",
+    "web",
+    "vnc",
+    "qq"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

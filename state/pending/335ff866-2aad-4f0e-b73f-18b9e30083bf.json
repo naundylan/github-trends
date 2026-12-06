@@ -1,0 +1,32 @@
+{
+  "id": "335ff866-2aad-4f0e-b73f-18b9e30083bf",
+  "repo": "dataease/SQLBot",
+  "url": "https://github.com/dataease/SQLBot",
+  "category": "AI/LLM",
+  "summary": "Hệ thống phân tích dữ liệu bằng ngôn ngữ tự nhiên sử dụng mô hình LLM và RAG để tự động sinh câu lệnh SQL từ đầu vào văn bản, cho phép người dùng tương tác với cơ sở dữ liệu thông qua cuộc hội thoại.",
+  "usecases": [
+    "Cho phép người dùng không biết SQL truy vấn dữ liệu thông qua câu lệnh tự nhiên",
+    "Tích hợp vào các nền tảng báo cáo tự động để sinh insight từ dữ liệu",
+    "Hỗ trợ nhà khoa học và nhà phân tích dữ liệu truy vấn nhanh cơ sở dữ liệu lớn"
+  ],
+  "ideas": [
+    "Kết hợp với pipeline báo cáo tự động để tạo các bản phân tích định kỳ",
+    "Phát triển thành công cụ quản lý dữ liệu đa ngôn ngữ với khả năng dịch câu hỏi",
+    "Áp dụng cho cơ sở dữ liệu NoSQL và dữ liệu không cấu trúc thông qua LLM"
+  ],
+  "stars": 7290,
+  "starsToday": 22,
+  "language": "JavaScript",
+  "topics": [
+    "deepseek",
+    "llm",
+    "rag",
+    "sqlbot",
+    "text-to-sql",
+    "chatbi",
+    "nl2sql",
+    "text2sql"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

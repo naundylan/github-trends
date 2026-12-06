@@ -1,0 +1,23 @@
+{
+  "id": "cfb708a4-ef4d-4afd-b246-a104185eb420",
+  "repo": "karpathy/autoresearch",
+  "url": "https://github.com/karpathy/autoresearch",
+  "category": "AI Agent/Automation",
+  "summary": "AutoResearch tự động hóa nghiên cứu AI thông qua AI agents, training mô hình nanochat trên một GPU đơn lẻ mà không cần cấu hình phức tạp.",
+  "usecases": [
+    "Tự động hóa nghiên cứu AI cho các nhà nghiên cứu cá nhân hoặc nhóm nhỏ.",
+    "Training và test nhanh các mô hình nano/chatbot trên GPU tiêu dùng.",
+    "Tạo pipeline tự động cho việc phát triển vàdeploy các agent AI."
+  ],
+  "ideas": [
+    "Sử dụng AutoResearch để tự động generate và train dataset cho các mô hình ngôn ngữ.",
+    "Kết hợp với các agent AI khác để tạo hệ thống nghiên cứu tự cải tiến (self-improving AI).",
+    "Áp dụng vào giáo dục làm công cụ giúp sinh viên tự động training và test mô hình AI."
+  ],
+  "stars": 101506,
+  "starsToday": 148,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

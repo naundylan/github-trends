@@ -1,0 +1,29 @@
+{
+  "id": "2a2b61df-c86b-4a45-9e0d-f9f150ee1c9b",
+  "repo": "eslint/eslint",
+  "url": "https://github.com/eslint/eslint",
+  "category": "Developer Tool",
+  "summary": "Phân tích tĩnh code JavaScript để phát hiện và sửa lỗi tự động, giúp tuân thủ quy ước code và chuẩn ECMAScript.",
+  "usecases": [
+    "Tự động kiểm tra lỗi syntax và style trong CI/CD pipeline.",
+    "Cấu hình quy ước code cho team phát triển frontend/back-end.",
+    "Tích hợp với IDE để sửa lỗi trên-the-fly."
+  ],
+  "ideas": [
+    "Kết hợp với AI để tự động sửa lỗi và tối ưu code dựa trên context dự án.",
+    "Tạo plugin custom rule để kiểm tra các pattern riêng của doanh nghiệp.",
+    "Sử dụng ESLint results để feed vào hệ thống training model phát triển viên."
+  ],
+  "stars": 27696,
+  "starsToday": 18,
+  "language": "JavaScript",
+  "topics": [
+    "eslint",
+    "javascript",
+    "ecmascript",
+    "static-code-analysis",
+    "linter"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

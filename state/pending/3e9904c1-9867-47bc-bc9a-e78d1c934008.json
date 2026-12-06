@@ -1,0 +1,30 @@
+{
+  "id": "3e9904c1-9867-47bc-bc9a-e78d1c934008",
+  "repo": "node-red/node-red",
+  "url": "https://github.com/node-red/node-red",
+  "category": "Developer Tool",
+  "summary": "Nền tảng low-code visual cho phép xây dựng ứng dụng sự kiện và quy trình IoT/integration nhanh chóng thông qua flowchart-based programming.",
+  "usecases": [
+    "Tự động hóa luồng dữ liệu giữa các thiết bị IoT và cloud services.",
+    "Xây dựng dashboard giám sát và điều khiển hệ thống nhà thông minh.",
+    "Prototyping nhanh các API integration và workflow nghiệp vụ mà không cần viết code nhiều."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tự động sinh flow diagram từ yêu cầu mô tả tự nhiên.",
+    "Triển khai edge computing node để xử lý dữ liệu cục bộ trước gửi lên cloud.",
+    "Sử dụng Node-RED làm nền tảng cho các ứng dụng augmented reality control real-time."
+  ],
+  "stars": 23955,
+  "starsToday": 17,
+  "language": "JavaScript",
+  "topics": [
+    "node-red",
+    "javascript",
+    "low-code",
+    "openjs-foundation",
+    "flow-based-programming",
+    "visual-programming"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

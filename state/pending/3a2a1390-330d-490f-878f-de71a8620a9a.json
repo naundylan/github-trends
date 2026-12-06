@@ -1,0 +1,27 @@
+{
+  "id": "3a2a1390-330d-490f-878f-de71a8620a9a",
+  "repo": "inventree/InvenTree",
+  "url": "https://github.com/inventree/InvenTree",
+  "category": "Web Framework",
+  "summary": "Hệ thống quản lý kho open-source được xây dựng bằng Django, giúp theo dõi và quản lý linh kiện, đồ dùng và tài sản công nghiệp.",
+  "usecases": [
+    "Quản lý kho linh kiện cho sản xuất điện tử.",
+    "Theo dõi thiết bị và tài sản công ty.",
+    "Tích hợp với quy trình nhập/xuat hàng tự động."
+  ],
+  "ideas": [
+    "Phát triển ứng dụng di động theo dõi kho hàng theo thời gian thực.",
+    "Kết hợp với IoT để theo dõi vị trí linh kiện tự động.",
+    "Tạo plugin báo cáo tài chính tích hợp với accounting software."
+  ],
+  "stars": 8046,
+  "starsToday": 40,
+  "language": "Python",
+  "topics": [
+    "django",
+    "hacktoberfest",
+    "python"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "8e676683-b217-4fe6-bb71-4c520742d3d3",
+  "repo": "restic/restic",
+  "url": "https://github.com/restic/restic",
+  "category": "CLI Tool",
+  "summary": "Trình sao lưu dòng lệnh nhanh và bảo mật, mã nguồn mở, sử dụng Go để cung cấp sao lưu hiệu quả với giảm dung lượng qua deduplication.",
+  "usecases": [
+    "Sao lưu tự động dữ liệu cá nhân và server hàng ngày.",
+    "Phục hồi dữ liệu sau sự cố hoặc ransomware.",
+    "Đồng bộ thư mục giữa nhiều thiết bị với deduplication."
+  ],
+  "ideas": [
+    "Tích hợp vào các nền tảng đám mây (S3, Backblaze) cho backup tự động.",
+    "Xây dựng dashboard giám sát sức khỏe backup cho các tổ chức lớn.",
+    "Sử dụng restic làm nền tảng cho hệ thống sao lưu an toàn cho các máy tính cá nhân đa nền tảng."
+  ],
+  "stars": 37752,
+  "starsToday": 40,
+  "language": "Go",
+  "topics": [
+    "go",
+    "restic",
+    "backup",
+    "deduplication",
+    "dedupe",
+    "secure-by-default"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

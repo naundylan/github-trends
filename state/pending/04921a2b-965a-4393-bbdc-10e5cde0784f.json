@@ -1,0 +1,23 @@
+{
+  "id": "04921a2b-965a-4393-bbdc-10e5cde0784f",
+  "repo": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "category": "AI/LLM",
+  "summary": "Strata là inference engine cho phép cài đặt một-click và chạy các mô hình AI lớn trên mọi loại phần cứng tiêu dùng (Intel, AMD, Nvidia, Apple).",
+  "usecases": [
+    "Chạy các mô hình LLM trên PC hoặc laptop không cần cloud computing.",
+    "Phát triển ứng dụng AI trên thiết bị embedded hoặc di động với hardware địa phương.",
+    "Nghiên cứu và prototyping nhanh các mô hình AI trên cấu hình tiêu dùng."
+  ],
+  "ideas": [
+    "Tạo 'AI studio' offline hoàn toàn trên máy cá nhân kết hợp với các framework LLM local.",
+    "Phát triển plugin cho IDE để chạy inference trực tiếp thông qua Strata.",
+    "Monitoring hiệu suất hardware cho các mô hình AI trong thời gian thực."
+  ],
+  "stars": 53647,
+  "starsToday": 1171,
+  "language": "C++",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}

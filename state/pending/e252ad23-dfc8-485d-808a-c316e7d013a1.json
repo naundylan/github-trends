@@ -1,0 +1,32 @@
+{
+  "id": "e252ad23-dfc8-485d-808a-c316e7d013a1",
+  "repo": "micro-editor/micro",
+  "url": "https://github.com/micro-editor/micro",
+  "category": "CLI Tool",
+  "summary": "Trình soạn thảo văn bản nhẹ và hiện đại chạy trên terminal, được viết bằng Go, cung cấp trải nghiệm chỉnh sửa mượt mà cho phát triển viên trên môi trường dòng lệnh.",
+  "usecases": [
+    "Soạn thảo code nhanh trên SSH hoặc kết nối remote không có giao diện đồ họa",
+    "Viết và chỉnh sửa script trên các server từ xa trong workflow DevOps",
+    "Dùng làm trình soạn thảo nhẹ cho hệ thống nhúng hoặc máy tính có cấu hình thấp"
+  ],
+  "ideas": [
+    "Tích hợp với tmux để tùy chỉnh phím tắt và trạng thái cửa sổ",
+    "Phát triển plugin hệ sinh thái cho micro để mở rộng chức năng",
+    "Sử dụng làm nền tảng cho IDE di động kết nối với máy chủ remote"
+  ],
+  "stars": 30112,
+  "starsToday": 19,
+  "language": "Go",
+  "topics": [
+    "micro",
+    "text-editor",
+    "editor",
+    "command-line",
+    "go",
+    "golang",
+    "cross-platform",
+    "terminal"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-06T22:17:10.153Z"
+}
