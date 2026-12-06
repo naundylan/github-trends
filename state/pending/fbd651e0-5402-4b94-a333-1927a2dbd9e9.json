@@ -1,0 +1,26 @@
+{
+  "id": "fbd651e0-5402-4b94-a333-1927a2dbd9e9",
+  "repo": "ashishpatel26/500-AI-Agents-Projects",
+  "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+  "category": "AI Agent/Automation",
+  "summary": "Bộ sưu tập 500 dự án AI Agents được curate, mô tả các ứng dụng thực tế của AI Agents trong y tế, tài chính, giáo dục và bán lẻ, cung cấp links đến mã nguồn mở để triển khai.",
+  "usecases": [
+    "Triển khai AI Agents hỗ trợ chẩn đoán ban đầu và tư vấn y tế trong ngành y tế.",
+    "Sử dụng AI Agents để phân tích giao dịch, phát hiện gian lận và tư vấn tài chính trong lĩnh vực tài chính.",
+    "Tạo AI Agents tự động hóa quy trình học tập, đánh giá và hỗ trợ sinh viên trong giáo dục."
+  ],
+  "ideas": [
+    "Tích hợp các dự án AI Agents này vào workflow doanh nghiệp để tự động hóa các quy trình repetitive trong vận hành.",
+    "Phát triển platform tổng hợp các AI Agents để tùy chỉnh theo nhu cầu cụ thể của từng ngành nghề.",
+    "Sử dụng AI Agents để phân tích dữ liệu lớn và tạo báo cáo tự động cho các dự án xã hội/hữu cơ."
+  ],
+  "stars": 41097,
+  "starsToday": 64,
+  "language": "Python",
+  "topics": [
+    "ai-agents",
+    "genai"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-06T14:59:29.922Z"
+}

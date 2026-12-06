@@ -1,0 +1,35 @@
+{
+  "id": "3918bdef-792f-4732-af4d-3d79f04b0eee",
+  "repo": "every-app/open-seo",
+  "url": "https://github.com/every-app/open-seo",
+  "category": "Web Frontend",
+  "summary": "Công cụ SEO mã nguồn mở thay thế Semrush và Ahrefs, hỗ trợ phân tích backlink, nghiên từ khóa và audit website.",
+  "usecases": [
+    "Thay thế trả phí cho doanh nghiệp nhỏ",
+    "Tự động hóa audit SEO và theo dõi ranking",
+    "Nghiên cứu từ khóa và phân tích backlink miễn phí"
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tạo nội dung SEO tự động",
+    "Triển khai as a Service với dữ liệu real-time từ Google Search Console",
+    "Phát triển module mở cho developers tích hợp vào workflow CI/CD"
+  ],
+  "stars": 29855,
+  "starsToday": 146,
+  "language": "TypeScript",
+  "topics": [
+    "backlink-analysis",
+    "keyword-research",
+    "mcp",
+    "seo",
+    "seo-tools",
+    "site-audit",
+    "google-search-console-mcp",
+    "seo-agent",
+    "seo-skills",
+    "seo-audit",
+    "seo-automation"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-06T14:59:29.922Z"
+}

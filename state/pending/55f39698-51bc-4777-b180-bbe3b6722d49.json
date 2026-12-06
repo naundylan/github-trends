@@ -1,0 +1,31 @@
+{
+  "id": "55f39698-51bc-4777-b180-bbe3b6722d49",
+  "repo": "openclaw/openclaw",
+  "url": "https://github.com/openclaw/openclaw",
+  "category": "AI Agent/Automation",
+  "summary": "Một trợ lý AI đa nền tảng có thể thực hiện các tác vụ thực tế trên bất kỳ hệ điều hành nào, tập trung vào quyền sở hữu dữ liệu cá nhân và tự động hóa.",
+  "usecases": [
+    "Tự động hóa các tác vụ quản lý file và hệ thống trên nhiều máy tính",
+    "Hỗ trợ lập trình và debug code thông qua lệnh tự nhiên",
+    "Tích hợp với các dịch vụ cá nhân để đồng bộ dữ liệu và lịch trình across devices"
+  ],
+  "ideas": [
+    "Triển khai asistant cá nhân tự động hóa quy trình làm việc (workflow) cho các nhà phát triển phần mềm",
+    "Sử dụng làm công cụ kiểm soát nhà thông minh (smart home) đa nền tảng",
+    "Phát triển plugin cho IDE để tự động hoàn thành code và refactor dựa trên lệnh AI"
+  ],
+  "stars": 395734,
+  "starsToday": 106,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "assistant",
+    "own-your-data",
+    "personal",
+    "crustacean",
+    "molty",
+    "openclaw"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-06T14:59:29.922Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "3f6d77b8-78e4-48fd-ade6-c39c11cbf804",
+  "repo": "cheaper-inference/OmniRoute",
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "category": "AI/LLM",
+  "summary": "OmniRoute là AI gateway mã nguồn mở (MIT) cung cấp endpoint OpenAI-compatible cho 412 provider và 1.600+ mô hình, với định tuyến thông minh, fallback theo quota, cache và nén token.",
+  "usecases": [
+    "Cung cấp điểm truy cập duy nhất cho nhiều LLM providers trong ứng dụng sản phẩm.",
+    "Chuyển đổi tự động giữa các mô hình dựa trên quota, chi phí và latency.",
+    "Tiết kiệm chi phí token và cải thiện hiệu suất cho ứng dụng AI thông qua cache."
+  ],
+  "ideas": [
+    "Thêm tính năng monitoring chi phí real-time cho từng provider và mô hình.",
+    "Tự động định tuyến dựa trên performance và độ tin cậy lịch sử.",
+    "Tạo dashboard quản lý quota và sử dụng token cho các team phát triển."
+  ],
+  "stars": 92542,
+  "starsToday": 201,
+  "language": "TypeScript",
+  "topics": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cline",
+    "codex",
+    "copilot",
+    "cursor",
+    "deepseek",
+    "free-ai",
+    "gemini",
+    "llm-gateway",
+    "mcp",
+    "openai",
+    "openai-proxy",
+    "qwen",
+    "token-saver",
+    "kimi"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-06T14:59:29.922Z"
+}

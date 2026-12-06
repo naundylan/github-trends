@@ -1,0 +1,36 @@
+{
+  "id": "e435f94c-4fa3-41e1-9dbb-ae31af66fcbf",
+  "repo": "krillinai/OpenCreator",
+  "url": "https://github.com/krillinai/OpenCreator",
+  "category": "AI Agent/Automation",
+  "summary": "Không mã nguồn công cụ AI workspace cho tác creators, cung cấp video downloader, translation, dubbing, generation và editing cho 120+ languages, hỗ trợ tạo nội dung cho YouTube, TikTok, Instagram bằng Agents và Codex.",
+  "usecases": [
+    "Tự động tạo và dịch phụ đề/video cho nội dung mạng xã hội đa ngôn ngữ.",
+    "Sử dụng Agents để sinh video, ảnh, âm thanh và thực hiện editing tự động.",
+    "Tích hợp Codex để phát triển và tùy chỉnh quy trình tạo nội dung AI."
+  ],
+  "ideas": [
+    "Kết hợp với các nền tảng e-commerce để tạo video sản phẩm tự động theo ngôn ngữ khách hàng.",
+    "Phát triển module Agent để tự động tương tác và đăng tải nội dung lên nhiều nền tảng cùng lúc.",
+    "Sử dụng TTS và video generation để tạo nội dung giáo dục cá nhân hóa cho từng học sinh."
+  ],
+  "stars": 14880,
+  "starsToday": 99,
+  "language": "TypeScript",
+  "topics": [
+    "video-transcription",
+    "video-translation",
+    "dubbing",
+    "localization",
+    "tts",
+    "agent-skills",
+    "codex-cli",
+    "deskop-app",
+    "image-generation",
+    "skills",
+    "video-editing",
+    "video-generation"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-06T14:59:29.922Z"
+}
