@@ -1,0 +1,44 @@
+{
+  "id": "5f8c4d59-3a6b-4961-9a79-5e6cc4453b11",
+  "repo": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "category": "AI Agent/Automation",
+  "summary": "Nền tảng Python xây dựng bot thông minh đa nền tảng, tích hợp LLM, RAG và plugin cho Discord, Telegram, WeChat và nhiều nền tảng khác.",
+  "usecases": [
+    "Tự động hóa hỗ trợ khách hàng cho Discord/Telegram với AI",
+    "Xây dựng bot nội bộ cho doanh nghiệp kết nối với CRM và cơ sở dữ liệu thông qua plugin",
+    "Triển khai bot đa ngôn ngữ cho thị trường Châu Á trên các nền tảng nhắn tin"
+  ],
+  "ideas": [
+    "Xây dựng hệ thống hỗ trợ khách tự động cho e-commerce trên Zalo/WeChat",
+    "Kết hợp với voice assistant để tạo bot gọi điện thoại tự động",
+    "Phát triển bot học tập tự cải thiện dựa trên feedback người dùng và logs tương tác"
+  ],
+  "stars": 19781,
+  "starsToday": 371,
+  "language": "Python",
+  "topics": [
+    "qq",
+    "openai",
+    "agent",
+    "llm",
+    "wechat",
+    "telegram",
+    "dify",
+    "discord",
+    "deepseek",
+    "dingtalk",
+    "feishu",
+    "lark",
+    "ollama",
+    "langbot",
+    "n8n",
+    "plugins",
+    "rag",
+    "line",
+    "coze",
+    "kook"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}

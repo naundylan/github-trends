@@ -1,0 +1,31 @@
+{
+  "id": "8dd5ccfc-ec8e-4f55-b416-2b83c46bf7de",
+  "repo": "yt-dlp/yt-dlp",
+  "url": "https://github.com/yt-dlp/yt-dlp",
+  "category": "CLI Tool",
+  "summary": "yt-dlp/yt-dlp là công cụ dòng lệnh tải video/audio phong phú, hỗ trợ nhiều định dạng và tính năng như SponsorBlock.",
+  "usecases": [
+    "Tải video học tập để xem ngoại tuyến",
+    "Tách âm thanh để tạo podcast hoặc nghe nhạc",
+    "Tự động hóa tải video mới từ kênh đăng ký bằng script"
+  ],
+  "ideas": [
+    "Kết hợp với AI để tóm tắt nội dung video sau khi tải",
+    "Xây dựng dashboard cá nhân theo dõi tiến độ tải và playlist mới",
+    "Sử dụng trong hệ thống ghi nhận lớp học trực tuyến"
+  ],
+  "stars": 213633,
+  "starsToday": 285,
+  "language": "Python",
+  "topics": [
+    "youtube-dl",
+    "python",
+    "sponsorblock",
+    "yt-dlp",
+    "youtube-downloader",
+    "cli",
+    "downloader"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}

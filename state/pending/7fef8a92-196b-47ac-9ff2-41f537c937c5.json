@@ -1,0 +1,44 @@
+{
+  "id": "7fef8a92-196b-47ac-9ff2-41f537c937c5",
+  "repo": "flectar/mail",
+  "url": "https://github.com/flectar/mail",
+  "category": "Desktop App",
+  "summary": "flectar/mail là ứng dụng khách email mã nguồn mở Rust, nổi bật về tốc độ native, khởi động tức thì và dung lượng bộ nhớ thấp (khoảng 20MB khi yên nghỉ).",
+  "usecases": [
+    "Sử dụng làm khách email chính trên máy tính cũ hoặc cấu hình thấp",
+    "Tích hợp vào quy trình làm việc cross-platform cho quản lý email đa nền tảng",
+    "Phù hợp cho doanh nghiệp cần client email nhẹ và nhanh"
+  ],
+  "ideas": [
+    "Kết hợp với calendar/contacts để tạo nhóm làm việc toàn cảnh (groupware) nhẹ",
+    "Phát triển plugin thông báo tác vụ cho các trình quản lý dự án",
+    "Sử dụng hiệu suất Rust để xây dựng email client tích hợp AI trả lời tự động an toàn trên dữ liệu cục bộ"
+  ],
+  "stars": 2768,
+  "starsToday": 268,
+  "language": "Rust",
+  "topics": [
+    "android",
+    "caldav",
+    "calendar",
+    "contacts",
+    "cross-platform",
+    "desktop-app",
+    "email",
+    "email-client",
+    "groupware",
+    "imap",
+    "ios",
+    "jmap",
+    "lightweight",
+    "linux",
+    "macos",
+    "mail-client",
+    "rust",
+    "slint",
+    "smtp",
+    "windows"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}

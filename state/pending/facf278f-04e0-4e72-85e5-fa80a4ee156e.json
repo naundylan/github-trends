@@ -1,0 +1,31 @@
+{
+  "id": "facf278f-04e0-4e72-85e5-fa80a4ee156e",
+  "repo": "storytold/photocraft",
+  "url": "https://github.com/storytold/photocraft",
+  "category": "Desktop App",
+  "summary": "Photocraft là trình chỉnh sửa ảnh mã nguồn mở viết hoàn toàn bằng Rust, cung cấp các công cụ xử lý ảnh mạnh mẽ với hiệu suất cao.",
+  "usecases": [
+    "Chỉnh sửa ảnh cá nhân và thiết kế sáng tạo",
+    "Xử lý batch ảnh với tốc độ nhờ hiệu năng Rust",
+    "Tích hợp vào quy trình tự động hóa xử lý ảnh"
+  ],
+  "ideas": [
+    "Phát triển phiên bản WebAssembly để chạy trực tiếp trên trình duyệt",
+    "Kết hợp AI để tính năng nâng cấp và khôi phục ảnh tự động",
+    "Tạo plugin cho các nền tảng thiết kế đồ họa hiện có"
+  ],
+  "stars": 83512,
+  "starsToday": 207,
+  "language": "Rust",
+  "topics": [
+    "images",
+    "photo-editing",
+    "art",
+    "rust",
+    "image-editing",
+    "image-editing-software",
+    "image-editor"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}

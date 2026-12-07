@@ -1,0 +1,35 @@
+{
+  "id": "5c9ad7aa-edb6-4751-a461-4318437047f0",
+  "repo": "upscayl/upscayl",
+  "url": "https://github.com/upscayl/upscayl",
+  "category": "AI/LLM",
+  "summary": "Ứng dụng mã nguồn mở sử dụng AI để nâng lên chất lượng ảnh trên Linux, macOS và Windows.",
+  "usecases": [
+    "Nâng độ phân giải ảnh cá nhân và chuyên nghiệp",
+    "Tối ưu hóa ảnh cũ cho in ấn và xuất khẩu",
+    "Tích hợp vào quy trình thiết kế đồ họa tự động"
+  ],
+  "ideas": [
+    "Kết hợp với camera real-time để tăng nét video trực tiếp",
+    "Phát triển plugin cho các phần mềm thiết kế như Photoshop",
+    "Tạo phiên bản web API để upscale ảnh từ xa"
+  ],
+  "stars": 53965,
+  "starsToday": 157,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "esrgan",
+    "image",
+    "upscale",
+    "electron",
+    "gigapixel",
+    "gigapixel-images",
+    "image-upscaling",
+    "topaz",
+    "upscalerimage",
+    "upscayl"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}

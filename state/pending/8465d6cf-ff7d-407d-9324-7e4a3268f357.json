@@ -1,0 +1,27 @@
+{
+  "id": "8465d6cf-ff7d-407d-9324-7e4a3268f357",
+  "repo": "jaredpalmer/kev",
+  "url": "https://github.com/jaredpalmer/kev",
+  "category": "AI/LLM",
+  "summary": "Khung mô hình quyết định xây dựng trên Qwen, cho phép train và triển khai tự chủ.",
+  "usecases": [
+    "Train mô hình quyết định cho tác vụ cá nhân hoặc doanh nghiệp",
+    "Nâng cao reasoning capability cho LLM",
+    "Xây dựng công cụ tự động hóa các quy trình logic"
+  ],
+  "ideas": [
+    "Tích hợp với agent AI để đưa ra quyết định có căn cứ",
+    "Tạo dữ liệu đánh giá cho các mô hình reasoning",
+    "Phát triển giao diện web quản lý các model decision"
+  ],
+  "stars": 10452,
+  "starsToday": 143,
+  "language": "Python",
+  "topics": [
+    "decision-model",
+    "jev",
+    "qwen3"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}

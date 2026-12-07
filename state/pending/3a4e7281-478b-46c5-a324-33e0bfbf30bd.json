@@ -1,0 +1,30 @@
+{
+  "id": "3a4e7281-478b-46c5-a324-33e0bfbf30bd",
+  "repo": "avelino/awesome-go",
+  "url": "https://github.com/avelino/awesome-go",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Danh sách được chọn lọc các framework, thư viện và phần mềm Go, giúp nhà phát triển dễ dàng tìm và sử dụng các công cụ chất lượng.",
+  "usecases": [
+    "Tìm nhanh thư viện Go phù hợp cho dự án backend mới",
+    "Khám phá các framework Go hiện đại để cải thiện hiệu suất ứng dụng",
+    "Học Go thông qua danh sách các dự án thực tế và mã nguồn mở"
+  ],
+  "ideas": [
+    "Tạo boilerplate project Go sử dụng các thư viện nổi bật từ danh sách",
+    "Xây dựng công cụ CLI để tự động cài đặt và cấu hình các library Go từ awesome-list",
+    "Sử dụng danh sách này làm cơ sở cho một platform học tập Go tương động"
+  ],
+  "stars": 198095,
+  "starsToday": 210,
+  "language": "Go",
+  "topics": [
+    "golang",
+    "golang-library",
+    "go",
+    "awesome",
+    "awesome-list",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}

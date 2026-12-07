@@ -1,0 +1,27 @@
+{
+  "id": "d1878a02-36b8-48f2-911f-266627fa9fae",
+  "repo": "lukasz-madon/awesome-remote-job",
+  "url": "https://github.com/lukasz-madon/awesome-remote-job",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Danh sách tuyển dụng remote được curate phong phú, được ví như 'awesome-list' cho việc tìm việc làm việc từ xa.",
+  "usecases": [
+    "Tìm kiếm công việc làm việc từ xa tại các công ty tech hàng đầu",
+    "Theo dõi các cơ hội việc làm remote mới cập nhật hàng ngày",
+    "Phân loại và lọc vị trí dựa trên kỹ năng, lương và vị trí địa lý"
+  ],
+  "ideas": [
+    "Tích hợp với LinkedIn API để tự động ứng tuyển dựa trên hồ sơ",
+    "Tạo dashboard phân tích kỹ năng và lương trung bình của các vị trí remote",
+    "Kết hợp với notification system để gửi tin tức việc làm đến email/Slack tự động"
+  ],
+  "stars": 53981,
+  "starsToday": 1076,
+  "language": "",
+  "topics": [
+    "awesome-list",
+    "awesome",
+    "list"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}

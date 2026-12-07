@@ -1,0 +1,44 @@
+{
+  "id": "40d3fb82-5294-463b-8ac9-3f3da083a952",
+  "repo": "Anil-matcha/Open-Generative-AI",
+  "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+  "category": "AI/LLM",
+  "summary": "Open-Generative-AI là studio tự host cho phép tạo ảnh và video bằng hơn 800 mô hình AI, không có bộ lọc nội dung, phù hợp cho sáng tạo tự do.",
+  "usecases": [
+    "Tạo nội dung cho marketing và xã hội mạng bằng các mô hình AI đa dạng",
+    "Phát triển ứng dụng cá nhân tạo hình ảnh/video với các phong cách khác nhau",
+    "Nghiên cứu và so sánh hiệu năng các mô hình generative AI trên môi trường tự host"
+  ],
+  "ideas": [
+    "Tạo nền tảng API riêng cho phép người dùng chọn mô hình sinh hình ảnh/video",
+    "Kết hợp với hệ thống quản lý prompt để tối ưu kết quả tạo ra",
+    "Phát triển ứng dụng di động kết hợp sinh video thời gian thực với các mô hình nhẹ"
+  ],
+  "stars": 38081,
+  "starsToday": 157,
+  "language": "JavaScript",
+  "topics": [
+    "ai-image-generation",
+    "ai-video-generation",
+    "generative-ai",
+    "text-to-video",
+    "image-to-video",
+    "kling-ai",
+    "open-source",
+    "sora-alternative",
+    "wan-video",
+    "midjourney-alternative",
+    "uncensored",
+    "lipsync",
+    "text-to-image",
+    "seedance2",
+    "fal-ai-alternative",
+    "invideo-alternative",
+    "openrouter-alternative",
+    "uncensored-ai-image-video-generator",
+    "seedance-api",
+    "spicyapi"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-07T18:04:33.518Z"
+}
