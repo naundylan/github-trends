@@ -1,0 +1,42 @@
+{
+  "id": "588858c4-b7a5-48a7-b4f9-89ca22634846",
+  "repo": "Priyanshu-byte-coder/devtrack",
+  "url": "https://github.com/Priyanshu-byte-coder/devtrack",
+  "category": "Developer Tool",
+  "summary": "Dashboard mã nguồn mở theo dõi hiệu suất phát triển phần mềm, cung cấp thống kê GitHub, metrics PR, streak goals và analytics trực quan.",
+  "usecases": [
+    "Dev theo dõi sản lượng code và streak cá nhân để tăng động lực",
+    "Quản lý dự án mã nguồn mở theo dõi PR và đóng góp của team",
+    "Phân tích xu hướng hoạt động GitHub để cải thiện quy trình làm việc"
+  ],
+  "ideas": [
+    "Tích hợp hiển thị biểu đồ tiến độ hàng ngày/tháng trên dashboard cá nhân",
+    "Kết nối với Slack/Email gửi báo cáo streak và metrics hàng tuần",
+    "Phát triển tính năng so sánh hiệu suất giữa nhiều repo/account GitHub"
+  ],
+  "stars": 396,
+  "starsToday": 12,
+  "language": "TypeScript",
+  "topics": [
+    "dashboard",
+    "developer-tools",
+    "nextjs",
+    "open-source",
+    "postgresql",
+    "productivity",
+    "typescript",
+    "github-stats",
+    "supabase",
+    "tailwindcss",
+    "vercel",
+    "analytics",
+    "github-api",
+    "hacktoberfest",
+    "react",
+    "coding-streak",
+    "github-activity",
+    "self-hosted"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-07T05:32:56.967Z"
+}

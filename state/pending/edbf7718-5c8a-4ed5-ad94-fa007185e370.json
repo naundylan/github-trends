@@ -1,0 +1,44 @@
+{
+  "id": "edbf7718-5c8a-4ed5-ad94-fa007185e370",
+  "repo": "GopeedLab/gopeed",
+  "url": "https://github.com/GopeedLab/gopeed",
+  "category": "Desktop App",
+  "summary": "Gopeed là một trình quản lý tải xuống nhanh và hiện đại, hỗ trợ nhiều giao thức như HTTP, BitTorrent, HLS, FTP và ed2k, chạy trên nhiều nền tảng desktop và mobile sử dụng Golang và Flutter.",
+  "usecases": [
+    "Tải xuống nhanh các file và qua các giao thức HTTP/HTTPS",
+    "Phân phối và tải torrent/magnet với khả năng resume",
+    "Tải luồng HLS/m3u8 trên desktop và mobile"
+  ],
+  "ideas": [
+    "Kết hợp cloud storage để tự động đồng bộ tải xuống giữa các thiết bị",
+    "Thêm tính năng phân tán tải qua mạng LAN cho nhiều client",
+    "Tích hợp AI để tối ưu tốc độ chọn server và dự đoán thời gian hoàn thành"
+  ],
+  "stars": 29074,
+  "starsToday": 128,
+  "language": "Go",
+  "topics": [
+    "bittorrent",
+    "downloader",
+    "flutter",
+    "torrent",
+    "http",
+    "https",
+    "golang",
+    "android",
+    "cross-platform",
+    "ios",
+    "macos",
+    "ubuntu",
+    "windows",
+    "magnet",
+    "download-manger",
+    "downloadmanager",
+    "ed2k",
+    "ftp",
+    "hls-downloader",
+    "m3u8-downloader"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-07T05:32:56.967Z"
+}

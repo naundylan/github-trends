@@ -1,0 +1,26 @@
+{
+  "id": "5dadab8e-9af3-404c-a347-120266eff2a3",
+  "repo": "LadybirdBrowser/ladybird",
+  "url": "https://github.com/LadybirdBrowser/ladybird",
+  "category": "Desktop App",
+  "summary": "Trình duyệt web độc lập hoàn toàn viết bằng Rust, cung cấp một lựa chọn an toàn và không phụ thuộc Chromium.",
+  "usecases": [
+    "Duyệt web an toàn với khả năng chống theo dõi và bảo mật cao.",
+    "Phát triển và test trang web trên môi trường engine trình duyệt độc lập.",
+    "Học tập và đóng góp vào việc xây dựng engine trình duyệt nguồn mở."
+  ],
+  "ideas": [
+    "Kết hợp AI để tự động hóa truy cập web và tương tác trang.",
+    "Phát triển phiên bản di động của engine Ladybird.",
+    "Sử dụng làm nền tảng cho các công cụ bảo mật và phân tích mạng."
+  ],
+  "stars": 70808,
+  "starsToday": 159,
+  "language": "Rust",
+  "topics": [
+    "browser",
+    "browser-engine"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-07T05:32:56.967Z"
+}

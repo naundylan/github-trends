@@ -1,0 +1,26 @@
+{
+  "id": "9063e3b5-b5a6-44b9-9e1a-d9bf97390a1a",
+  "repo": "ashishpatel26/500-AI-Agents-Projects",
+  "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+  "category": "AI Agent/Automation",
+  "summary": "500 AI Agents Projects là bộ sưu tập các dự án ứng dụng AI agent, thể hiện cách agent trí tuệ nhân tạo thay đổi các ngành như y tế, tài chính, giáo dục và bán lẻ.",
+  "usecases": [
+    "Tự động hóa quy trình tư vấn y tế ban đầu thông qua AI agent",
+    "Phân tích dữ liệu tài chính và tạo báo cáo tự động",
+    "Hỗ trợ học tập cá nhân hóa trong hệ thống giáo dục"
+  ],
+  "ideas": [
+    "Tích hợp AI agent với CRM để tự động theo dõi và nurture khách hàng",
+    "Phát triển AI agent riêng cho ngành nông nghiệp theo dõi cây trồng và dự báo thu hoạch",
+    "Kết hợp RAG với cơ sở dữ liệu vector để cung cấp thông tin chính xác cho ứng dụng doanh nghiệp"
+  ],
+  "stars": 41148,
+  "starsToday": 77,
+  "language": "Python",
+  "topics": [
+    "ai-agents",
+    "genai"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-07T05:32:56.967Z"
+}

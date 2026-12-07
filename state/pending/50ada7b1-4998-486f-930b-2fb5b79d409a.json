@@ -1,0 +1,44 @@
+{
+  "id": "50ada7b1-4998-486f-930b-2fb5b79d409a",
+  "repo": "Asymptote-Labs/agent-beacon",
+  "url": "https://github.com/Asymptote-Labs/agent-beacon",
+  "category": "AI Agent/Automation",
+  "summary": "Lớp bộ nhớ tự cải thiện xuyên suốt cho AI agents, cung cấp khả năng ghi nhớ và tinh chỉnh liên tục trên nhiều harness cùng quan sát và telemetry.",
+  "usecases": [
+    "Giữ trữ ngữ cảnh dài hạn cho AI agents across các nền tảng khác nhau",
+    "Theo dõi và quản lý bảo mật các tương tác AI agent trong môi trường doanh nghiệp",
+    "Tích hợp với pipeline CI/CD để tự động test và cải thiện agent"
+  ],
+  "ideas": [
+    "Kết hợp với local LLMs để memory agent hoạt động offline an toàn",
+    "Xây dashboard quản lý memory health cho đội ngũ AI agents",
+    "Tự động tinh chỉnh memory agent dựa trên feedback từ thực tế"
+  ],
+  "stars": 4118,
+  "starsToday": 65,
+  "language": "Go",
+  "topics": [
+    "security-tools",
+    "agent-ai-cli",
+    "agent-security",
+    "mobile-device-management",
+    "security-information-and-event-management",
+    "security",
+    "ci",
+    "cloud",
+    "claude-code",
+    "codex",
+    "cursor",
+    "detection-engineering",
+    "browser-extension",
+    "agent-harnesses",
+    "jev",
+    "knowledge-base",
+    "memory",
+    "observability",
+    "telemetry",
+    "traces"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-07T05:32:56.967Z"
+}

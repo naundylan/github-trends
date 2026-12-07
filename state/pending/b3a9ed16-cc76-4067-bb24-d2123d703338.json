@@ -1,0 +1,26 @@
+{
+  "id": "b3a9ed16-cc76-4067-bb24-d2123d703338",
+  "repo": "ml-explore/mlx-lm",
+  "url": "https://github.com/ml-explore/mlx-lm",
+  "category": "AI/LLM",
+  "summary": "Dự án cho phép chạy các mô hình LLM trên framework MLX của Apple, tối ưu hóa hiệu suất trên thiết bị Apple Silicon với giao diện đơn giản và hỗ trợ đa dạng các mô hình ngôn ngữ.",
+  "usecases": [
+    "Chạy inference các mô hình LLM trên Mac/local devices với tốc độ cao",
+    "Phát triển và tùy chỉnh ứng dụng AI trên nền tảng Apple Silicon",
+    "Thử nghiệm các架构 LLM mới với ít mã code nhất có thể"
+  ],
+  "ideas": [
+    "Kết hợp với voice assistant cục bộ tạo chatbot riêng tư hoàn toàn",
+    "Phát triển plugin IDE để hoàn thành code dựa trên LLM chạy MLX",
+    "Tạo dashboard trực quan hóa hiệu suất inference trên các thiết bị khác nhau"
+  ],
+  "stars": 7867,
+  "starsToday": 17,
+  "language": "Python",
+  "topics": [
+    "llms",
+    "mlx"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-07T05:32:56.967Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "e4f40b60-a8a5-47ae-9546-c89e7d3d5acc",
+  "repo": "jackwener/OpenCLI",
+  "url": "https://github.com/jackwener/OpenCLI",
+  "category": "CLI Tool",
+  "summary": "Công cụ CLI sử dụng AI chuyển any website thành giao diện dòng lệnh và tự động hóa tương tác trình duyệt bằng agent AI.",
+  "usecases": [
+    "Tự động trích xuất và tương tác dữ liệu từ website thông qua lệnh CLI.",
+    "Tối ưu quy trình làm việc developer bằng kiểm soát browser bằng lệnh text.",
+    "Tạo script tự động hóa cho web mà không cần code phức tạp."
+  ],
+  "ideas": [
+    "Kết hợp với LLM cục bộ để tự động hóa web phi dựa trên văn bản.",
+    "Phát triển plugin VS Code để tương tác trực tiếp với website qua CLI.",
+    "Sử dụng cho test tự động UI/UX trên nhiều website cùng lúc."
+  ],
+  "stars": 31924,
+  "starsToday": 138,
+  "language": "JavaScript",
+  "topics": [
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "cli",
+    "browser-automation",
+    "browser-use",
+    "playwright"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-07T05:32:56.967Z"
+}

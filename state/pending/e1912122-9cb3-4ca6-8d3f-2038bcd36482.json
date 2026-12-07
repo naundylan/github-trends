@@ -1,0 +1,23 @@
+{
+  "id": "e1912122-9cb3-4ca6-8d3f-2038bcd36482",
+  "repo": "jesdga95/basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "category": "AI/LLM",
+  "summary": "Engine inference local tối ưu cho Blackwell, chạy nhanh mô hình AI/LLM trên phần cứng NVIDIA Blackwell.",
+  "usecases": [
+    "Chạy LLM cục bộ trên máy tính Blackwell với latency thấp",
+    "Triển khai inference cho các ứng dụng AI cần bảo mật dữ liệu",
+    "Hỗ trợ nghiên cứu và phát triển mô hình trên hardware mới"
+  ],
+  "ideas": [
+    "Tối ưu cho đa luồng inference trên nhiều GPU Blackwell",
+    "Kết hợp với các framework AI như PyTorch/TensorRT",
+    "Phát triển wrapper cho các ngôn ngữ cao cấp"
+  ],
+  "stars": 3555,
+  "starsToday": 304,
+  "language": "C++",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-07T05:32:56.967Z"
+}
