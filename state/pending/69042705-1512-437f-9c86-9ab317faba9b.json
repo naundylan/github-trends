@@ -1,0 +1,30 @@
+{
+  "id": "69042705-1512-437f-9c86-9ab317faba9b",
+  "repo": "vinta/awesome-python",
+  "url": "https://github.com/vinta/awesome-python",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Danh sách tổng hợp hàng ngàn thư viện, framework và tool Python để phát triển nhanh chóng cho mọi nhu cầu.",
+  "usecases": [
+    "Tìm nhanh library phù hợp cho việc xử lý dữ liệu, web scraping hoặc AI.",
+    "Khởi tạo dự án mới với stack đã được kiểm chứng.",
+    "Học tập và tham khảo các tool Python cho các lĩnh vực khác nhau."
+  ],
+  "ideas": [
+    "Tạo boilerplate dự án Python tích hợp các library nổi tiếng cho từng use case cụ thể.",
+    "Phát triển extension cho VS Code hiển thị danh sách tool phù hợp khi gõ lệnh.",
+    "Sử dụng làm tài liệu tham khảo cho nội khóa học Python tự học."
+  ],
+  "stars": 338836,
+  "starsToday": 295,
+  "language": "Python",
+  "topics": [
+    "awesome",
+    "python",
+    "python-frameworks",
+    "python-libraries",
+    "python-tools",
+    "awesome-list"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-08T21:05:39.698Z"
+}

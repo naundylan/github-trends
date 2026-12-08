@@ -1,0 +1,27 @@
+{
+  "id": "d8c76b8e-bbd3-47bf-9367-f28fa2b2e32b",
+  "repo": "rust-lang/rust",
+  "url": "https://github.com/rust-lang/rust",
+  "category": "Developer Tool",
+  "summary": "Rust là ngôn ngữ lập trình hệ thống nhấn mạnh an toàn bộ nhớ, hiệu suất và concurrent, được dùng để xây dựng phần mềm cơ sở hạ tầng đáng tin cậy.",
+  "usecases": [
+    "Xây dựng hệ thống mạng và công cụ hệ điều hành (ví dụ: curl, git).",
+    "Phát triển ứng dụng blockchain và smart contract.",
+    "Tạo dịch vụ backend high-performance với zero-cost abstractions."
+  ],
+  "ideas": [
+    "Triển khai hệ thống file system phân tán an toàn.",
+    "Xây dựng trình biên dịch hoặc công cụ static analysis cho các ngôn ngữ khác.",
+    "Phát triển ứng IoT edge computing với tài nguyên hạn chế."
+  ],
+  "stars": 122566,
+  "starsToday": 70,
+  "language": "Rust",
+  "topics": [
+    "rust",
+    "compiler",
+    "language"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-08T21:05:39.698Z"
+}

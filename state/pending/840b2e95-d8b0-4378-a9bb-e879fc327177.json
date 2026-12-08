@@ -1,0 +1,31 @@
+{
+  "id": "840b2e95-d8b0-4378-a9bb-e879fc327177",
+  "repo": "ZhuLinsen/daily_stock_analysis",
+  "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+  "category": "AI/LLM",
+  "summary": "Hệ thống phân tích chứng khoán đa thị trường được LLM điều khiển, tích hợp dữ liệu đa nguồn, tin tức tài chính thời gian thực, bảng điều khiển quyết định và tự động推送 thông báo, hỗ trợ chạy định kỳ miễn phí chi phí server.",
+  "usecases": [
+    "Phân tích tự động các cổ phiếu và thị trường tài chính đa quốc gia.",
+    "Theo dõi tin tức tài chính và xuất tín hiệu giao dịch dựa trên phân tích LLM.",
+    "Cấu hình báo cáo định kỳ gửi về email/điện thoại mà không cần chi phí server."
+  ],
+  "ideas": [
+    "Kết hợp dữ liệu IoT để phân tích tác động môi trường lên biến động giá cổ phiếu.",
+    "Phát triển bot giao dịch tự động dựa trên các tín hiệu quyết định của LLM.",
+    "Tạo phiên bản đa ngôn ngữ cho các thị trường tài chính toàn cầu."
+  ],
+  "stars": 76870,
+  "starsToday": 245,
+  "language": "Python",
+  "topics": [
+    "aigc",
+    "llm",
+    "quant",
+    "quantitative-trading",
+    "a-stock",
+    "ai-agent",
+    "quantitative-finance"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-08T21:05:39.698Z"
+}

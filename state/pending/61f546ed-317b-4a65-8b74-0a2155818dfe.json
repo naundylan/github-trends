@@ -1,0 +1,27 @@
+{
+  "id": "61f546ed-317b-4a65-8b74-0a2155818dfe",
+  "repo": "elastic/elasticsearch",
+  "url": "https://github.com/elastic/elasticsearch",
+  "category": "Database",
+  "summary": "Elasticsearch là một bộ máy tìm kiếm phân tán mã nguồn mở, cho phép tìm kiếm, phân tích và trực quan hóa dữ liệu lớn gần thời gian thực.",
+  "usecases": [
+    "Tìm kiếm toàn văn bản cho ứng dụng web và di động.",
+    "Lưu trữ và phân tích log hệ thống (ví dụ: ELK stack).",
+    "Phân tích dữ liệu sự kiện và đo lường hiệu suất ứng dụng trong thời gian thực."
+  ],
+  "ideas": [
+    "Kết hợp với AI để đề xuất nội dung dựa trên hành vi người dùng.",
+    "Xây dựng dashboard giám sát an ninh mạng real-time.",
+    "Tạo hệ thống đề xuất tìm kiếm cho kho dữ liệu sản phẩm lớn."
+  ],
+  "stars": 79068,
+  "starsToday": 71,
+  "language": "Java",
+  "topics": [
+    "elasticsearch",
+    "java",
+    "search-engine"
+  ],
+  "notePath": "notes/Database.md",
+  "createdAt": "2026-12-08T21:05:39.698Z"
+}

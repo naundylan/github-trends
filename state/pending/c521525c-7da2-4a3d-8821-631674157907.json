@@ -1,0 +1,44 @@
+{
+  "id": "c521525c-7da2-4a3d-8821-631674157907",
+  "repo": "sickn33/agentic-awesome-skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Thư viện chứa hơn 3.000 kỹ năng reusable cho AI agents, tương tác với Claude Code, Codex, Cursor và Gemini CLI, hỗ trợ tìm kiếm catalog cục bộ, lựa chọn tự động bởi agent và xem trước kế hoạch thực thi.",
+  "usecases": [
+    "Tự động hóa các tác vụ lập trình lặp đi lặp lại như refactor code, tạo boilerplate và review code",
+    "Tích hợp vào workflow phát triển phần mềm để tăng tốc độ viết code và giảm công sức thủ công",
+    "Tạo ra các agent tự động hóa cho các dự án dữ liệu, DevOps hoặc nghiên cứu"
+  ],
+  "ideas": [
+    "Kết hợp với local LLM để chạy hoàn toàn offline các kỹ năng AI trên máy cá nhân",
+    "Phát triển plugin cho IDE phổ biến (VS Code, JetBrains) để gọi trực tiếp các skill từ library",
+    "Tạo hệ thống ranking và đánh giá kỹ năng dựa trên hiệu suất và ngữ cảnh dự án cụ thể"
+  ],
+  "stars": 51141,
+  "starsToday": 114,
+  "language": "Python",
+  "topics": [
+    "agentic-skills",
+    "ai-agents",
+    "antigravity",
+    "claude-code",
+    "mcp",
+    "ai-workflows",
+    "codex-cli",
+    "developer-tools",
+    "gemini-cli",
+    "skill-library",
+    "agent-skills",
+    "ai-agent-skills",
+    "antigravity-skills",
+    "claude-code-skills",
+    "codex-skills",
+    "cursor-skills",
+    "gemini-skills",
+    "ai-coding",
+    "cursor",
+    "kiro"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-08T21:05:39.698Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "d9a36400-eb53-4a18-b51d-564a944850df",
+  "repo": "jamiepine/voicebox",
+  "url": "https://github.com/jamiepine/voicebox",
+  "category": "AI/LLM",
+  "summary": "Studio AI giọng nói mã nguồn mở cho phép sao chép giọng nói, tạo bản ghi và sinh giọng nói bằng mô hình TTS/Qwen3.",
+  "usecases": [
+    "Sao chép giọng nói cá nhân cho nội dung sáng tạo",
+    "Tạo bản ghi tự động cho video và podcast",
+    "Phát triển ứng dụng trợ lý giọng nói cá nhân hóa"
+  ],
+  "ideas": [
+    "Kết hợp với mô hình tạo hình ảnh AI để tạo video có lời kể tự động",
+    "Nền tảng ghi âm và chỉnh sửa giọng nói cho game indie",
+    "Bot thu thập ý kiến khách hàng qua tương tác giọng nói bằng AI"
+  ],
+  "stars": 62072,
+  "starsToday": 88,
+  "language": "Python",
+  "topics": [
+    "ai",
+    "voice-clone",
+    "qwen3-tts",
+    "voice-ai",
+    "whisper",
+    "qwen3-tts-ui",
+    "cuda",
+    "mlx"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-08T21:05:39.698Z"
+}

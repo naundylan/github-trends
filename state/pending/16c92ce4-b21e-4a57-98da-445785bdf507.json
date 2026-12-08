@@ -1,0 +1,33 @@
+{
+  "id": "16c92ce4-b21e-4a57-98da-445785bdf507",
+  "repo": "nodejs/node",
+  "url": "https://github.com/nodejs/node",
+  "category": "Developer Tool",
+  "summary": "Thời gian chạy JavaScript cho phép phát triển ứng dụng backend, CLI và microservice nhanh chóng và linh hoạt.",
+  "usecases": [
+    "Xây dựng API REST cho web ứng dụng",
+    "Tạo các lệnh CLI tự động cho quy trình phát triển",
+    "Chạy microservice lightweight với tốc độ cao"
+  ],
+  "ideas": [
+    "Deploy Node.js functions tại edge computing cho latency thấp",
+    "Kết hợp WebAssembly để tăng hiệu năng thực thi JavaScript",
+    "Runtime đa ngôn ngữ hỗ trợ TypeScript và JavaScript đồng thời trong một project"
+  ],
+  "stars": 123728,
+  "starsToday": 79,
+  "language": "JavaScript",
+  "topics": [
+    "nodejs",
+    "javascript",
+    "node",
+    "js",
+    "runtime",
+    "mit",
+    "linux",
+    "macos",
+    "windows"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-08T21:05:39.698Z"
+}

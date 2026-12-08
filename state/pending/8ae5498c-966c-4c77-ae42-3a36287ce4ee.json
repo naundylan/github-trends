@@ -1,0 +1,41 @@
+{
+  "id": "8ae5498c-966c-4c77-ae42-3a36287ce4ee",
+  "repo": "Panniantong/Agent-Reach",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "category": "AI Agent/Automation",
+  "summary": "Một công cụ CLI cho phép agent AI truy cập và tìm kiếm dữ liệu từ Twitter, Reddit, YouTube, GitHub, Bilibili và XiaoHongShu mà không cần phí API.",
+  "usecases": [
+    "Tự động hóa thu thập tin tức từ Twitter và Reddit cho agent AI.",
+    "Trích xuất transcript YouTube và tìm kiếm nội dung Bilibili/XiaoHongShu cho nghiên cứu.",
+    "Cung cấp dữ liệu đa nền tảng cho agent tự luận hoặc tạo nội dung."
+  ],
+  "ideas": [
+    "Kết hợp với Claude Code hoặc Cursor để tạo một agent tự hành toàn bộ quy trình nghiên cứu thị trường.",
+    "Phát triển một dashboard CLI hiển thị kết quả tìm kiếm thời gian thực từ nhiều nền tảng.",
+    "Sử dụng làm foundation cho agent tự động hóa marketing đa nền tảng."
+  ],
+  "stars": 118710,
+  "starsToday": 809,
+  "language": "Python",
+  "topics": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "cli",
+    "cursor",
+    "free-api",
+    "llm-tools",
+    "mcp",
+    "python",
+    "reddit-scraper",
+    "twitter-scraper",
+    "web-scraper",
+    "xiaohongshu",
+    "youtube-transcript"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-08T21:05:39.698Z"
+}
