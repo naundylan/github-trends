@@ -1,0 +1,23 @@
+{
+  "id": "5eeef27d-4653-47b7-845c-f56bf6c2bfda",
+  "repo": "simplifaisoul/osiris",
+  "url": "https://github.com/simplifaisoul/osiris",
+  "category": "Data Visualization",
+  "summary": "Một nền tảng mã nguồn mở toàn cầu cho tình báo thời gian thực, cung cấp bảng điều khiển OSINT thay thế cho Palantir.",
+  "usecases": [
+    "Theo dõi và phân tích dữ liệu tình báo từ nhiều nguồn mở theo thời gian thực.",
+    "Nghiên cứu an nheim mạng và truy cập dữ liệu đa phương tiện.",
+    "Phân tích địa lý và trực quan hóa mối quan hệ giữa các thực thể."
+  ],
+  "ideas": [
+    "Kết hợp với các mô hình AI để tự động đánh dấu mối quan hệ và phát hiện bất thường trong dữ liệu OSINT.",
+    "Triển khai làm dashboard cá nhân cho an nheim mạng gia đình hoặc doanh nghiệp nhỏ.",
+    "Xuất dữ liệu ra các định dạng báo cáo chuẩn ngành (PDF/Excel) để phân tích ngoài môi trường."
+  ],
+  "stars": 12177,
+  "starsToday": 53,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2026-12-08T06:03:53.602Z"
+}

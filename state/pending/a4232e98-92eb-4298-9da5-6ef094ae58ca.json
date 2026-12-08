@@ -1,0 +1,23 @@
+{
+  "id": "a4232e98-92eb-4298-9da5-6ef094ae58ca",
+  "repo": "google-labs-code/design.md",
+  "url": "https://github.com/google-labs-code/design.md",
+  "category": "Documentation/Learning Resource",
+  "summary": "Một định dạng markdown design.md để mô tả hệ thống thiết kế trực quan, giúp các agent có hiểu biết mã nguồn liên tục và có cấu trúc về hệ thống design system.",
+  "usecases": [
+    "Giúp AI hiểu và duy trì nhất quán cho các dự án design system",
+    "Tích hợp với các agent coding để tạo code tuân theo identité trực quan",
+    "Dành cho các team muốn tự động hóa quy định giao diện dự án"
+  ],
+  "ideas": [
+    "Tạo plugin cho VS Code hiển thị design.md như một hướng dẫn trực quan",
+    "Kết hợp với CI/CD để validate consistency giữa design.md và code thực tế",
+    "Phát triển mẫu starter template cho các dự án mới sử dụng design.md"
+  ],
+  "stars": 29726,
+  "starsToday": 60,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Documentation-Learning-Resource.md",
+  "createdAt": "2026-12-08T06:03:53.602Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "256e7f5c-3ec3-41fd-ab76-7e560d49b0a4",
+  "repo": "jackwener/OpenCLI",
+  "url": "https://github.com/jackwener/OpenCLI",
+  "category": "AI Agent/Automation",
+  "summary": "OpenCLI cho phép chuyển đổi bất kỳ website nào thành giao diện CLI và sử dụng AI agent để tự động hóa truy cập browser đã đăng nhập.",
+  "usecases": [
+    "Tự động trích xuất dữ liệu từ website bằng AI agent với trạng thái login đã lưu.",
+    "Chuyển đổi nội dung website thành lệnh CLI để tự động hóa tác vụ lặp lại.",
+    "Tích hợp với Playwright để tự động hóa tương tác browser theo cách thức CLI."
+  ],
+  "ideas": [
+    "Kết hợp với các framework tự động hóa test (Cypress, Playwright) để tạo script test tự động từ URL.",
+    "Phát triển plugin cho IDE để thực thi các lệnh CLI trực tiếp từ mã nguồn.",
+    "Tạo hệ thống phân phối nội dung tự động bằng cách kết hợp AI agent với các dịch vụ publish khác."
+  ],
+  "stars": 32363,
+  "starsToday": 124,
+  "language": "JavaScript",
+  "topics": [
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "cli",
+    "browser-automation",
+    "browser-use",
+    "playwright"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-08T06:03:53.602Z"
+}

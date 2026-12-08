@@ -1,0 +1,44 @@
+{
+  "id": "ee76c05b-4c7a-4b6e-b97f-9c8431209d9f",
+  "repo": "yamadashy/repomix",
+  "url": "https://github.com/yamadashy/repomix",
+  "category": "Developer Tool",
+  "summary": "Một công cụ TypeScript đóng gói toàn bộ repository thành một file duy nhất thân thiện với AI, dùng để đưa codebase cho Large Language Models.",
+  "usecases": [
+    "Nạp toàn bộ codebase vào ChatGPT/Claude để phân tích hoặc review code",
+    "Dùng cho các prompt engineering cần context toàn dự án",
+    "Chia sẻ mã nguồn với AI tools mà không lo mất cấu trúc file"
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng AI để tự động tạo tài liệu dự án",
+    "Tạo endpoint API để repo có thể được nạp trực tiếp qua URL",
+    "Phát triển chế độ tối ưu hóa file cho các model có token limit thấp"
+  ],
+  "stars": 29723,
+  "starsToday": 55,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "llm",
+    "generative-ai",
+    "chatgpt",
+    "claude",
+    "developer-tools",
+    "chatbot",
+    "gpt",
+    "openai",
+    "javascript",
+    "nodejs",
+    "typescript",
+    "anthropic",
+    "gemini",
+    "language-model",
+    "artificial-intelligence",
+    "genai",
+    "deepseek",
+    "llama",
+    "mcp"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-08T06:03:53.602Z"
+}

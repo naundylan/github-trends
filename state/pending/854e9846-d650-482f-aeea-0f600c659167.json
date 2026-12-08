@@ -1,0 +1,44 @@
+{
+  "id": "854e9846-d650-482f-aeea-0f600c659167",
+  "repo": "GopeedLab/gopeed",
+  "url": "https://github.com/GopeedLab/gopeed",
+  "category": "Productivity/Personal Tool",
+  "summary": "Gopeed là một trình quản lý tải nhanh và hiện đại cho HTTP, BitTorrent, Magnet, HLS, FTP và ed2k, được xây dựng trên Golang và Flutter, hỗ trợ đa nền tảng (Windows, macOS, Linux, Android, iOS).",
+  "usecases": [
+    "Tải xuống các file lớn qua HTTP/HTTPS với tốc độ tối ưu.",
+    "Phát và tải luồng HLS/M3U8 cho video online.",
+    "Tải torrent và magnet link một cách giao diện giao chéo trên desktop và mobile."
+  ],
+  "ideas": [
+    "Tích hợp với các dịch vụ đám mây (AWS S3, Google Drive) để tải trực tiếp lên storage.",
+    "Thêm hỗ trợ đồng bộ tải giữa desktop và mobile qua tài khoản người dùng.",
+    "Sử dụng GPU acceleration cho mã hóa/video processing khi tải HLS."
+  ],
+  "stars": 29201,
+  "starsToday": 155,
+  "language": "Go",
+  "topics": [
+    "bittorrent",
+    "downloader",
+    "flutter",
+    "torrent",
+    "http",
+    "https",
+    "golang",
+    "android",
+    "cross-platform",
+    "ios",
+    "macos",
+    "ubuntu",
+    "windows",
+    "magnet",
+    "download-manger",
+    "downloadmanager",
+    "ed2k",
+    "ftp",
+    "hls-downloader",
+    "m3u8-downloader"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-08T06:03:53.602Z"
+}

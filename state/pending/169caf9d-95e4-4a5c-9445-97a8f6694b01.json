@@ -1,0 +1,23 @@
+{
+  "id": "169caf9d-95e4-4a5c-9445-97a8f6694b01",
+  "repo": "jesdga95/basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "category": "AI/LLM",
+  "summary": "jesdga95/basalt là một engine inference cục bộ tối ưu cho phần cứng NVIDIA Blackwell, cung cấp tốc độ và hiệu suất cao cho các mô hình AI.",
+  "usecases": [
+    "Chạy các mô hình LLM cục bộ trên các máy chủ Blackwell với độ trễ thấp",
+    "Tích hợp vào các ứng dụng đòi hỏi xử lý thời thực cho AI",
+    "Phát triển các dịch vụ AI nội bộ an toàn dữ liệu cho doanh nghiệp"
+  ],
+  "ideas": [
+    "Tối ưu hóa engine cho các mô hình đa phương thức trên Blackwell",
+    "Kết hợp với các framework AI khác như TensorRT để tăng tốc",
+    "Xây dựng giao diện quản lý inference đa mô hình trên hardware Blackwell"
+  ],
+  "stars": 4179,
+  "starsToday": 523,
+  "language": "C++",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-08T06:03:53.602Z"
+}

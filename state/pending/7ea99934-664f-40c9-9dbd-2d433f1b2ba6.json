@@ -1,0 +1,39 @@
+{
+  "id": "7ea99934-664f-40c9-9dbd-2d433f1b2ba6",
+  "repo": "ffroliva/gflow-cli",
+  "url": "https://github.com/ffroliva/gflow-cli",
+  "category": "CLI Tool",
+  "summary": "CLI và MCP server để tạo video Veo 3.1 và hình ảnh Imagen/Nano Banana thông qua Google Flow, tích hợp với Claude Code, Cursor, VS Code và terminal.",
+  "usecases": [
+    "Tạo video từ văn bản bằng Veo 3.1 trực tiếp trong terminal",
+    "Tạo hình ảnh chất lượng cao bằng Imagen/Nano Banana từ Claude Code",
+    "Tích hợp vào quy trình AI agent để tự động sinh multimedia"
+  ],
+  "ideas": [
+    "Kết hợp với automation để tạo nội dung tự động cho social media và video ngắn",
+    "Sử dụng làm backend cho công cụ tạo video cá nhân hóa dựa trên prompt",
+    "Tích hợp với các agent AI khác để tạo multimedia theo workflow phức tạp"
+  ],
+  "stars": 1718,
+  "starsToday": 111,
+  "language": "Python",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "google-flow",
+    "imagen",
+    "mcp",
+    "mcp-server",
+    "python",
+    "veo",
+    "video-generation",
+    "codex",
+    "cursor",
+    "model-context-protocol",
+    "nano-banana",
+    "veo-3"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-08T06:03:53.602Z"
+}

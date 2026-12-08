@@ -1,0 +1,23 @@
+{
+  "id": "f450461e-6b44-4644-9ab7-8f96285df3c8",
+  "repo": "qist/tvbox",
+  "url": "https://github.com/qist/tvbox",
+  "category": "Other",
+  "summary": "Một tập hợp cấu hình TVBox cho OK影视, cho phép người dùng tùy chỉnh và sử dụng trên các thiết bị TV Box.",
+  "usecases": [
+    "Cấu hình TVBox để truy cập các kênh nội dung phim/viết tường OK影视.",
+    "Tùy chỉnh danh sách phát và nguồn phát trực tiếp cho thiết bị Android TV.",
+    "Chia sẻ và đồng bộ cấu hình giữa nhiều thiết bị TV Box."
+  ],
+  "ideas": [
+    "Tự động hóa việc cập nhật cấu hình TVBox định kỳ thông qua scripts kết hợp với Git.",
+    "Xây dựng giao diện web quản lý nhiều cấu hình TVBox cho các phòng khách hoặc doanh nghiệp lưu trú.",
+    "Kết hợp với các dịch vụ phát trực tiếp khác để tạo ra một nền tảng truy cập nội tập thống nhất."
+  ],
+  "stars": 13714,
+  "starsToday": 43,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-08T06:03:53.602Z"
+}
