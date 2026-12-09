@@ -1,0 +1,44 @@
+{
+  "id": "71cd1ce8-8cbc-4178-a3c0-4b0cacca974a",
+  "repo": "yamadashy/repomix",
+  "url": "https://github.com/yamadashy/repomix",
+  "category": "Developer Tool",
+  "summary": "Công cụ đóng gói toàn bộ repository thành một file duy nhất dễ dàng tiêu thụ bởi Large Language Models (LLMs).",
+  "usecases": [
+    "Chuẩn bị codebase để phân tích bởi AI để review hoặc debug.",
+    "Tích hợp vào pipeline CI để gửi mã nguồn cho các trợ lý code tự động.",
+    "Dễ dàng chia sẻ cấu trúc dự án với các model AI mà không cần repository đầy đủ."
+  ],
+  "ideas": [
+    "Kết hợp với prompt engineering để tạo báo cáo tự động về chất lượng code.",
+    "Sử dụng làm context cho code completion cá nhân hóa trên IDE.",
+    "Tạo dữ liệu huấn luyện cho các model chuyên về phát triển phần mềm."
+  ],
+  "stars": 29756,
+  "starsToday": 31,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "llm",
+    "generative-ai",
+    "chatgpt",
+    "claude",
+    "developer-tools",
+    "chatbot",
+    "gpt",
+    "openai",
+    "javascript",
+    "nodejs",
+    "typescript",
+    "anthropic",
+    "gemini",
+    "language-model",
+    "artificial-intelligence",
+    "genai",
+    "deepseek",
+    "llama",
+    "mcp"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-09T08:51:40.375Z"
+}

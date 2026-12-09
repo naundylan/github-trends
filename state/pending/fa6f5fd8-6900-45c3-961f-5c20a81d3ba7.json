@@ -1,0 +1,32 @@
+{
+  "id": "fa6f5fd8-6900-45c3-961f-5c20a81d3ba7",
+  "repo": "cactus-compute/cactus",
+  "url": "https://github.com/cactus-compute/cactus",
+  "category": "AI/LLM",
+  "summary": "Cactus cung cấp trí thông minh agentic, giọng nói và thị giác cho thiết bị tiêu dùng, với kích thước dưới 50MB và chạy trên thiết bị biên",
+  "usecases": [
+    "Triển khai trợ lý giọng nói trên thiết bị di động/embedded mà không cần kết nối internet",
+    "Phát triển ứng dụng thị giác máy tính trên thiết bị biên cho an ninh hoặc tự động hóa",
+    "Tạo các hàm gọi tool (function calling) trên thiết bị với mô hình LLM nhẹ"
+  ],
+  "ideas": [
+    "Kết hợp với hệ thống home automation để tạo các lệnh giọng nói tùy chỉnh trên cục bộ",
+    "Phát triển thiết bị theo dõi sức khỏe mang trên người với phân tích giọng nói và thị giác cục bộ",
+    "Xây dựng nền tảng AI cho xe tự lái cần xử lý dữ liệu thị giác và giọng nói trong thời gian thực trên thiết bị"
+  ],
+  "stars": 15301,
+  "starsToday": 66,
+  "language": "Python",
+  "topics": [
+    "cactus",
+    "llm",
+    "on-device-ai",
+    "edge-ai",
+    "foundation-model",
+    "function-calling",
+    "tinyml",
+    "tool-calling"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-09T08:51:40.375Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "d3442a07-435a-4c5e-824a-1cbcdeac72c8",
+  "repo": "GopeedLab/gopeed",
+  "url": "https://github.com/GopeedLab/gopeed",
+  "category": "CLI Tool",
+  "summary": "Trình quản lý tải nhanh đa nền tảng hỗ trợ HTTP, BitTorrent, Magnet, HLS/m3u8, FTP và ed2k, xây dựng bằng Golang và Flutter.",
+  "usecases": [
+    "Tải nhanh file và stream đa giao thức trên các hệ điều hành",
+    "Quản lý tiến độ tải torrent và HLS với giao diện cross-platform",
+    "Thay thế các downloader truyền thống với hiệu năng cao"
+  ],
+  "ideas": [
+    "Tích hợp lưu trữ đám mây cho lịch sử tải và khôi phục",
+    "Phát triển phiên bản terminal-only cho môi trường server",
+    "Tối ưu tốc độ tải dựa trên điều kiện mạng thời thực"
+  ],
+  "stars": 29437,
+  "starsToday": 178,
+  "language": "Go",
+  "topics": [
+    "bittorrent",
+    "downloader",
+    "flutter",
+    "torrent",
+    "http",
+    "https",
+    "golang",
+    "android",
+    "cross-platform",
+    "ios",
+    "macos",
+    "ubuntu",
+    "windows",
+    "magnet",
+    "download-manger",
+    "downloadmanager",
+    "ed2k",
+    "ftp",
+    "hls-downloader",
+    "m3u8-downloader"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-09T08:51:40.375Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2f5b4311-3c06-429c-b6f1-fe1df984fd0d",
+  "repo": "jackwener/OpenCLI",
+  "url": "https://github.com/jackwener/OpenCLI",
+  "category": "AI Agent/Automation",
+  "summary": "OpenCLI là công cụ CLI cho phép tự động hóa Chrome và tương tác với trang web, cung cấp 170+ adapter để AI agents như Claude Code, Cursor thực hiện tác vụ tự động trên trình duyệt.",
+  "usecases": [
+    "Tự động hóa tác vụ trên web cho AI agents (ví dụ: nhập liệu, click, thu thập dữ liệu) thông qua CLI.",
+    "Kết hợp với Claude Code hoặc Cursor để phát triển tự động hóa quy trình phát triển phần mềm.",
+    "Tạo ra các bot tương tác với trang web cụ thể sử dụng 170+ built-in adapters."
+  ],
+  "ideas": [
+    "Tự động xây dựng và test web apps thông qua AI agents điều khiển trình duyệt.",
+    "Tạo ra công cụ nội bộ tự động hóa nhập liệu/giám sát website cho doanh nghiệp.",
+    "Kết hợp với RPA (Robotic Process Automation) để tự động hóa quy trình đa bước trên web."
+  ],
+  "stars": 32946,
+  "starsToday": 575,
+  "language": "JavaScript",
+  "topics": [
+    "ai-agent",
+    "ai-agents",
+    "ai-tools",
+    "cli",
+    "browser-automation",
+    "browser-use",
+    "playwright",
+    "agent-browser",
+    "automation",
+    "chrome-extension",
+    "claude-code",
+    "cursor",
+    "developer-tools",
+    "mcp",
+    "opencli",
+    "web-automation"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-09T08:51:40.375Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "948aa8e6-da30-4e2d-a5d5-6fb7e0d3391c",
+  "repo": "affaan-m/ECC",
+  "url": "https://github.com/affaan-m/ECC",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ thống tối ưu hiệu năng cho agent harness, tập trung vào kỹ năng, bộ nhớ, bảo mật và phát triển nghiên cứu cho Claude Code, Codex, Opencode và Cursor.",
+  "usecases": [
+    "Tăng tốc độ và độ chính xác của agent code AI trong tác vụ phức tạp.",
+    "Cung cấp bộ nhớ và kỹ năng có ngữ cảnh cho model LLM trong môi trường phát triển.",
+    "Tối ưu chi phí và thời gian chạy cho tác vụ tự động hóa dựa trên LLM."
+  ],
+  "ideas": [
+    "Tích hợp với framework agent mở source để cải thiện khả năng lên kế hoạch.",
+    "Phát chế độ 'tự học' từ lịch sử tác vụ để cải thiện hiệu suất sau này.",
+    "Tạo báo cáo phân tích hiệu suất cho team sử dụng tool code AI."
+  ],
+  "stars": 319790,
+  "starsToday": 1192,
+  "language": "JavaScript",
+  "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "productivity"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-09T08:51:40.375Z"
+}

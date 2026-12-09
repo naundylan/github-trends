@@ -1,0 +1,34 @@
+{
+  "id": "5f95e8df-9c4e-4e41-8456-921c8c8fdd3c",
+  "repo": "BurntSushi/ripgrep",
+  "url": "https://github.com/BurntSushi/ripgrep",
+  "category": "CLI Tool",
+  "summary": "ripgrep là công cụ CLI hiệu quả dùng để tìm kiếm quy mô récursive trong thư mục bằng regex, tự động tuân thủ file .gitignore",
+  "usecases": [
+    "Tìm kiếm nhanh các đoạn code hoặc nội dung trong repository lớn với respect gitignore",
+    "Thay thế grep truyền thống trong quy trình phát triển phần mềm hàng ngày",
+    "Tích hợp vào scripts tự động hóa để tìm và xử lý tệp dựa trên pattern regex"
+  ],
+  "ideas": [
+    "Kết hợp ripgrep với các plugin IDE để tạo tìm kiếm code thông minh",
+    "Xây dựng script tự động hóa bảo trì dự án để phát hiện file không cần thiết",
+    "Tích hợp với hệ thống quản lý repository để cải thiện quy workflow tìm code"
+  ],
+  "stars": 70990,
+  "starsToday": 68,
+  "language": "Rust",
+  "topics": [
+    "ripgrep",
+    "recursively-search",
+    "search",
+    "regex",
+    "gitignore",
+    "grep",
+    "command-line-tool",
+    "command-line",
+    "cli",
+    "rust"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-09T08:51:40.375Z"
+}

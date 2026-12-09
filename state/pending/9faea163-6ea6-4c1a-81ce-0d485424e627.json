@@ -1,0 +1,23 @@
+{
+  "id": "9faea163-6ea6-4c1a-81ce-0d485424e627",
+  "repo": "jesdga95/basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "category": "AI/LLM",
+  "summary": "Basalt là máy chủ inference cục bộ tối ưu cho NVIDIA Blackwell, cho phép chạy các mô hình AI/LLM trực tiếp trên phần cứng với hiệu suất cao.",
+  "usecases": [
+    "Chạy các mô hình LLM cục bộ trên hardware NVIDIA Blackwell mà không cần đám mây.",
+    "Giảm trễ (latency) cho các ứng dụng AI cần phản hồi tức thì.",
+    "Tích hợp vào các quy trình inference riêng tư hoặc doanh nghiệp với dữ liệu nhạy cảm."
+  ],
+  "ideas": [
+    "Phát triển desktop AI assistant chạy cục bộ trên các workstation Blackwell.",
+    "Kết hợp với các framework local LLM để tạo ra inference pipeline cá nhân.",
+    "Ứng dụng trong các ngành yêu cầu dữ liệu không được gửi lên đám mây (y tế, tài chính)."
+  ],
+  "stars": 4795,
+  "starsToday": 618,
+  "language": "C++",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-09T08:51:40.375Z"
+}

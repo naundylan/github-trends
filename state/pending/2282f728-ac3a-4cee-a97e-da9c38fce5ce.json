@@ -1,0 +1,23 @@
+{
+  "id": "2282f728-ac3a-4cee-a97e-da9c38fce5ce",
+  "repo": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "category": "AI Agent/Automation",
+  "summary": "Công cụ Agent Python giúp thiết kế và cấu trúc lại quy trình, ý tưởng hoặc vấn đề vào workspace ICM với cấu trúc thư mục như kiến trúc Agent.",
+  "usecases": [
+    "Tự động hóa tổ chức thư mục dự án theo cấu trúc kiến thức Agent.",
+    "Thiết kế quy trình làm việc cho dự án AI hoặc phát triển phần mềm.",
+    "Tích hợp vào pipeline CI/CD để tái cấu trúc mã nguồn tự động."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để sinh cấu trúc dự án từ mô tả yêu cầu.",
+    "Phát triển plugin VS Code để preview cấu trúc ICM trực tiếp trong editor.",
+    "Tạo dashboard giám sát tổ chức repository theo thời gian thực."
+  ],
+  "stars": 10293,
+  "starsToday": 1709,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-09T08:51:40.375Z"
+}
