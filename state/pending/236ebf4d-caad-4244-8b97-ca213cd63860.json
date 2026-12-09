@@ -1,0 +1,28 @@
+{
+  "id": "236ebf4d-caad-4244-8b97-ca213cd63860",
+  "repo": "hindsightai/hindsight",
+  "url": "https://github.com/hindsightai/hindsight",
+  "category": "AI Agent/Automation",
+  "summary": "Hindsight cung cấp cơ chế ghi nhớ dài hạn cho AI agents, cho phép chúng học hỏi và duy trì ngữ cảnh qua các phiên tương tác.",
+  "usecases": [
+    "Tạo agent có khả năng nhớ lịch sử tương tác để đưa ra quyết định tốt hơn",
+    "Tích hợp với các framework agent như LangChain hoặc AutoGen để quản lý trạng thái",
+    "Phát triển ứng dụng AI companion ghi nhớ偏好 người dùng"
+  ],
+  "ideas": [
+    "Kết hợp với RAG để mở rộng bộ nhớ ngoài chuỗi ngữ cảnh",
+    "Xây dựng plugin lưu trữ memory vào vector database",
+    "Sử dụng làm lớp nền tảng cho các agent đa tác vụ có tính cá nhân hóa"
+  ],
+  "stars": 68330,
+  "starsToday": 1563,
+  "language": "Python",
+  "topics": [
+    "agentic-ai",
+    "memory",
+    "agents",
+    "ai-memory"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-09T23:50:18.924Z"
+}

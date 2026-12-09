@@ -1,0 +1,26 @@
+{
+  "id": "d06122bf-d359-401f-a395-1a5e43d3fec7",
+  "repo": "monid-ai/monid",
+  "url": "https://github.com/monid-ai/monid",
+  "category": "Developer Tool",
+  "summary": "Monid cung cấp giao diện và công cụ giúp developers dễ dàng truy cập OpenRouter cho các agent tools, đơn giản hóa việc kết nối nhiều LLM provider.",
+  "usecases": [
+    "Chuyển đổi giữa các mô hình LLM cho agent tools mà không cần sửa code",
+    "Quản lý và định tuyến request đến model tối ưu về chi phí/ hiệu suất",
+    "Prototyping nhanh các tính năng agent với unified tool access"
+  ],
+  "ideas": [
+    "Tạo dashboard theo dõi hiệu suất agent tools trên các provider",
+    "Xây layer tối ưu chi phí tự động chọn model phù hợp",
+    "Tích hợp với CLI developer workflows để deploy agent tools dễ dàng"
+  ],
+  "stars": 6871,
+  "starsToday": 437,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "developer-tools"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-09T23:50:18.924Z"
+}

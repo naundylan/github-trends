@@ -1,0 +1,40 @@
+{
+  "id": "31057844-2544-46a3-b1b2-0920306216ea",
+  "repo": "prettier/prettier",
+  "url": "https://github.com/prettier/prettier",
+  "category": "Other",
+  "summary": "Prettier is an opinionated code formatter.",
+  "usecases": [
+    "Khám phá và đánh giá prettier/prettier cho các dự án phần mềm phù hợp.",
+    "Tham khảo cách dự án được tổ chức và triển khai."
+  ],
+  "ideas": [
+    "Kết hợp dự án này với các công cụ AI hoặc automation để xây dựng workflow mới.",
+    "Phân tích source code để tìm các thành phần có thể tái sử dụng trong dự án khác."
+  ],
+  "stars": 52798,
+  "starsToday": 289,
+  "language": "JavaScript",
+  "topics": [
+    "formatter",
+    "printer",
+    "prettier",
+    "ast",
+    "javascript",
+    "flow",
+    "typescript",
+    "css",
+    "scss",
+    "less",
+    "jsx",
+    "vue",
+    "graphql",
+    "json",
+    "markdown",
+    "yaml",
+    "html",
+    "angular"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-09T23:50:18.924Z"
+}

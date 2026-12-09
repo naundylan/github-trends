@@ -1,0 +1,36 @@
+{
+  "id": "6bead4f4-fadc-416c-be4d-00fe13c88c1b",
+  "repo": "bilawalsidhu/gods-eye-view",
+  "url": "https://github.com/bilawalsidhu/gods-eye-view",
+  "category": "Web Frontend",
+  "summary": "Ứng dụng web hiển thị quả cầu 3D photorealistic, cung cấp thông tin không gian thời thực từ vệ tinh và theo dõi chuyến bay trực tiếp.",
+  "usecases": [
+    "Theo dõi chuyển động chuyến bay thực thời cho mục đích an ninh",
+    "Phân tích dữ liệu địa lý cho nghiên cứu OSINT",
+    "Giáo dục và trình bày về hệ thống vệ tinh và không gian"
+  ],
+  "ideas": [
+    "Kết hợp với dữ liệu thời tiết để tạo bản đồ phi tiết thời gian thực",
+    "Phát triển ứng dụng theo dõi tài sản toàn cầu",
+    "Sử dụng làm nền tảng cho game hoặc trải nghiệm AR/VR về không gian"
+  ],
+  "stars": 68812,
+  "starsToday": 214,
+  "language": "JavaScript",
+  "topics": [
+    "3d-globe",
+    "cesium",
+    "flight-tracking",
+    "geospatial",
+    "geospatial-intelligence",
+    "gis",
+    "osint",
+    "photogrammetry",
+    "satellite-tracking",
+    "spatial-intelligence",
+    "webgl",
+    "worldview"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-09T23:50:18.924Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "9ab0cf89-9631-431d-9a45-d120858adb02",
+  "repo": "ahmedkhaleel2004/gitdiagram",
+  "url": "https://github.com/ahmedkhaleel2004/gitdiagram",
+  "category": "Developer Tool",
+  "summary": "Gitdiagram là web app sử dụng AI để tự động tạo đồ họa kiến trúc và video giải thích một minute cho bất kỳ repository GitHub nào chỉ bằng thay đổi URL.",
+  "usecases": [
+    "Phản hồi nhanh về cấu trúc hệ thống cho dự án mã nguồn mở hoặc nội bộ.",
+    "Giúp sinh viên và học viên hiểu kiến trúc phần mềm thông qua video minh họa tự động.",
+    "Giảm thời gian thiết kế diagram cho bài review code hoặc tài liệu kỹ thuật."
+  ],
+  "ideas": [
+    "Tích hợp xuất diagram sang PNG/PDF để đưa vào báo cáo hoặc bài viết kỹ thuật.",
+    "Phát triển tính năng so sánh architecture giữa hai branch hoặc commit khác nhau.",
+    "Tạo API để các công cụ DevOps khác kéo diagram tự động cho documentation hoặc monitoring."
+  ],
+  "stars": 19575,
+  "starsToday": 192,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "github",
+    "system-design",
+    "code",
+    "video",
+    "architecture-diagram",
+    "code-visualization",
+    "codebase-visualization",
+    "developer-tools",
+    "diagram-generator",
+    "llm",
+    "mermaid",
+    "nextjs",
+    "repository-visualization",
+    "software-architecture",
+    "gemini-cli-extension"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-09T23:50:18.924Z"
+}

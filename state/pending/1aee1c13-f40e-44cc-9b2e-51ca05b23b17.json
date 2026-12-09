@@ -1,0 +1,36 @@
+{
+  "id": "1aee1c13-f40e-44cc-9b2e-51ca05b23b17",
+  "repo": "goharbor/harbor",
+  "url": "https://github.com/goharbor/harbor",
+  "category": "DevOps/CI-CD",
+  "summary": "Harbor là container registry CNCF graduated quản lý an toàn image container và OCI artifacts với chính sách, RBAC, quét lỗ hổng và ký ký, tích hợp mượt mà trong pipelines CI/CD và triển khai Kubernetes.",
+  "usecases": [
+    "Lưu trữ và phân phối image an toàn trong CI/CD pipeline.",
+    "Quản lý chính sách truy cập và quét bảo mật image trước khi triển khai.",
+    "Ký và xác minh image OCI để tuân thủ bảo mật cung ứng chuỗi."
+  ],
+  "ideas": [
+    "Kết hợp Harbor với pipeline CI/CD tự tạo để thực hiện quét lỗ hổng tự động và từ chối deploy image có vấn đề.",
+    "Sử dụng tính năng ký chữ ký Harbor để đảm bảo tính toàn vẹn image trong các môi trường đa-cluster Kubernetes.",
+    "Phát triển plugin monitoring để trực quan hóa lưu lượng image và phát hiện anomaly trong registry."
+  ],
+  "stars": 30146,
+  "starsToday": 274,
+  "language": "Go",
+  "topics": [
+    "cncf",
+    "container",
+    "registry",
+    "helm",
+    "cloud-native",
+    "containers",
+    "docker",
+    "kubernetes",
+    "cncf-project",
+    "container-management",
+    "container-registry",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-09T23:50:18.924Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b2007065-d979-439b-9e7c-bdf77aa074b5",
+  "repo": "fluxcd/flux2",
+  "url": "https://github.com/fluxcd/flux2",
+  "category": "DevOps/CI-CD",
+  "summary": "Flux v2 là một giải pháp continuous delivery mã nguồn mở cho Kubernetes, cho phép tự động hóa triển khai và quản lý ứng dụng thông qua GitOps.",
+  "usecases": [
+    "Triển khai ứng dụng Kubernetes tự động từ repository Git.",
+    "Đồng bộ hóa trạng thái cluster với configs declarative trong git.",
+    "Quản lý deployment đa môi trường và đa cluster."
+  ],
+  "ideas": [
+    "Kết hợp Flux v2 với Argo CD để so sánh hai giải pháp GitOps trên cùng một cluster.",
+    "Tự động hóa migration từ Helm charts sang Kustomize thông qua Flux v2.",
+    "Phát triển plugin cảnh báo khi diverge giữa git và cluster vượt quá ngưỡng an toàn."
+  ],
+  "stars": 8775,
+  "starsToday": 198,
+  "language": "Go",
+  "topics": [
+    "gitops-toolkit",
+    "gitops",
+    "continuous-delivery",
+    "kubernetes",
+    "kustomize",
+    "helm"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-09T23:50:18.924Z"
+}

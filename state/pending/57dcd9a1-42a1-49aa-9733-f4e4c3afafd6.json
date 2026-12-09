@@ -1,0 +1,44 @@
+{
+  "id": "57dcd9a1-42a1-49aa-9733-f4e4c3afafd6",
+  "repo": "genspark-ai/genoffice",
+  "url": "https://github.com/genspark-ai/genoffice",
+  "category": "Productivity/Personal Tool",
+  "summary": "Genoffice là bộ sản phẩm văn phòng AI mã nguồn mở bao gồm Docs, Sheets, Slides, PDF và Markdown editor, tích hợp agent AI cục bộ để tạo/xử lý file .docx/.xlsx/.pptx với bring-your-own-key trên macOS, Windows và Linux.",
+  "usecases": [
+    "Tạo và chỉnh sửa tài liệu, bảng tính, trình bày tự động bằng lệnh CLI hoặc agent AI.",
+    "Chuyển đổi và编辑 file PDF/Docs cục bộ mà không cần phần mềm thương mại.",
+    "Tích hợp với Claude Code, Codex hoặc Cursor để tự động hóa quy trình tạo file văn phòng trong quy trình làm việc phát triển phần mềm."
+  ],
+  "ideas": [
+    "Tự động hóa tạo báo cáo tài chính hoặc tài liệu kỹ thuật bằng agent AI kết hợp với dữ liệu spreadsheet.",
+    "Xây dựng trình tự tạo slide trình bày tự động từ codebase hoặc issue tracker.",
+    "Tích hợp Genoffice làm engine lưu trữ và chỉnh sửa file cho các ứng dụng desktop hay web cần tính năng văn phòng cục bộ."
+  ],
+  "stars": 13769,
+  "starsToday": 227,
+  "language": "TypeScript",
+  "topics": [
+    "office-suite",
+    "ai-agent",
+    "ai",
+    "spreadsheet",
+    "pdf-editor",
+    "docx",
+    "xlsx",
+    "pptx",
+    "excel",
+    "powerpoint",
+    "markdown-editor",
+    "libreoffice-alternative",
+    "local-first",
+    "microsoft-office-alternative",
+    "pdf-to-word",
+    "claude-code",
+    "cli",
+    "codex",
+    "cursor",
+    "skills"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-09T23:50:18.924Z"
+}
