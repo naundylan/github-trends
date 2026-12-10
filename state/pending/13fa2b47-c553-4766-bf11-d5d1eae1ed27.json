@@ -1,0 +1,23 @@
+{
+  "id": "13fa2b47-c553-4766-bf11-d5d1eae1ed27",
+  "repo": "anthropics/claude-code",
+  "url": "https://github.com/anthropics/claude-code",
+  "category": "AI Agent/Automation",
+  "summary": "Công cụ coding agent chạy trong terminal, hiểu codebase và giúp tự động hóa tác vụ lập trình thông qua lệnh tự nhiên, bao gồm giải thích code, xử lý git workflow và thực hiện các routine tasks.",
+  "usecases": [
+    "Tự động tạo code boilerplate hoặc sửa đổi hàm dựa trên yêu cầu tự nhiên.",
+    "Giải thích code cũ hoặc complex sections để new team members nhanh chóng hiểu.",
+    "Tự động commit, push và tạo pull request theo quy định team trong CI/CD."
+  ],
+  "ideas": [
+    "Tích hợp vào CI/CD pipeline để tự động review code và tìm bugs trước merge.",
+    "Tạo ra một coding assistant cá nhân hóa cho từng developer dựa trên code style của họ.",
+    "Cho phép tự động hóa migration code từ một ngôn ngữ/framework sang another thông qua lệnh tự nhiên."
+  ],
+  "stars": 158767,
+  "starsToday": 181,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}

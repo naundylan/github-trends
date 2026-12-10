@@ -1,0 +1,44 @@
+{
+  "id": "96e4d095-f0aa-4da6-91bf-dec009a1a536",
+  "repo": "Graphify-Labs/graphify",
+  "url": "https://github.com/Graphify-Labs/graphify",
+  "category": "AI/LLM",
+  "summary": "Chuyển codebase (kèm docs, SQL schemas, configs, PDFs) thành knowledge graph có thể truy vấn, kèm skill /graphify cho Claude Code, Cursor, Codex, Gemini CLI: parsing AST xác định địa phương, mọi cạnh được giải thích, không dùng vector store.",
+  "usecases": [
+    "Truy vấn cấu trúc và phụ thuộc codebase bằng ngôn ngữ tự nhiên để hiểu nhanh code.",
+    "Tích hợp với IDEs dựa LLM để đề xuất và debug code có ngữ cảnh.",
+    "Tự động sinh tài liệu và đồ họa từ SQL schemas và file cấu hình."
+  ],
+  "ideas": [
+    "Kết hợp với RAG để nâng cao khả năng tìm kiếm và trả lời câu hỏi về code.",
+    "Xây dựng trợ lý tự chữa sửa codebase dựa trên truy vấn graph.",
+    "Phân tích kiến trúc cho nhiều repo cùng quy mô doanh nghiệp."
+  ],
+  "stars": 159319,
+  "starsToday": 464,
+  "language": "Python",
+  "topics": [
+    "claude-code",
+    "graphrag",
+    "knowledge-graph",
+    "codex",
+    "openclaw",
+    "skills",
+    "antigravity",
+    "gemini",
+    "leiden",
+    "rag",
+    "tree-sitter",
+    "ai-agents",
+    "ast",
+    "code-analysis",
+    "code-search",
+    "cursor",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "graphify"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}

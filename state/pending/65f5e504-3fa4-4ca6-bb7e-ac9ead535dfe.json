@@ -1,0 +1,34 @@
+{
+  "id": "65f5e504-3fa4-4ca6-bb7e-ac9ead535dfe",
+  "repo": "zed-industries/gpui",
+  "url": "https://github.com/zed-industries/gpui",
+  "category": "UI/Component Library",
+  "summary": "gpui là framework UI được gia tốc GPU cho Rust, kết hợp chế độ lập tức và giữ vững để cung cấp giao diện hiệu suất cao cho ứng dụng đa nền tảng.",
+  "usecases": [
+    "Xây dựng ứng dụng desktop hiệu suất cao với giao diện mượt mà trên Rust.",
+    "Tạo các giao diện trực quan cho các công cụ khoa học hoặc xử lý dữ liệu đồ họa.",
+    "Phát triển game hoặc simulator cần giao diện mượt mà với GPU acceleration."
+  ],
+  "ideas": [
+    "Sử dụng làm foundation cho trình soạn thảo code Rust hiện đại có giao diện như VS Code.",
+    "Xây dựng dashboard real-time visualization cho ứng dụng IoT hoặc dữ liệu khoa học tận dụng GPU.",
+    "Tích hợp vào framework game Rust để tạo UI overlay hoặc công cụ编辑器 bên trong game."
+  ],
+  "stars": 4019,
+  "starsToday": 918,
+  "language": "Rust",
+  "topics": [
+    "cross-platform",
+    "desktop",
+    "gpu",
+    "gpu-acceleration",
+    "gpui",
+    "gui",
+    "rust",
+    "web",
+    "mobile",
+    "framework"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}

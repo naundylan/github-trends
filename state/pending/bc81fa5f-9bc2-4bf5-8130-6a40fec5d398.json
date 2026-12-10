@@ -1,0 +1,32 @@
+{
+  "id": "bc81fa5f-9bc2-4bf5-8130-6a40fec5d398",
+  "repo": "nightly-labs/openbot",
+  "url": "https://github.com/nightly-labs/openbot",
+  "category": "AI Agent/Automation",
+  "summary": "Một workspace desktop local-first cho đồng nghiệp AI liên tục, cho phép chạy Codex, Claude, Grok với dedicated workspaces, task queues, file sharing, browser control và collaboration giữa agents.",
+  "usecases": [
+    "Chạy các AI agent duy trì context qua các session cho dự án code dài hạn.",
+    "Hỗ trợ collaboration đa agent trên các tác vụ phức tạp như thiết kế hệ thống hoặc sửa bug.",
+    "Cung cấp giao diện desktop thống nhất để quản lý luồng làm việc agent, chia sẻ file và tự động hóa browser."
+  ],
+  "ideas": [
+    "Tạo các đồng nghiệp AI chuyên cho lĩnh vực cụ thể (DevOps, data science) có bộ nhớ liên tục.",
+    "Kết nối với CI/CD để tự động hóa test và deploy.",
+    "Phát triển framework 'team of agents' nơi các agent chuyên ngôn khác nhau hợp tác trên các dự án lớn."
+  ],
+  "stars": 15924,
+  "starsToday": 390,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "bun",
+    "codex",
+    "electron",
+    "local-first",
+    "macos",
+    "solidjs",
+    "typescript"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}

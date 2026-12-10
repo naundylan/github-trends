@@ -1,0 +1,28 @@
+{
+  "id": "b28aa24e-e0f6-428f-8ffd-44077ed08e53",
+  "repo": "apify/apify-mcp-server",
+  "url": "https://github.com/apify/apify-mcp-server",
+  "category": "AI Agent/Automation",
+  "summary": "Công cụ server cho phép các AI agent trích xuất dữ liệu từ mạng xã hội, tìm kiếm, bản đồ và các trang thương mại điện tử bằng hàng nghìn scraper và automation tools sẵn có trên Apify Store.",
+  "usecases": [
+    "Tự động thu thập dữ liệu thị trường từ e-commerce để phân tích giá cả.",
+    "Giúp AI agent tương tác với các ứng dụng web để thực hiện tác vụ tự động như nhập liệu hoặc thu thập thông tin.",
+    "Hỗ trợ nghiên cứu thị trường và theo dõi xu hướng trên mạng xã hội theo thời gian thực."
+  ],
+  "ideas": [
+    "Kết hợp với các mô hình LLM cục bộ để tạo ra hệ thống tự động hóa nội bộ cho doanh nghiệp.",
+    "Phát triển plugin cho các nền tảng chatbot để thực hiện scraping tự động dựa trên yêu cầu người dùng.",
+    "Sử dụng trong nghiên cứu khoa học để thu thập dữ liệu từ các trang web có hạn chế truy cập."
+  ],
+  "stars": 20173,
+  "starsToday": 203,
+  "language": "TypeScript",
+  "topics": [
+    "agents",
+    "ai",
+    "mcp",
+    "mcp-server"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}

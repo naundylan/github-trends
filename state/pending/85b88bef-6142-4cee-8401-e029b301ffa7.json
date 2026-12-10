@@ -1,0 +1,30 @@
+{
+  "id": "85b88bef-6142-4cee-8401-e029b301ffa7",
+  "repo": "grafana/loki",
+  "url": "https://github.com/grafana/loki",
+  "category": "DevOps/CI-CD",
+  "summary": "Hệ thống thu thập và truy vấn log (log aggregation) cho môi trường cloud-native, hoạt động như Prometheus nhưng dành cho logs, thường được dùng cùng Grafana để theo dõi và phân tích log.",
+  "usecases": [
+    "Centralize logs từ nhiều service trong microservices architecture để dễ dàng tìm kiếm và debug.",
+    "Tích hợp với Grafana dashboard để visualisieren trends log và monitor performance.",
+    "Cảnh báo tự động khi phát hiện patterns log bất thường trong production."
+  ],
+  "ideas": [
+    "Kết hợp với Prometheus để cung cấp monitoring toàn diện cho infrastructure (metrics + logs).",
+    "Phát triển plugin cảnh báo tự động dựa trên patterns log để thay thế các tool monitoring cũ.",
+    "Sử dụng cho edge computing/log aggregation trên các device IoT."
+  ],
+  "stars": 29636,
+  "starsToday": 182,
+  "language": "Go",
+  "topics": [
+    "loki",
+    "grafana",
+    "prometheus",
+    "logging",
+    "cloudnative",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}

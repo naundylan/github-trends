@@ -1,0 +1,37 @@
+{
+  "id": "c4366787-c7eb-47da-9a7f-1ad9d45a0b7b",
+  "repo": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "category": "AI Agent/Automation",
+  "summary": "Hermes-agent là một ứng dụng AI agent được xây dựng trên Python, cho phép tương tác với nhiều mô hình LLM như Claude, OpenAI, Anthropic và thực hiện các tác vụ tự động hóa thông minh.",
+  "usecases": [
+    "Tự động hóa công việc văn phòng thông qua lệnh ngôn ngữ tự nhiên",
+    "Trợ lý code tích hợp với nhiều LLM để hỗ trợ phát triển phần mềm",
+    "Tạo các luồng làm việc AI tùy chỉnh cho nghiên cứu và sản xuất"
+  ],
+  "ideas": [
+    "Kết hợp với cơ sở dữ liệu vector để thực hiện tìm kiếm thông tin nâng cao",
+    "Phát triển plugin cho các IDE phổ biến để hỗ trợ tự động code review",
+    "Tạo hệ thống agent đa nhiệm phối hợp với các dịch vụ bên ngoài"
+  ],
+  "stars": 269882,
+  "starsToday": 376,
+  "language": "Python",
+  "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "llm",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "hermes",
+    "hermes-agent",
+    "nous-research",
+    "openai"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}

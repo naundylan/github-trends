@@ -1,0 +1,44 @@
+{
+  "id": "a3eb52c3-4635-438f-bc9f-7abc7f9cacd7",
+  "repo": "juspay/hyperswitch",
+  "url": "https://github.com/juspay/hyperswitch",
+  "category": "Microservices",
+  "summary": "Hyperswitch là nền tảng thanh toán mã nguồn mở và modular, cung cấp giải pháp PCI compliant cho kết nối đa nhà cung cấp thanh toán, định tuyến thông minh và phục hồi doanh thu.",
+  "usecases": [
+    "Triển khai cổng thanh toán cho thương mại điện tử kết nối với nhiều ngân hàng và provider",
+    "Hỗ trợ định tuyến thanh toán thông minh để tối đa hóa tỷ lệ thành công",
+    "Quản lý thanh toán payout và tokenization cho các ứng dụng tài chính"
+  ],
+  "ideas": [
+    "Tích hợp tính năng phishing detection và fraud prevention bằng AI",
+    "Xây dựng dashboard trực quan cho observability chi phí giao dịch",
+    "Phát triển module mở rộng cho hỗ trợ tiền mã hóa và thanh toán xuyên biên giới"
+  ],
+  "stars": 46403,
+  "starsToday": 223,
+  "language": "Rust",
+  "topics": [
+    "payments",
+    "rust",
+    "orchestration",
+    "hacktoberfest",
+    "beginner-friendly",
+    "featured",
+    "high-performance",
+    "open-source",
+    "restful-api",
+    "sdk",
+    "works-with-react",
+    "finance",
+    "payment",
+    "payment-gateway",
+    "payment-integration",
+    "payment-processing",
+    "fintech",
+    "payments-platform",
+    "adyen",
+    "stripe"
+  ],
+  "notePath": "notes/Microservices.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}

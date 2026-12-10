@@ -1,0 +1,27 @@
+{
+  "id": "9f6782bd-f517-4050-8a72-00816fb7346a",
+  "repo": "MiniMax-AI/minimax-code",
+  "url": "https://github.com/MiniMax-AI/minimax-code",
+  "category": "AI Agent/Automation",
+  "summary": "Một framework TypeScript cung cấp khả năng code intelligence và các agent viết code dưới các ràng buộc chi phí và chú ý hạn chế.",
+  "usecases": [
+    "Giúp developer tự động tạo code và fix bug thông qua các agent AI.",
+    "Tối ưu hóa chi phí tính toán khi chạy các tác vụ code lớn trên các môi trường có hạn chế tài nguyên.",
+    "Tích hợp vào IDE để cung cấp gợi ý code và tự động hoàn thành dựa trên context thông minh."
+  ],
+  "ideas": [
+    "Sử dụng làm nền tảng cho công cụ review code tự động trong pipeline CI/CD.",
+    "Phát triển hệ thống học tập tự điều chỉnh cấu hình model dựa trên tải công việc.",
+    "Kết hợp với cơ sở dữ liệu kiến thức kỹ thuật để tạo ra một tư vấn viên code cá nhân hóa."
+  ],
+  "stars": 2797,
+  "starsToday": 200,
+  "language": "TypeScript",
+  "topics": [
+    "coding-agents",
+    "harness",
+    "minimax"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-10T12:22:05.588Z"
+}
