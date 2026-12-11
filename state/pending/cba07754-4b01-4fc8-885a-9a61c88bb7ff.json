@@ -1,0 +1,30 @@
+{
+  "id": "cba07754-4b01-4fc8-885a-9a61c88bb7ff",
+  "repo": "rancher/rancher",
+  "url": "https://github.com/rancher/rancher",
+  "category": "DevOps/CI-CD",
+  "summary": "Rancher là nền tảng quản lý container toàn diện cho triển khai, vận hành và mở rộng Kubernetes/Docker tại quy mô sản xuất.",
+  "usecases": [
+    "Quản lý cluster Kubernetes đa vùng và đa công nghệ cho doanh nghiệp",
+    "Triển khai và vận hành containerized applications tại edge hoặc data center",
+    "Cung cấp UI/CLI unified để monitor, scale và vận hành services container"
+  ],
+  "ideas": [
+    "Kết hợp AI để tự động tối ưu resource allocation cho container",
+    "Xây dựng plugin monitoring tùy cho kịch bản edge computing",
+    "Sử dụng Rancher làm nền tảng internal PaaS cho đội ngũ phát triển"
+  ],
+  "stars": 26435,
+  "starsToday": 114,
+  "language": "Go",
+  "topics": [
+    "rancher",
+    "docker",
+    "kubernetes",
+    "orchestration",
+    "cattle",
+    "containers"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-11T07:26:30.189Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "9bfa8d68-e402-4d4a-9bce-05e6f47ef982",
+  "repo": "slint-ui/slint",
+  "url": "https://github.com/slint-ui/slint",
+  "category": "Desktop App",
+  "summary": "Slint là toolkit GUI khai báo mã nguồn mở cho phép xây dựng giao diện người dùng native cho ứng dụng Rust, C++, JavaScript hoặc Python.",
+  "usecases": [
+    "Xây dựng ứng dụng desktop cross-platform với Rust mà không cần deep UI knowledge",
+    "Tạo giao diện native cho embedded devices hoặc WebAssembly targets",
+    "Prototype nhanh GUI cho tools viết bằng Python hoặc JavaScript với performance native"
+  ],
+  "ideas": [
+    "Phát triển plugin IDE nhẹ sử dụng Slint cho các component UI tùy chỉnh",
+    "Kết hợp với WASM để tạo UI feeling native trong trình duyệt",
+    "Xây dựng dashboard theo dõi hệ thống cross-platform với cập nhật real-time"
+  ],
+  "stars": 24949,
+  "starsToday": 35,
+  "language": "Rust",
+  "topics": [
+    "rust",
+    "embedded-devices",
+    "language",
+    "gui",
+    "wasm",
+    "cpp",
+    "javascript",
+    "ui",
+    "webassembly",
+    "declarative-ui",
+    "lsp-server",
+    "toolkit",
+    "user-interface",
+    "rust-lang",
+    "widgets",
+    "desktop",
+    "native"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-11T07:26:30.189Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "289e5dc0-207b-4d3f-b72f-4a901bb97f90",
+  "repo": "Ar9av/obsidian-wiki",
+  "url": "https://github.com/Ar9av/obsidian-wiki",
+  "category": "AI Agent/Automation",
+  "summary": "Obsidian-wiki là framework cho AI agent để xây dựng và duy trì digital brain qua Obsidian wiki, hoạt động như memory system cho agents LLM.",
+  "usecases": [
+    "Cung cấp long-term memory cho AI agents bằng cách lưu context trong knowledge graph Obsidian",
+    "Xây dựng nghiên cứu tự động assistant liên tục học và cập nhật knowledge base từ Obsidian notes",
+    "Tạo personal assistant AI-powered có thể thao tác trên user notes và lên lịch dựa trên nội dung wiki"
+  ],
+  "ideas": [
+    "Kết hợp với code editor để AI agent refactor code dựa trên Obsidian documentation",
+    "Xây dựng hệ thống second-brain AI summarize và kết nối notes cho creative writing hoặc project planning",
+    "Phát triển multi-agent system các agent duy trì specialized sub-brains trong các Obsidian vault riêng biệt"
+  ],
+  "stars": 3929,
+  "starsToday": 25,
+  "language": "Python",
+  "topics": [
+    "agent-skills",
+    "knowledge-base",
+    "llm-tools",
+    "obsidian",
+    "wiki",
+    "brain",
+    "obsidian-brain",
+    "knowledge-graph",
+    "memory",
+    "agent-memory",
+    "claude-code",
+    "claude-skills",
+    "codex",
+    "karpathy",
+    "llm-wiki",
+    "mcp",
+    "pkm",
+    "second-brain"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-11T07:26:30.189Z"
+}

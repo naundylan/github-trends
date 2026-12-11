@@ -1,0 +1,23 @@
+{
+  "id": "baccf6ec-40b8-4951-995e-6b6935e4e689",
+  "repo": "majidmanzarpour/threejs-game-skills",
+  "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+  "category": "Game Dev",
+  "summary": "Một thư viện kỹ năng/boilerplate để xây dựng game Three.js trên trình duyệt, hỗ trợ đồ họa AAA, UI, QA và tạo tài sản 3D, ảnh, âm thanh bằng AI.",
+  "usecases": [
+    "Phát triển game browser có đồ họa cao cấp mà không cần viết từ đầu.",
+    "Tích hợp AI để tự động tạo asset 3D, ảnh hoặc âm thanh cho game.",
+    "Thiết lập quy trình QA và UI cho game Three.js nhanh chóng."
+  ],
+  "ideas": [
+    "Kết hợp với Three.js editor để tạo game trực quan qua drag-drop.",
+    "Sử dụng làm foundation cho game trên WebXR/VR.",
+    "Tạo starter template cho studio game indie muốn dùng AI generation."
+  ],
+  "stars": 3653,
+  "starsToday": 77,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Game-Dev.md",
+  "createdAt": "2026-12-11T07:26:30.189Z"
+}

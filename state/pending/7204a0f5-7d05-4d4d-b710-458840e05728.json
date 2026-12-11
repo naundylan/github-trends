@@ -1,0 +1,38 @@
+{
+  "id": "7204a0f5-7d05-4d4d-b710-458840e05728",
+  "repo": "bex-co/bex",
+  "url": "https://github.com/bex-co/bex",
+  "category": "DevOps/CI-CD",
+  "summary": "Một nền tảng deploy AI-native tự hosting, cho phép deploy ứng dụng chỉ bằng git push lên cơ sở hạ tầng riêng.",
+  "usecases": [
+    "Deploy ứng dụng Go hoặc container lên server own infrastructure thay vì PaaS.",
+    "Tích hợp workflow GitOps cho các AI agent tự động build và deploy.",
+    "Thay thế Heroku/Render với giải pháp self-hosted hoàn toàn."
+  ],
+  "ideas": [
+    "Sử dụng làm nền tảng cho các AI agent tự quản lý lifecycle ứng dụng.",
+    "Kết hợp với Kubernetes operator để deploy có tự động scaling theo demand AI.",
+    "Triển khai môi trường develop/test/production riêng biệt trên cùng một infra."
+  ],
+  "stars": 1955,
+  "starsToday": 77,
+  "language": "Go",
+  "topics": [
+    "deploy",
+    "gitops",
+    "golang",
+    "hetzner",
+    "kubernetes",
+    "kubernetes-operator",
+    "paas",
+    "ai-agents",
+    "heroku-alternative",
+    "mcp",
+    "platform-engineering",
+    "render-alternative",
+    "self-hosted",
+    "deploy-from-git"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-11T07:26:30.189Z"
+}

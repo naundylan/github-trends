@@ -1,0 +1,35 @@
+{
+  "id": "9a62a488-8f0e-4d52-af83-55f1a17e43a4",
+  "repo": "bookorbit/bookorbit",
+  "url": "https://github.com/bookorbit/bookorbit",
+  "category": "Web Frontend",
+  "summary": "BookOrbit là ứng dụng web self-hosted quản lý thư viện sách, đọc sách điện tử và nghe audiobook, tích hợp OPDS và xác thực đơn-click.",
+  "usecases": [
+    "Quản lý và đọc sách điện tử với metadata tự động cho thư cá nhân",
+    "Phát nghe audiobook qua player tích hợp trên nhiều thiết bị",
+    "Self-hosted library chia sẻ qua OPDS federation cho cộng đồng"
+  ],
+  "ideas": [
+    "Đồng bộ tiến độ đọc với ứng dụng mobile qua API",
+    "Tích hợp AI để tạo tóm tắt sách và đề xuất đọc tiếp",
+    "Phát triển plugin metadata cho các nhà xuất bản độc lập"
+  ],
+  "stars": 7494,
+  "starsToday": 120,
+  "language": "TypeScript",
+  "topics": [
+    "library-management",
+    "audiobook-player",
+    "digital-library",
+    "docker",
+    "ebook-reader",
+    "metadata-management",
+    "nestjs",
+    "oidc-single-sign-on",
+    "opds",
+    "self-hosted",
+    "vue"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-11T07:26:30.189Z"
+}

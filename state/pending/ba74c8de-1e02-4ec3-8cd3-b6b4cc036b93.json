@@ -1,0 +1,44 @@
+{
+  "id": "ba74c8de-1e02-4ec3-8cd3-b6b4cc036b93",
+  "repo": "GeorgeXie2333/usque-app",
+  "url": "https://github.com/GeorgeXie2333/usque-app",
+  "category": "Networking",
+  "summary": "Client unofficial cho Cloudflare WARP MASQUE, cung cấp VPN, SOCKS5 và HTTP proxy qua MASQUE trên Windows, macOS, Linux và Android với chain proxy và routing rules.",
+  "usecases": [
+    "Bypass geo-restrictions và tăng cường quyền riêng tư khi truy cập internet.",
+    "Cung cấp kết nối SOCKS5 và HTTP proxy qua MASQUE cho các ứng dụng cần traffic routing.",
+    "Sử dụng làm VPN hệ thống với chain proxy và rules routing cho môi trường dev/test network."
+  ],
+  "ideas": [
+    "Tích hợp với firewall riêng để tạo mạng nội bộ an toàn và kiểm soát truy cập.",
+    "Phát triển browser extension tự động routing traffic dựa trên quy tắc.",
+    "Kết hợp DNS-over-HTTPS để tăng crypted privacy cho toàn bộ traffic."
+  ],
+  "stars": 934,
+  "starsToday": 127,
+  "language": "Rust",
+  "topics": [
+    "android-application",
+    "connect-ip",
+    "masque",
+    "quic",
+    "socks5",
+    "tunnel",
+    "usque",
+    "vpn",
+    "warp",
+    "windows-application",
+    "gui",
+    "cloudflare",
+    "rust",
+    "zero-trust",
+    "android-tv",
+    "flutter",
+    "http-proxy",
+    "linux",
+    "wireguard",
+    "macos-application"
+  ],
+  "notePath": "notes/Networking.md",
+  "createdAt": "2026-12-11T07:26:30.189Z"
+}

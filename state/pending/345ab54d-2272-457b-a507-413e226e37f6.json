@@ -1,0 +1,31 @@
+{
+  "id": "345ab54d-2272-457b-a507-413e226e37f6",
+  "repo": "rorygallagher2024/glasshouse",
+  "url": "https://github.com/rorygallagher2024/glasshouse",
+  "category": "Embedded/IoT",
+  "summary": "Giao diện tùy chỉnh và bộ công cụ tối ưu cho LG webOS TVs đã root, chặn quảng cáo/telemetry, thay thế màn hình chính và hỗ trợ cầu nối Home Assistant qua MQTT.",
+  "usecases": [
+    "Transform a rooted LG webOS TV into an ad-free smart hub.",
+    "Integrate the TV with Home Assistant for centralized smart home control via MQTT.",
+    "Customize TV screensavers and interface without manufacturer bloatware."
+  ],
+  "ideas": [
+    "Combine with voice assistant integration for hands-free control.",
+    "Develop a web-based config UI to manage deployments across multiple TVs.",
+    "Create a script to auto-root and deploy Glasshouse on new LG webOS units."
+  ],
+  "stars": 2618,
+  "starsToday": 23,
+  "language": "JavaScript",
+  "topics": [
+    "home-assistant",
+    "mqtt",
+    "lgtv",
+    "webos",
+    "smart-tv",
+    "adblock",
+    "adblocker"
+  ],
+  "notePath": "notes/Embedded-IoT.md",
+  "createdAt": "2026-12-11T07:26:30.189Z"
+}
