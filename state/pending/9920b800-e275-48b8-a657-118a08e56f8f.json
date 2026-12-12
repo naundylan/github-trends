@@ -1,0 +1,31 @@
+{
+  "id": "9920b800-e275-48b8-a657-118a08e56f8f",
+  "repo": "CopilotKit/OpenBot",
+  "url": "https://github.com/CopilotKit/OpenBot",
+  "category": "AI Agent/Automation",
+  "summary": "OpenBot là một nền tảng mã nguồn mở cho phép tự chủ tạo và triển khai các bot AI, tương thích với bất kỳ agent, model hoặc công cụ nào, cung cấp giải pháp thay thế cho các bot AI đóng.",
+  "usecases": [
+    "Triển khai agent AI tự chủ cho tự động hóa doanh nghiệp",
+    "Tích hợp bot với nhiều model LLM và hệ thống bên ngoài",
+    "Tự động hóa quy trình làm việc qua browser automation và governance agent"
+  ],
+  "ideas": [
+    "Xây dựng hệ thống hỗ trợ khách tự chủ kết hợp dữ liệu nội bộ",
+    "Phát triển công cụ nghiên cứu tự động tổng hợp thông tin từ web",
+    "Kết nối với messenger để tạo kênh AI hỗ trợ đa kênh self-hosted"
+  ],
+  "stars": 15419,
+  "starsToday": 223,
+  "language": "TypeScript",
+  "topics": [
+    "ag-ui",
+    "agent-governance",
+    "ai-agents",
+    "browser-automation",
+    "copilotkit",
+    "generative-ui",
+    "mcp"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

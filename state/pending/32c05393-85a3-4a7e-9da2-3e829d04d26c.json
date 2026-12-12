@@ -1,0 +1,31 @@
+{
+  "id": "32c05393-85a3-4a7e-9da2-3e829d04d26c",
+  "repo": "Ray-lea/Argus",
+  "url": "https://github.com/Ray-lea/Argus",
+  "category": "Desktop App",
+  "summary": "Ứng dụng quản lý tiến trình và giám sát hệ thống hiện đại cho Windows, xây dựng bằng Rust và GPUI Kit.",
+  "usecases": [
+    "Giám sát sử dụng CPU, RAM và disk theo thời gian thực",
+    "Kiểm soát và kết thúc các ứng dụng chạy nền hoặc treo",
+    "Phân tích hiệu suất hệ thống và tìm quá trình tiêu tốn tài nguyên"
+  ],
+  "ideas": [
+    "Tích hợp cảnh báo khi tài nguyên vượt ngưỡng an toàn",
+    "Tùy chỉnh giao diện và bộ lọc tiến trình theo quy tắc tự định nghĩa",
+    "Đồng bộ dữ liệu hiệu suất với công cụ giám sát đám mây"
+  ],
+  "stars": 15811,
+  "starsToday": 1408,
+  "language": "Rust",
+  "topics": [
+    "process-manager",
+    "rust",
+    "system-monitor",
+    "task-manager",
+    "windows",
+    "windows-11",
+    "gpui"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

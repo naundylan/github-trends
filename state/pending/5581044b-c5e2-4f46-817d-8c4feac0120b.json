@@ -1,0 +1,36 @@
+{
+  "id": "5581044b-c5e2-4f46-817d-8c4feac0120b",
+  "repo": "Prism-Shadow/penguin-harness",
+  "url": "https://github.com/Prism-Shadow/penguin-harness",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ điều hành harness tự tiến hóa cho AI agents, cung cấp môi trường desktop tích hợp LLM và Deepseek để tự động hóa quy trình làm việc.",
+  "usecases": [
+    "Tự động hóa tác vụ lặp lại trên desktop bằng AI agents.",
+    "Phát triển hệ thống AI self-evolving cho các quy trình làm việc phức tạp.",
+    "Tích hợp Deepseek và LLM để nâng cao khả năng reasoning của agent."
+  ],
+  "ideas": [
+    "Sử dụng làm nền tảng cho công cụ tự viết code và debug tự động.",
+    "Kết hợp với hardware monitoring để ngăn ngừa RSI cho lập trình viên.",
+    "Tạo AI coworker cá nhân có thể thích nghi với phong cách làm việc của người dùng."
+  ],
+  "stars": 3813,
+  "starsToday": 210,
+  "language": "TypeScript",
+  "topics": [
+    "agent",
+    "agentic-ai",
+    "ai",
+    "claude-code",
+    "llm",
+    "harness",
+    "build-tool",
+    "desktop",
+    "deepseek",
+    "rsi",
+    "self-evolving",
+    "deepseek-harness"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

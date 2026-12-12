@@ -1,0 +1,23 @@
+{
+  "id": "be7cd4b6-ded3-4e92-8ca3-8a24aa11cef3",
+  "repo": "twobirdsfly/Hentai-Park",
+  "url": "https://github.com/twobirdsfly/Hentai-Park",
+  "category": "Desktop App",
+  "summary": "Ứng dụng khách đa nền tảng cho nội dung người lớn, tích hợp tìm kiếm, phân hạng, đọc, phát, tải offline và bảo mật.",
+  "usecases": [
+    "Tìm kiếm và xem nội dung từ nhiều nguồn tập trung",
+    "Tải xuống nội dung để xem ngoại tuyến",
+    "Theo dõi và quản lý tác phẩm/người dùng yêu thích qua đăng ký"
+  ],
+  "ideas": [
+    "Kết hợp AI để tạo thumbnail/tóm tắt tự động",
+    "Tính năng đồng bộ trạng thái đọc qua đám mây không cần tài khoản",
+    "Bộ lọc nội dung tùy chỉnh và chế độ tối nâng cao"
+  ],
+  "stars": 9556,
+  "starsToday": 1638,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

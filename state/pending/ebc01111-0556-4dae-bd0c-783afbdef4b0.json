@@ -1,0 +1,42 @@
+{
+  "id": "ebc01111-0556-4dae-bd0c-783afbdef4b0",
+  "repo": "abhinavxd/libredesk",
+  "url": "https://github.com/abhinavxd/libredesk",
+  "category": "Other",
+  "summary": "LibreDesk là ứng dụng hỗ trợ khách mã nguồn mở self-hosted, đóng gói thành binary đơn giản, thay thế nhẹ cho Intercom, Zendesk hoặc Chatwoot.",
+  "usecases": [
+    "Triển khai bộ hỗ trợ khách nội bộ cho doanh nghiệp vừa và nhỏ",
+    "Cung cấp widget chat live và hệ thống ticket trên website riêng lẻ",
+    "Quản lý knowledge base và lịch sử hỗ trợ một cách tự chủ"
+  ],
+  "ideas": [
+    "Tích hợp model AI để tự động trả lời câu hỏi thường gặp",
+    "Kết hợp với CRM nội bộ theo dõi lịch sử khách hàng",
+    "Phát triển ứng dụng quản lý ticket cho mobile"
+  ],
+  "stars": 3702,
+  "starsToday": 220,
+  "language": "Go",
+  "topics": [
+    "customer-support",
+    "helpdesk",
+    "ticketing-system",
+    "customer-support-automation",
+    "support",
+    "golang",
+    "vue",
+    "customer-service",
+    "customer-success",
+    "intercom",
+    "livechat",
+    "chat-widget",
+    "omnichannel",
+    "self-hosted",
+    "helpcenter",
+    "knowledge-base",
+    "zendesk",
+    "ai-agent"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

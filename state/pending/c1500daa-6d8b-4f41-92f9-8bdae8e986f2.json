@@ -1,0 +1,43 @@
+{
+  "id": "c1500daa-6d8b-4f41-92f9-8bdae8e986f2",
+  "repo": "MervinPraison/PraisonAI",
+  "url": "https://github.com/MervinPraison/PraisonAI",
+  "category": "AI Agent/Automation",
+  "summary": "Framework Python mã nguồn mở cho AI agent riêng tư, chạy hoàn toàn offline và phù hợp với các ngành nghề được quy định nghiêm ngặt.",
+  "usecases": [
+    "Triển khai AI agents riêng tư trong môi trường không có internet (air-gapped).",
+    "Tự động hóa quy trình làm việc trong y tế, tài chính hoặc các ngành được quy định.",
+    "Xây dựng multi-agent system cho tác vụ phức tạp mà không cần dữ liệu đám mây."
+  ],
+  "ideas": [
+    "Triển khai chatbot tư vấn pháp lý hoặc y tế trên máy local an toàn.",
+    "Tạo hệ thống tự động hóa báo cáo cho doanh nghiệp có yêu cầu bảo mật cao.",
+    "Phát triển môi trường học tập AI offline cho khu vực có kết nối hạn chế."
+  ],
+  "stars": 10129,
+  "starsToday": 203,
+  "language": "Python",
+  "topics": [
+    "agents",
+    "ai",
+    "aiagents",
+    "framework",
+    "ai-agent-framework",
+    "ai-agents",
+    "multi-agent",
+    "multi-agent-system",
+    "multi-agents",
+    "ai-agent-sdk",
+    "ai-agents-sdk",
+    "openclaw",
+    "air-gapped",
+    "llm",
+    "on-premise",
+    "private-ai",
+    "python",
+    "regulated-industries",
+    "self-hosted"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

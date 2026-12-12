@@ -1,0 +1,23 @@
+{
+  "id": "186c2e86-0a9b-4a6c-befa-0121bfd35441",
+  "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "category": "Desktop App",
+  "summary": "PathOfBuilding-PoE2 là ứng dụngdesktop giúp người chơi Path of Exile tính toán và lên kế hoạch tối ưu hóa build nhân vật dựa trên dữ liệu kỹ thuật của game.",
+  "usecases": [
+    "Lập kế hoạch build nhân vật mới với các thuộc tính và kỹ năng cụ thể",
+    "Tối ưu hóa đồ khí và kỹ năng dựa trên tính toán sát thương và xác suất",
+    "Chia sẻ và import build giữa cộng đồng người chơi"
+  ],
+  "ideas": [
+    "Tích hợp AI đề xuất cải tạo build dựa trên phong cách chơi",
+    "Phát triển plugin đồng bộ build trực tiếp với game client",
+    "Mở rộng hỗ trợ cho các game ARPG khác tương tự Path of Exile"
+  ],
+  "stars": 2167,
+  "starsToday": 108,
+  "language": "Lua",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

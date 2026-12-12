@@ -1,0 +1,33 @@
+{
+  "id": "b1e9181e-5e80-421b-bdc4-f98792a29821",
+  "repo": "KKKKhazix/khazix-skills",
+  "url": "https://github.com/KKKKhazix/khazix-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Khazix Skills là tập hợp mã nguồn mở các kỹ năng AI và agent (như Claude Code, Codex, 40+ agent) để tự động hóa tác vụ phát triển phần mềm và xử lý đa mô hình.",
+  "usecases": [
+    "Tự động viết code và review qua Claude Code/Codex",
+    "Phân tích storage và dữ liệu với agent storage-analyzer",
+    "Tạo nội dung/tài liệu tự động qua khazix-writer"
+  ],
+  "ideas": [
+    "Kết hợp agent với CI/CD để tự động fix bug trong Pull Request",
+    "Tạo hệ thống agent đa mô hình tùy theo dự án",
+    "Phát triển extension IDE để agent làm việc trực tiếp trong code editor"
+  ],
+  "stars": 23651,
+  "starsToday": 321,
+  "language": "Python",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "llm",
+    "skills",
+    "vibe-coding"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

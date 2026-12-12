@@ -1,0 +1,35 @@
+{
+  "id": "9df7880c-2824-4c9d-abff-441297d532bd",
+  "repo": "mitmproxy/mitmproxy",
+  "url": "https://github.com/mitmproxy/mitmproxy",
+  "category": "Security/Pentest",
+  "summary": "mitmproxy là một proxy HTTP tương tác có khả năng TLS, cho phép tester và developer bắt, theo dõi và sửa đổi lưu lượng mạng để debug hoặc kiểm thử bảo mật.",
+  "usecases": [
+    "Phân tích và debug lưu lượng HTTP/HTTPS trong phát triển ứng dụng",
+    "Thực hiện penetration testing để tìm lỗ hổng bảo mật trong giao tiếp mạng",
+    "Giám sát và sửa đổi dữ liệu thực tế trong các kết nối TLS"
+  ],
+  "ideas": [
+    "Kết hợp AI để tự động phát hiện pattern đáng ngờ trong traffic",
+    "Tạo giao diện đồ họa trực quan cho các request/response được intercept",
+    "Sử dụng làm foundation cho các công cụ bảo mật tự động hóa trong CI/CD"
+  ],
+  "stars": 47576,
+  "starsToday": 134,
+  "language": "Python",
+  "topics": [
+    "python",
+    "security",
+    "man-in-the-middle",
+    "tls",
+    "ssl",
+    "http",
+    "http2",
+    "websocket",
+    "proxy",
+    "debugging",
+    "mitmproxy"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}

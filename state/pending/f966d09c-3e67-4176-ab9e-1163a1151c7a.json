@@ -1,0 +1,40 @@
+{
+  "id": "f966d09c-3e67-4176-ab9e-1163a1151c7a",
+  "repo": "spin311/epic-free-games-claim",
+  "url": "https://github.com/spin311/epic-free-games-claim",
+  "category": "Productivity/Personal Tool",
+  "summary": "Extension trình duyệt tự động khai thác game miễn phí từ Epic Games Store, Steam, GOG, IndieGala và Prime Gaming trên Chrome và Firefox.",
+  "usecases": [
+    "Tự động nhận game mỗi tuần từ các nền tảng giveaway mà không can thiệp thủ công",
+    "Theo dõi và nhận game từ Prime Gaming và IndieGala vào thư viện game",
+    "Tối ưu chi phí xây dựng thư viện game bằng cách khai thác các chương trình free game hợp pháp"
+  ],
+  "ideas": [
+    "Phát triển tính năng đồng bộ thư viện game giữa nhiều trình duyệt và thiết bị mobile",
+    "Kết hợp API theo dõi giá/game để cảnh báo khi game được miễn phí hoặc giảm giá",
+    "Tạo cộng đồng chia sẻ script và mã nguồn cho các nền tảng game khác"
+  ],
+  "stars": 1075,
+  "starsToday": 262,
+  "language": "TypeScript",
+  "topics": [
+    "auto-claim",
+    "browser-extension",
+    "chrome-extension",
+    "epic-games",
+    "epic-games-store",
+    "firefox-addon",
+    "free-games",
+    "giveaways",
+    "gog",
+    "indiegala",
+    "prime-gaming",
+    "react",
+    "steam",
+    "typescript",
+    "wxt",
+    "open-source"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-12T17:41:08.650Z"
+}
