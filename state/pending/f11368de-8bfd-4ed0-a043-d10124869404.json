@@ -1,0 +1,23 @@
+{
+  "id": "f11368de-8bfd-4ed0-a043-d10124869404",
+  "repo": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "category": "Security/Pentest",
+  "summary": "security-audit-skill là một skill cho coding-agent thực hiện các cuộc kiểm tra bảo mật đa giai đoạn, kết quả được xác minh độc lập và định dạng máy-readable cho các báo cáo bảo mật.",
+  "usecases": [
+    "Tự động hóa kiểm tra bảo mật cho các repository code nguồn, phát hiện lỗ hổng và tạo báo cáo chuẩn mực.",
+    "Tích hợp vào pipeline CI/CD để scan code liên tục và cảnh báo các vấn đề bảo mật ngay khi commit.",
+    "Giúp các đội nhóm bảo mật third-party review code một cách nhất quán và có thể audit lại qua các kết quả machine-readable."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tạo ra các patch tự động cho các lỗ hiểm được phát hiện.",
+    "Phát triển dashboard trực quan hóa các kết quả audit qua thời gian cho các dự án lớn.",
+    "Sử dụng skill này làm基础 (basis) cho các hệ thống bảo mật tự chủ (self-healing security systems) trong môi trường cloud."
+  ],
+  "stars": 85290,
+  "starsToday": 462,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-12T02:04:23.921Z"
+}

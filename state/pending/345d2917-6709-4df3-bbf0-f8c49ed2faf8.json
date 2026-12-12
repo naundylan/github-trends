@@ -1,0 +1,39 @@
+{
+  "id": "345d2917-6709-4df3-bbf0-f8c49ed2faf8",
+  "repo": "yetone/magpie",
+  "url": "https://github.com/yetone/magpie",
+  "category": "AI Agent/Automation",
+  "summary": "Hỗ trợ pooling và chuyển đổi tự động giữa nhiều LLM (Claude, ChatGPT, Copilot, v.v.) cho AI agents, với cơ chế failover khi tài khoản hết hạn.",
+  "usecases": [
+    "Quản lý nhiều subscription LLM thông qua một giao diện duy nhất cho các agent phát triển.",
+    "Agent tự động chuyển sang provider tiếp theo khi một LLM đạt giới hạn sử dụng hoặc lỗi.",
+    "Tối ưu chi phí và khả năng truy cập LLM cho teams bằng cách pooling tài khoản trả phí."
+  ],
+  "ideas": [
+    "Thêm routing dựa trên độ trễ, chi phí hoặc chất lượng kết quả giữa các provider.",
+    "Kết hợp local LLMs với cloud providers để hybrid workflow.",
+    "Bảng điều khiển trực quan theo dõi sử dụng, chi phí và thống kê failover theo thời gian thực."
+  ],
+  "stars": 47928,
+  "starsToday": 341,
+  "language": "Go",
+  "topics": [
+    "claude-code",
+    "codex",
+    "deepseek",
+    "gemini-cli",
+    "llm",
+    "macos",
+    "ai-agents",
+    "chatgpt",
+    "claude",
+    "github-copilot",
+    "glm",
+    "kimi",
+    "linux",
+    "llm-gateway",
+    "windows"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-12T02:04:23.921Z"
+}

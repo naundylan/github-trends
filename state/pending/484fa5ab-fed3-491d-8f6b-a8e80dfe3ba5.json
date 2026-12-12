@@ -1,0 +1,29 @@
+{
+  "id": "484fa5ab-fed3-491d-8f6b-a8e80dfe3ba5",
+  "repo": "garrytan/gstack",
+  "url": "https://github.com/garrytan/gstack",
+  "category": "Developer Tool",
+  "summary": "Cung cấp review, QA và guard lệnh hủy_destroy cho code do AI agent viết, đảm bảo an toàn và chất lượng trước khi tạo PR.",
+  "usecases": [
+    "Review và validate code do Claude Code hoặc Codex tạo trước khi merge vào repository chính.",
+    "Cấm thực thi các lệnh nguy hiểm (destructive commands) khi agent viết code cho môi trường production.",
+    "Giữ lại bằng chứng và lịch sử review cho từng PR do agent tự tạo, tiện cho audit."
+  ],
+  "ideas": [
+    "Tích hợp trực tiếp vào VS Code hoặc GitHub Actions để review real-time.",
+    "Tự động hóa policy bảo mật tùy theo từng dự án và agent.",
+    "Phân tích dữ liệu lỗi và điểm yếu của code do agent tạo qua thời gian."
+  ],
+  "stars": 143634,
+  "starsToday": 265,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "codex"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-12T02:04:23.921Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "a4ba6e32-1117-4f3e-8f2b-3bfe033acec0",
+  "repo": "jub0t/Concat",
+  "url": "https://github.com/jub0t/Concat",
+  "category": "Desktop App",
+  "summary": "Công cụ chỉnh sửa video mã nguồn mở làm alternatives CapCut, hỗ trợ ffmpeg, MCP, clone giọng và tự động hóa YouTube Shorts, chạy offline và self-hosted.",
+  "usecases": [
+    "Tạo và chỉnh sửa video ngắn cho YouTube/TikTok tự động",
+    "Sản xuất video với tự động hóa quy trình editing bằng MCP",
+    "Sử dụng làm studio video offline self-hosted cho quyền riêng tư"
+  ],
+  "ideas": [
+    "Kết hợp với AI sinh nhạc/ảnh để tạo video hoàn toàn tự động",
+    "Phát triển plugin cho các NLE khác import/export qua MCP",
+    "Tạo giao diện web quản lý các dự án video self-hosted"
+  ],
+  "stars": 26516,
+  "starsToday": 379,
+  "language": "Rust",
+  "topics": [
+    "free-video-editor",
+    "non-linear-editor",
+    "open-source-video-editor",
+    "video-editing-software",
+    "video-editing",
+    "video-editing-automation",
+    "video-editing-tools",
+    "video-editor",
+    "ffmpeg",
+    "model-context-protocol",
+    "voice-cloning",
+    "offline-first",
+    "self-hosted",
+    "youtube-shorts",
+    "youtube-automation"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-12T02:04:23.921Z"
+}

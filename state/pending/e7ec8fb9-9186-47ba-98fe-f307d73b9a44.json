@@ -1,0 +1,30 @@
+{
+  "id": "e7ec8fb9-9186-47ba-98fe-f307d73b9a44",
+  "repo": "xtool-org/xtool",
+  "url": "https://github.com/xtool-org/xtool",
+  "category": "CLI Tool",
+  "summary": "xtool là một công cụ dòng lệnh cross-platform cho phép xây dựng và triển khai ứng dụng iOS bằng Swift Package Manager trên Linux, Windows và macOS, thay thế Xcode truyền thống.",
+  "usecases": [
+    "Phát triển ứng dụng iOS trên hệ điều hành Linux hoặc Windows mà không cần máy Mac.",
+    "Tích hợp CI/CD cho các dự án iOS trong môi trường không phụ thuộc Apple ecosystem.",
+    "Phát triển và build app iOS trên các máy chủ hoặc thiết bị có nguồn lực hạn chế, chỉ có Swift compiler."
+  ],
+  "ideas": [
+    "Kết hợp với GitHub Actions để tự động build iOS app trên runners không có macOS (sử dụng simulators hoặc các giải pháp đám mây).",
+    "Tạo ra một framework đa nền tảng cho phép share code giữa iOS, Android và desktop qua Swift.",
+    "Phát triển plugin cho các IDE bên thứ ba (VS Code, JetBrains) để hỗ trợ code completion và build trực tiếp qua xtool."
+  ],
+  "stars": 17505,
+  "starsToday": 530,
+  "language": "Swift",
+  "topics": [
+    "ios",
+    "linux",
+    "swift",
+    "swift-package-manager",
+    "windows",
+    "xcode"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-12T02:04:23.921Z"
+}

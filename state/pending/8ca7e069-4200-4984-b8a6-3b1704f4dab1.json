@@ -1,0 +1,23 @@
+{
+  "id": "8ca7e069-4200-4984-b8a6-3b1704f4dab1",
+  "repo": "forcedotcom/sf-skills",
+  "url": "https://github.com/forcedotcom/sf-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Sf-skills là bộ sưu tập kỹ năng agent do Salesforce cung cấp, được tối ưu hóa cho Agentforce Vibes và tương thích với các công cụ AI, giúp xây dựng ứng dụng AI trên nền Salesforce nhanh chóng.",
+  "usecases": [
+    "Triển khai các kỹ năng AI cho CRM Salesforce như tự động trả lời khách, tạo leads qua AI.",
+    "Xây dựng ứng dụng Agentforce tùy chỉnh với các skill chuyên biệt cho ngành nghề.",
+    "Tích hợp các model LLM với dữ liệu Salesforce để tự động hóa quy trình bán hàng và hỗ trợ khách."
+  ],
+  "ideas": [
+    "Kết hợp sf-skills với Einstein AI để tạo ra các agent tự học từ dữ liệu khách hàng.",
+    "Phát triển marketplace skill cho phép cộng đồng share và reuse các kỹ năng agent.",
+    "Sử dụng cho các trường hợp tự động hóa khách hàng và bán hàng trên nền Salesforce."
+  ],
+  "stars": 1520,
+  "starsToday": 213,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-12T02:04:23.921Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "1ffe88c6-baea-4696-bbfc-517b2f548e05",
+  "repo": "usemoss/moss",
+  "url": "https://github.com/usemoss/moss",
+  "category": "AI Agent/Automation",
+  "summary": "Moss là hệ thống inference LLM tốc độ thấp kèm retrieval tích hợp, hỗ trợ voice, web và các agent chạy dài, cung cấp API tương thích OpenAI để tích hợp dễ dàng vào ứng dụng AI.",
+  "usecases": [
+    "Phát triển voice AI assistant với latency thấp",
+    "Tích hợp vào ứng dụng web cần LLM thực-time",
+    "Tạo agent tự động hóa tác vụ dài với retrieval context"
+  ],
+  "ideas": [
+    "Kết hợp với các voice interface để tạo AI caller tự động",
+    "Triển khai inference trên edge devices cho ứng dụng neighborhood",
+    "Sử dụng cho Retrieval-Augmented Generation (RAG) trong doanh nghiệp"
+  ],
+  "stars": 4566,
+  "starsToday": 547,
+  "language": "Python",
+  "topics": [
+    "ai-agents",
+    "ai-infra",
+    "real-time",
+    "voice-ai",
+    "inference",
+    "llm",
+    "openai-compatible"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-12T02:04:23.921Z"
+}
