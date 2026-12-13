@@ -1,0 +1,27 @@
+{
+  "id": "ff9d71a8-c0c3-4f4d-bc1a-44575dfcd199",
+  "repo": "RuoJi6/ARTEX",
+  "url": "https://github.com/RuoJi6/ARTEX",
+  "category": "AI Agent/Automation",
+  "summary": "Phiên bản open-source tiếp nối Autumn-27/ARTEX, một framework tác nhân AI viết bằng Go hỗ trợ i18n.",
+  "usecases": [
+    "Xây dựng và triển khai các AI agent đa ngôn ngữ cho ứng dụng toàn cầu",
+    "Tích hợp ARTEX vào các hệ thống tự động hóa để xử lý tác vụ đa ngôn ngữ",
+    "Phát triển bot AI với khả năng mở rộng và hỗ trợ nhiều ngôn ngữ cùng lúc"
+  ],
+  "ideas": [
+    "Thêm hỗ trợ cho các mô hình LLM khác ngoài mặc định",
+    "Tạo plugin cho các nền tảng chatbot phổ biến sử dụng ARTEX làm backend agent",
+    "Phát triển tính năng memory management cho các agent chạy lâu dài"
+  ],
+  "stars": 3819,
+  "starsToday": 99,
+  "language": "Go",
+  "topics": [
+    "agent",
+    "artex",
+    "i18n"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}

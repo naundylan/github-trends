@@ -1,0 +1,41 @@
+{
+  "id": "8fe3440e-149e-4310-bad0-fa03a970bc46",
+  "repo": "davidondrej/cloudroom",
+  "url": "https://github.com/davidondrej/cloudroom",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ thống cho phép các AI coding agent (như Claude Code, Codex, Pi, OpenCode) chạy trong các cô lập sandbox trên đám mây, với khả năng di chuyển phiên làm việc giữa Mac và cloud.",
+  "usecases": [
+    "Chạy AI coding agent trên đám mây để giảm tải cấu hình local và tận dụng sức mạnh xử lý đám mây.",
+    "Hoàn tác và tiếp tục phiên làm việc giữa thiết bị cá nhân và môi trường cloud một cách mượt mà.",
+    "Tự động hóa các tác vụ code lặp lại và testing trong môi trường sandbox được cô lập."
+  ],
+  "ideas": [
+    "Kết hợp với các terminal AI để tạo môi trường coding collaborative giữa nhiều người dùng cùng một project.",
+    "Sử dụng cho reinforcement learning và training các agent AI trong sandbox ảo.",
+    "Triển khai hệ thống quản lý server và deployment tự động thông qua các AI agent di động giữa local và cloud."
+  ],
+  "stars": 2475,
+  "starsToday": 41,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "background-agents",
+    "claude-code",
+    "cloud-agents",
+    "codex",
+    "coding-agents",
+    "rust",
+    "self-hosted",
+    "claude",
+    "claude-code-cli",
+    "cloudroom",
+    "codex-cli",
+    "cursor",
+    "hermes-agent",
+    "omp",
+    "opencode",
+    "pi"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}

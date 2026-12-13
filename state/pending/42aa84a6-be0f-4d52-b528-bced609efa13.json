@@ -1,0 +1,34 @@
+{
+  "id": "42aa84a6-be0f-4d52-b528-bced609efa13",
+  "repo": "horizon-rust/horizon",
+  "url": "https://github.com/horizon-rust/horizon",
+  "category": "Game Engine",
+  "summary": "Một tái triển khai Minecraft 26.3 viết bằng Rust, tập trung vào đồ họa hiện đại (Vulkan/WGPU) và hiệu suất.",
+  "usecases": [
+    "Chạy các trò chơi giống Minecraft trên phần cứng hiện đại với hiệu suất Rust",
+    "Làm cơ sở cho các engine game voxel tùy chỉnh",
+    "Dự án giáo dục để học Rust và phát triển engine game"
+  ],
+  "ideas": [
+    "Port đến WebAssembly để Minecraft chạy trên trình duyệt",
+    "Kết hợp với hệ thống mod Minecraft hiện có",
+    "Thêm hỗ trợ đa người chơi sử dụng tái triển khai làm nền server"
+  ],
+  "stars": 12138,
+  "starsToday": 62,
+  "language": "Rust",
+  "topics": [
+    "game-engine",
+    "linux",
+    "minecraft",
+    "reimplementation",
+    "rust",
+    "vulkan",
+    "wgpu",
+    "gamedev",
+    "minecraft-java",
+    "voxel"
+  ],
+  "notePath": "notes/Game-Engine.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "87436518-c40a-496a-8e51-cf2ab0fe24c5",
+  "repo": "bohr109/cs329z-learning-notes",
+  "url": "https://github.com/bohr109/cs329z-learning-notes",
+  "category": "Documentation/Learning Resource",
+  "summary": "Wiki cộng đồng phi chính thức cho khóa CS 329Z của Stanford, cung cấp hướng dẫn bài giảng, ghi chú lĩnh vực và lộ trình học tập để xây dựng, test và debug AI agents.",
+  "usecases": [
+    "Sinh viên và researcher dùng làm tài liệu tham khảo và roadmap học tập cho khóa học AI agents tại Stanford.",
+    "Developer tìm best practices, patterns về agent-memory, tool-use và prompt optimization.",
+    "Giảng viên tạo bài tập và đánh giá dựa trên các study notes và lecture guides."
+  ],
+  "ideas": [
+    "Phát triển ứng dụng web trích xuất và chuyển đổi các lecture notes thành bộ flashcard tự học với AI.",
+    "Tích hợp với LLM để tạo tự động các câu hỏi quiz và đánh giá kiến thức từ nội dung wiki.",
+    "Xây dựng dashboard trực quan hóa lộ trình học (learning roadmap) và tiến độ nắm vững các concept AI agents."
+  ],
+  "stars": 600,
+  "starsToday": 35,
+  "language": "JavaScript",
+  "topics": [
+    "agent-memory",
+    "agentic-ai",
+    "ai-agents",
+    "ai-safety",
+    "course-notes",
+    "cs329z",
+    "learning-roadmap",
+    "llm",
+    "llm-evaluation",
+    "multi-agent-systems",
+    "prompt-optimization",
+    "rag",
+    "stanford",
+    "study-notes",
+    "tool-use"
+  ],
+  "notePath": "notes/Documentation-Learning-Resource.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}

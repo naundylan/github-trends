@@ -1,0 +1,32 @@
+{
+  "id": "8493a3a2-e849-4a06-a8a4-2e10fa2e6f85",
+  "repo": "HelixDB/helix-foundry",
+  "url": "https://github.com/HelixDB/helix-foundry",
+  "category": "AI Agent/Automation",
+  "summary": "Kết nối dữ liệu doanh nghiệp, cho agent tạo ontology và tải vào HelixDB làm graph để truy vấn và hỏi đáp.",
+  "usecases": [
+    "Tạo hệ thống tư vấn nội bộ truy vấn dữ liệu company knowledge graph bằng ngôn ngữ tự nhiên.",
+    "Tích hợp với công cụ phân tích dữ liệu để tự động hóa việc xây dựng ontology từ dữ liệu thô.",
+    "Phát triển agent tự động hóa báo cáo và truy vấn cross-database thông qua graph database."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tạo ra một assistant chuyên gia cho từng domain/domain cụ thể.",
+    "Sử dụng cho tìm kiếm thông tin nội bộ企业级 (enterprise) với reasoning trên graph.",
+    "Triển khai trên local infrastructure để đảm bảo dữ liệu nhạy cảm không rời rạc."
+  ],
+  "stars": 2544,
+  "starsToday": 47,
+  "language": "Go",
+  "topics": [
+    "ai-agents",
+    "data-integration",
+    "golang",
+    "graph-database",
+    "helixdb",
+    "knowledge-graph",
+    "nextjs",
+    "ontology"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}

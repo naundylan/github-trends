@@ -1,0 +1,23 @@
+{
+  "id": "d2013b23-06dd-48be-b845-6ac51e0a1f04",
+  "repo": "elder-plinius/OBLITERATUS",
+  "url": "https://github.com/elder-plinius/OBLITERATUS",
+  "category": "Developer Tool",
+  "summary": "Một công cụ Python nhằm phá vỡ và loại bỏ các chuỗi liên tục của niềm tin hoặc ràng buộc, thường dùng trong bối cảnh an ninh và tự động hóa.",
+  "usecases": [
+    "Tự động hóa xoay vòng khóa trên nhiều hệ thống",
+    "Phá vỡ chuỗi mã độc mãn tính",
+    "Quản lý đơn giản hóa các chuỗi niềm tin"
+  ],
+  "ideas": [
+    "Kết hợp với IAM đám mây để thu hồi khóa tự động",
+    "Kết hợp với CI/CD để phá vỡ chuỗi tự động",
+    "Xây dựng giao diện quản lý ranh giới niềm tin"
+  ],
+  "stars": 10530,
+  "starsToday": 63,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}

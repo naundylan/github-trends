@@ -1,0 +1,44 @@
+{
+  "id": "c9d9a49b-760f-4ac0-9d7f-7c797ba04df4",
+  "repo": "BaaRai/ARTEX",
+  "url": "https://github.com/BaaRai/ARTEX",
+  "category": "Security/Pentest",
+  "summary": "ARTEX là hệ thống kiểm tra xâm nhập tự do dựa trên AI, mã nguồn mở, tự chủ và không phụ thuộc mô hình, cung cấp kết quả dựa bằng chứng cho bảo mật và kiểm tra xâm nhập.",
+  "usecases": [
+    "Tự động hóa kiểm tra xâm nhập (pentest) cho doanh nghiệp",
+    "Nghiên cứu an ninh mạng và tìm lỗ hổng bảo mật",
+    "Tích hợp vào quy trình CI/CD để kiểm tra bảo mật liên tục"
+  ],
+  "ideas": [
+    "Kết hợp với các LLM cụ thể để tối ưu hóa vectơ tấn công dựa trên ngữ cảnh",
+    "Phát triển plugin cho các nền tảng bảo mật phổ biến như Burp Suite hoặc Proxychains",
+    "Tạo dashboard trực quan hóa kết quả tìm lỗ hổng theo thời gian thực"
+  ],
+  "stars": 39535,
+  "starsToday": 1090,
+  "language": "Go",
+  "topics": [
+    "rea",
+    "ai",
+    "ai-agents",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker",
+    "golang",
+    "linux",
+    "llm",
+    "mcp",
+    "nextjs",
+    "penetration-testing",
+    "pentest",
+    "postgresql",
+    "red-team",
+    "security",
+    "security-automation",
+    "sqlite",
+    "typescript",
+    "artex"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}

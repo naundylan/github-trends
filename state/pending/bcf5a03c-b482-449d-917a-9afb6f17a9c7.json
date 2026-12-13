@@ -1,0 +1,43 @@
+{
+  "id": "bcf5a03c-b482-449d-917a-9afb6f17a9c7",
+  "repo": "microsoft/TokenEconomizer",
+  "url": "https://github.com/microsoft/TokenEconomizer",
+  "category": "AI Agent/Automation",
+  "summary": "Một công cụ chi phí trải nghiệm cho các tác nhân code AI, tối ưu chi phí token và kiểm soát chi phí cho các trợ lý code LLM.",
+  "usecases": [
+    "Tối ưu hóa chi phí token cho các coding agent như GitHub Copilot, Claude Code",
+    "Kiểm soát chi phí hoạt động cho các AI agent trong production",
+    "Giám sát và giới hạn chi phí dựa trên trải nghiệm cho các tác nhân phát triển phần mềm"
+  ],
+  "ideas": [
+    "Kết hợp với các nền tảng AI agent khác để chia sẻ các chiến lược tiết kiệm chi phí",
+    "Phát triển dashboard trực quan cho việc theo dõi chi phí token theo thời gian thực",
+    "Tạo plugin cho các IDE để cảnh báo vượt ngân sách trước khi gọi LLM"
+  ],
+  "stars": 8994,
+  "starsToday": 109,
+  "language": "Python",
+  "topics": [
+    "agentic-ai",
+    "agentic-coding",
+    "ai-coding",
+    "ai-coding-assistant",
+    "anthropic",
+    "artificial-intelligence",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "coding-agents",
+    "cost-optimization",
+    "cost-reduction",
+    "developer-tools",
+    "github-copilot",
+    "llm",
+    "open-source",
+    "openai",
+    "productivity",
+    "token-optimization"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}

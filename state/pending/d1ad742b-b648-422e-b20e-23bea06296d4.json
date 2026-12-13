@@ -1,0 +1,32 @@
+{
+  "id": "d1ad742b-b648-422e-b20e-23bea06296d4",
+  "repo": "pocket-id/pocket-id",
+  "url": "https://github.com/pocket-id/pocket-id",
+  "category": "Security/Pentest",
+  "summary": "Cung cấp dịch vụ OpenID Connect Certified và OAuth 2.0 cho phép người dùng đăng nhập vào ứng dụng bằng passkeys, hỗ trợ tự-host và bảo mật cao.",
+  "usecases": [
+    "Triển khai hệ thống xác thực đơn vị cho ứng dụng web với hỗ trợ passkeys.",
+    "Cung cấp giải pháp đăng nhập đơn一 (SSO) cho các doanh nghiệp cần tuân thủ OIDC.",
+    "Cho phép người dùng quản lý identité mà không phụ thuộc vào third-party centralized provider."
+  ],
+  "ideas": [
+    "Kết hợp với các framework frontend hiện đại để tạo trải nghiệm đăng nhập mượt mà.",
+    "Phát triển plugin cho các hệ thống quản lý nội bộ sử dụng passkeys thay vì mật khẩu.",
+    "Tạo dịch vụ multi-tenant OIDC cho các nhà cung cấp SaaS."
+  ],
+  "stars": 10883,
+  "starsToday": 61,
+  "language": "Go",
+  "topics": [
+    "idp",
+    "oidc",
+    "passkeys",
+    "self-hosted",
+    "authentication",
+    "authorization",
+    "oauth2",
+    "security"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-13T07:16:51.714Z"
+}
