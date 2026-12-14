@@ -1,0 +1,34 @@
+{
+  "id": "0d88fb38-e324-48fb-b4f7-06dca9314546",
+  "repo": "Genymobile/scrcpy",
+  "url": "https://github.com/Genymobile/scrcpy",
+  "category": "Desktop App",
+  "summary": "Công cụ hiển thị và điều khiển thiết bị Android từ máy tính, hỗ trợ ghi màn hình, camera và tương tác real-time.",
+  "usecases": [
+    "Phát triển và test ứng dụng Android trên máy tính với giao diện thực tế thiết bị.",
+    "Ghi màn hình và quay video demo ứng dụng Android mà không cần root.",
+    "Điều khiển Android từ xa cho mục đích apresenting hoặc hỗ trợ kỹ thuật."
+  ],
+  "ideas": [
+    "Tích hợp vào framework test tự động cho CI/CD mobile để chạy test UI trên thiết bị thật.",
+    "Phát triển giao diện desktop thêm cho scrcpy với các tính năng tự động hóa và recording lịch trình.",
+    "Kết hợp AI vision để kiểm soát thiết bị Android bằng gesture hoặc nhận diện màn hình."
+  ],
+  "stars": 157656,
+  "starsToday": 310,
+  "language": "C",
+  "topics": [
+    "android",
+    "c",
+    "libav",
+    "ffmpeg",
+    "screen",
+    "mirroring",
+    "recording",
+    "camera",
+    "sdl3",
+    "virtualdisplay"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

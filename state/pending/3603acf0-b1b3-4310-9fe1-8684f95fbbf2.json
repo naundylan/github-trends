@@ -1,0 +1,28 @@
+{
+  "id": "3603acf0-b1b3-4310-9fe1-8684f95fbbf2",
+  "repo": "antoniaci/blackbird",
+  "url": "https://github.com/antoniaci/blackbird",
+  "category": "Security/Pentest",
+  "summary": "Công cụ OSINT tìm kiếm tài khoản mạng xã hội bằng username và email, nổi bật bởi khả năng quét đa nền tảng và hỗ trợ kiểm tra an ninh mạng.",
+  "usecases": [
+    "Tìm kiếm và theo dõi chân số cá nhân trên nhiều nền tảng xã hội cùng một lúc.",
+    "Hỗ trợ các cuộc kiểm tra xâm nhập (pentest) để đánh giá mức độ lộ dữ liệu.",
+    "Theo dõi và cảnh báo tài khoản bị xâm nhập hoặc lộ thông tin trên mạng xã hội."
+  ],
+  "ideas": [
+    "Kết hợp với monitoring dark web để cảnh báo rủi ro an ninh sớm.",
+    "Phát triển plugin trình duyệt hiển thị an toàn thông tin tài khoản khi truy cập.",
+    "Sử dụng cho nghiên cứu OSINT cho các cơ quan an ninh quốc gia."
+  ],
+  "stars": 11177,
+  "starsToday": 604,
+  "language": "Python",
+  "topics": [
+    "osint",
+    "pentesting",
+    "cybersecurity",
+    "python"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

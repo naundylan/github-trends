@@ -1,0 +1,23 @@
+{
+  "id": "59df2412-5a48-4f0e-96b1-1bafc6f34c16",
+  "repo": "Jakeschincariol/youtube-agent-skill",
+  "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ thống kỹ năng AI cho Claude tự động chạy kênh YouTube, bao gồm tạo script theo 21 công thức hook, lint title/thumbnail, tạo edit decision list, phân tích điểm rời viewer, cắt Shorts và động cơ virality. Miễn phí, mã nguồn mở MIT.",
+  "usecases": [
+    "Tự động tạo và xuất video YouTube dài/hình ngắn từ nội dung transcript.",
+    "Tối ưu thumbnail và title dựa trên điểm hook để tăng CTR.",
+    "Phân tích retention để định kỳ chỉnh sửa video hiện có và cải thiện giữ chân viewer."
+  ],
+  "ideas": [
+    "Kết hợp với dữ liệu bán hàng để tự động tạo video quảng cáo sản phẩm theo xu hướng.",
+    "Tạo hệ thống YouTube clone cá nhân dùng cho niche giáo dục hoặc review.",
+    "Sử dụng retention reader để tự động cắt đoạn viral và đăng lên TikTok/Instagram Reels tự động."
+  ],
+  "stars": 10057,
+  "starsToday": 179,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

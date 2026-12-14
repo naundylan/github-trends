@@ -1,0 +1,41 @@
+{
+  "id": "fdc60c32-6eb9-45d3-b01b-2124391da484",
+  "repo": "Marker-Inc-Korea/AutoRAG",
+  "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+  "category": "AI Agent/Automation",
+  "summary": "Ứng dụng thư ký cá nhân dựa trên AI, cho phép hỏi đáp về toàn bộ dữ liệu trên máy tính, tổ chức file và ghi nhớ thông tin quan trọng thông qua hệ thống RAG và tìm kiếm ngữ nghĩa.",
+  "usecases": [
+    "Tìm kiếm và trích xuất thông tin từ nhiều file tài liệu cục bộ phức tạp.",
+    "Tổ chức và quản lý thư mục cá nhân bằng cách tự động phân loại và ghi nhớ nội dung quan trọng.",
+    "Trả lời câu hỏi dựa trên kiến thức cá nhân hoặc dự án cũ như một hồ sơ trí tuệ cá nhân."
+  ],
+  "ideas": [
+    "Kết hợp với calendar/email để tạo ra một trợ lý cá nhân tự động lên lịch và ghi nhớ deadlines từ file tài liệu.",
+    "Dùng làm nền tảng cho hệ thống tìm kiếm nội bộ doanh nghiệp trên máy chủ riêng.",
+    "Triển khai làm bộ não cho robot hỗ trợ khách hàng truy cập knowledge base nội bộ."
+  ],
+  "stars": 6990,
+  "starsToday": 177,
+  "language": "TypeScript",
+  "topics": [
+    "document-parser",
+    "embeddings",
+    "llm",
+    "open-source",
+    "rag",
+    "retrieval-augmented-generation",
+    "librarian",
+    "agentic-rag",
+    "ai-agents",
+    "hybrid-search",
+    "knowledge-base",
+    "local-first",
+    "mcp",
+    "mcp-server",
+    "memory",
+    "second-brain",
+    "semantic-search"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

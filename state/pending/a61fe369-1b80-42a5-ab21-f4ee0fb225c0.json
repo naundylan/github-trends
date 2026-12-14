@@ -1,0 +1,23 @@
+{
+  "id": "a61fe369-1b80-42a5-ab21-f4ee0fb225c0",
+  "repo": "k2-fsa/OmniVoice",
+  "url": "https://github.com/k2-fsa/OmniVoice",
+  "category": "AI/LLM",
+  "summary": "OmniVoice là dự án TTS voice cloning chất lượng cao hỗ trợ sinh giọng cho hơn 600 ngôn ngữ bằng Python.",
+  "usecases": [
+    "Sinh giọng đa ngôn ngữ cho video, phim và nội dung số",
+    "Tạo trợ lý giọng nói cá nhân hóa cho từng ngôn ngữ",
+    "Hỗ trợ người khiếm thính bằng hệ thống đọc giọng tự động"
+  ],
+  "ideas": [
+    "Phát triển ứng dụng TTS cho các ngôn ngữ ít được tài trợ",
+    "Kết hợp với ASR (Automatic Speech Recognition) để tạo speech-to-speech hoàn chỉnh",
+    "Sử dụng trong ứng dụng giáo dục ngôn ngữ và học tập"
+  ],
+  "stars": 18404,
+  "starsToday": 229,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

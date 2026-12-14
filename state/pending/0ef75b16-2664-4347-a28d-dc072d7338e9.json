@@ -1,0 +1,44 @@
+{
+  "id": "0ef75b16-2664-4347-a28d-dc072d7338e9",
+  "repo": "paperclipai/paperclip",
+  "url": "https://github.com/paperclipai/paperclip",
+  "category": "AI Agent/Automation",
+  "summary": "Ứng dụng mã nguồn mở quản lý và phối hợp AI agent tại nơi làm việc, nổi bật bởi tự động hóa quy trình và giao diện dễ sử dụng.",
+  "usecases": [
+    "Quản lý nhiều AI agent cho các dự án phức tạp với phân công tác vụ rõ ràng.",
+    "Tự động hóa quy trình làm việc (workflow) liên agent phụ thuộc vào LLM.",
+    "Giám sát và kiểm soát hành vi AI agent để tuân thủ chính sách AI governance."
+  ],
+  "ideas": [
+    "Tích hợp trực tiếp với Slack hoặc Microsoft Teams để điều khiển agent trong chat.",
+    "Xây dựng nền tảng AI workforce nội bộ với khả năng theo dõi hiệu suất và chi phí.",
+    "Kết hợp với cơ sở dữ liệu kiến thức nội bộ để agent truy cập tài liệu riêng an toàn."
+  ],
+  "stars": 121874,
+  "starsToday": 352,
+  "language": "TypeScript",
+  "topics": [
+    "agent-orchestration",
+    "agentic-ai",
+    "ai-agents",
+    "autonomous-agents",
+    "claude-code",
+    "codex",
+    "mcp",
+    "multi-agent",
+    "openclaw",
+    "workflow-automation",
+    "acpx",
+    "ai-engineering",
+    "ai-governance",
+    "ai-tools",
+    "claude",
+    "claude-skills",
+    "hermes",
+    "agent-skills",
+    "llm",
+    "project-management"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

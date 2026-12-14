@@ -1,0 +1,36 @@
+{
+  "id": "0d95eb3f-d877-4e74-80eb-51c08cf2e4bc",
+  "repo": "Anjok07/ultimatevocalremovergui",
+  "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+  "category": "Machine Learning",
+  "summary": "Ứng dụng GUI dùng mạng nơ-ron sâu với PyTorch để tách giọng hát khỏi nhạc nền trong file audio. Dự án nổi bật với nhiều mô hình tách nguồn, tạo bản karaoke và instrumental chất lượng cao cho người dùng phổ thông.",
+  "usecases": [
+    "Tạo bản karaoke không lời từ bài hát có sẵn để luyện hát hoặc biểu diễn",
+    "Tách vocal và nhạc cụ để remix, làm beat hoặc chỉnh sửa audio trong sản xuất âm nhạc",
+    "Trích xuất giọng hát hoặc nhạc nền phục vụ học nhạc, phân tích và tạo dataset âm thanh"
+  ],
+  "ideas": [
+    "Kết hợp với ứng dụng karaoke trực tuyến để tự động tạo thư viện beat theo yêu cầu người dùng",
+    "Tích hợp vào phần mềm dựng video và DAW để tách stem nhanh ngay trong quy trình biên tập",
+    "Xây pipeline tách giọng hàng loạt để huấn luyện mô hình nhận dạng giọng hát hoặc tổng hợp giọng nói"
+  ],
+  "stars": 27882,
+  "starsToday": 142,
+  "language": "Python",
+  "topics": [
+    "vocal-remover",
+    "pytorch",
+    "source",
+    "separation",
+    "kareokee",
+    "karaoke",
+    "spectrogram",
+    "instrumental",
+    "vocal",
+    "vocals",
+    "audio",
+    "music"
+  ],
+  "notePath": "notes/Machine-Learning.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

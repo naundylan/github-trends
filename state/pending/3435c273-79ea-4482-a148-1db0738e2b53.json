@@ -1,0 +1,23 @@
+{
+  "id": "3435c273-79ea-4482-a148-1db0738e2b53",
+  "repo": "S4YN3X/F_ckCensor",
+  "url": "https://github.com/S4YN3X/F_ckCensor",
+  "category": "Productivity/Personal Tool",
+  "summary": "Userscript JavaScript giúp vượt kiểm duyệt trên Yandex Music để phát phiên bản gốc của bài hát và truy cập các album đã bị xóa. Công cụ can thiệp phía trình duyệt để khôi phục trải nghiệm nghe nhạc đầy đủ, không bị cắt sửa.",
+  "usecases": [
+    "Nghe phiên bản gốc chưa qua kiểm duyệt của các track bị Yandex Music cắt sửa",
+    "Truy cập và nghe lại album hoặc bài hát đã bị gỡ khỏi nền tảng",
+    "Duy trì thư viện nghe nhạc cá nhân đầy đủ khi sử dụng Yandex Music hằng ngày"
+  ],
+  "ideas": [
+    "Phát triển thành tiện ích trình duyệt đa nền tảng cho nhiều dịch vụ nghe nhạc khác",
+    "Kết hợp với công cụ tải và lưu trữ metadata để xây dựng kho nhạc cá nhân bền vững",
+    "Thêm tính năng thông báo khi một track bị thay đổi phiên bản hoặc bị xóa khỏi dịch vụ"
+  ],
+  "stars": 503,
+  "starsToday": 137,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

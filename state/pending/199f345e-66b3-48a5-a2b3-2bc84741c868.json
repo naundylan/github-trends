@@ -1,0 +1,35 @@
+{
+  "id": "199f345e-66b3-48a5-a2b3-2bc84741c868",
+  "repo": "arjun988/blender-skills",
+  "url": "https://github.com/arjun988/blender-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Bộ kỹ năng Blender 94 chuyên gia cho agent AI, cho phép pipeline sản xuất từ blockout đến export engine qua MCP, tự động hóa workflow 3D cho game dev và artists.",
+  "usecases": [
+    "Tự động tạo và xuất mô hình 3D qua lệnh AI agent trong pipeline game development.",
+    "Tích hợp Blender vào quy trình CI/CD cho tự động xuất asset và code 3D.",
+    "Giúp các tool AI như Cursor, Claude Code tạo nội dung 3D chính xác cho dự án."
+  ],
+  "ideas": [
+    "Kết hợp generative AI để tạo tự động cảnh và animation trong Blender theo kịch bản.",
+    "Phát triển foundation skill cho agent AI đa tác vụ trong production pipeline 3D.",
+    "Mở rộng hỗ trợ cho các engine khác nhau (Unity, Unreal) qua protocol MCP."
+  ],
+  "stars": 7744,
+  "starsToday": 317,
+  "language": "TypeScript",
+  "topics": [
+    "3d-models",
+    "agent",
+    "agent-skills",
+    "blender",
+    "blender-addon",
+    "blender-mcp",
+    "claude-code",
+    "claude-skills",
+    "cursor-ai",
+    "game-development",
+    "mcp"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}

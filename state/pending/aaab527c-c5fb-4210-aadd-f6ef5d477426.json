@@ -1,0 +1,23 @@
+{
+  "id": "aaab527c-c5fb-4210-aadd-f6ef5d477426",
+  "repo": "google-research/harness2",
+  "url": "https://github.com/google-research/harness2",
+  "category": "AI/LLM",
+  "summary": "Harness2 là framework nghiên cứu từ Google dùng để đánh giá và tối ưu hóa hiệu suất các mô hình ngôn ngữ lớn (LLM).",
+  "usecases": [
+    "Đánh giá tự động hiệu suất LLM trước khi triển khai",
+    "Tối ưu chi phí và thời gian training mô hình AI",
+    "Tích hợp vào pipeline CI/CD cho các dự án Machine Learning"
+  ],
+  "ideas": [
+    "Sử dụng harness2 tạo báo cáo so sánh hiệu suất giữa các model mới",
+    "Tích hợp với hệ thống monitoring để theo dõi hiệu suất thực thời",
+    "Phát triển plugin cho các framework LLM phổ biến để dễ dàng đánh giá"
+  ],
+  "stars": 28759,
+  "starsToday": 304,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-14T18:21:27.170Z"
+}
