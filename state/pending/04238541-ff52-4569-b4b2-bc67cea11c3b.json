@@ -1,0 +1,44 @@
+{
+  "id": "04238541-ff52-4569-b4b2-bc67cea11c3b",
+  "repo": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "category": "AI/LLM",
+  "summary": "Open-source AI video editor cho phép tạo và sửa video bằng code HTML, Claude Code hay Codex, và render ra MP4 sử dụng AI.",
+  "usecases": [
+    "Tạo video từ prompt text hoặc code HTML bằng AI",
+    "Sửa và chỉnh sửa footage cá nhân với các hiệu ứng motion graphics AI",
+    "Tích hợp vào workflow tự động để generate video cho marketing hoặc nội dung social media"
+  ],
+  "ideas": [
+    "Kết hợp với voice generation để tạo video hoàn toàn tự động từ text",
+    "Phát triển plugin cho VS Code để render video trực tiếp từ code",
+    "Sử dụng để generate training data cho các mô hình computer vision"
+  ],
+  "stars": 102021,
+  "starsToday": 2731,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "animation",
+    "ffmpeg",
+    "gsap",
+    "html",
+    "mcp",
+    "puppeteer",
+    "rendering",
+    "typescript",
+    "ai-agents",
+    "claude-code",
+    "html-to-video",
+    "motion-graphics",
+    "video-editor",
+    "agent-skills",
+    "ai-video",
+    "ai-video-editor",
+    "remotion-alternative",
+    "video-editing",
+    "video-generation"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "62bd9208-0e6f-425b-b7e2-61bb6e3ea00f",
+  "repo": "AgnesAI-Labs/agnes-harness",
+  "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+  "category": "AI Agent/Automation",
+  "summary": "Một harness agent có thể mở rộng cho Forward Deployed Engineering, đảm bảo độ tin cậy cho các tác vụ kỹ thuật thực tế.",
+  "usecases": [
+    "Triển khai và quản lý các agent trong các dự án Forward Deployed Engineering",
+    "Koordinating nhiều agent để thực hiện tác vụ phức tạp với giám sát người làm",
+    "Tích hợp vào quy trình DevOps để tự động hóa các tác vụ kỹ thuật với độ tin cậy cao"
+  ],
+  "ideas": [
+    "Xây dựng hệ thống agent đa tác vụ cho các dự án hạ tầng phức tạp",
+    "Kết hợp với các nền tắc monitoring để tạo ra một 'trusted automation' cho các tác vụ bảo trì",
+    "Sử dụng trong các dự án Forward Deployed Engineering để tự động hóa tương tác với khách hàng và triển khai bản cập nhật"
+  ],
+  "stars": 4326,
+  "starsToday": 149,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

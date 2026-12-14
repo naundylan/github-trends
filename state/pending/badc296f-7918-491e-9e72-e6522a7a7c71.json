@@ -1,0 +1,29 @@
+{
+  "id": "badc296f-7918-491e-9e72-e6522a7a7c71",
+  "repo": "openbkn-ai/bkn-foundry",
+  "url": "https://github.com/openbkn-ai/bkn-foundry",
+  "category": "Developer Tool",
+  "summary": "BKN Foundry là nền tảng back-end Ontology của OpenBKN, chuyển đổi ngữ nghĩa kinh doanh dựa vào Ontology thành các dịch vụ chạy có sẵn: dữ liệu, logic, hành động, kiểm soát bảo mật và quan sát.",
+  "usecases": [
+    "Xây dựng và triển khai các dịch vụ backend dựa trên ontology cho ứng dụng doanh nghiệp",
+    "Quản lý governance và an ninh cho các quy tắc nghiệp vụ logic",
+    "Tích hợp quan sát và theo dõi runtime cho các hệ thống phức tạp"
+  ],
+  "ideas": [
+    "Sử dụng làm nền tảng cho hệ thống quản lý kiến thức thông minh",
+    "Kết hợp với LLM để dịch ontology thành code hoặc truy vấn tự động",
+    "Phát triển nền tảng cho các ứng dụng tài chính hoặc y tế tuân thủ quy tắc phức tạp"
+  ],
+  "stars": 2345,
+  "starsToday": 71,
+  "language": "Go",
+  "topics": [
+    "ontology",
+    "ontology-engineering",
+    "ontology-platform",
+    "opensource-ontology-platform",
+    "context-enginnering"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

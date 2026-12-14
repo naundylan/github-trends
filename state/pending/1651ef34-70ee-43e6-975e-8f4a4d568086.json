@@ -1,0 +1,36 @@
+{
+  "id": "1651ef34-70ee-43e6-975e-8f4a4d568086",
+  "repo": "VectifyAI/PageIndex",
+  "url": "https://github.com/VectifyAI/PageIndex",
+  "category": "AI Agent/Automation",
+  "summary": "PageIndex là hệ thống index tài liệu cho RAG dựa trên reasoning (tư duy) mà không cần vector database, giúp cải thiện khả năng truy xuất và reasoning cho các ứng dụng LLM.",
+  "usecases": [
+    "Tăng khả năng reasoning cho các chatbot và assistants chuyên ngành.",
+    "Truy xuất tài liệu trong môi trường có hạn chế về bộ nhớ hoặc không muốn dùng vector database.",
+    "Hỗ trợ các ứng dụng AI agent cần reasoning dựa trên ngữ cảnh dài."
+  ],
+  "ideas": [
+    "Kết hợp với các framework agent như AutoGen hay LangGraph để cải thiện khả năng quyết định.",
+    "Áp dụng cho các trường hợp pháp lý hoặc y tế cần truy xuất chính xác từ tài liệu lớn.",
+    "Phát triển plugin cho các LLM client để hỗ trợ reasoning không vector."
+  ],
+  "stars": 41231,
+  "starsToday": 245,
+  "language": "Python",
+  "topics": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "ai-agents",
+    "context-engineering",
+    "llm",
+    "rag",
+    "reasoning",
+    "retrieval",
+    "retrieval-augmented-generation",
+    "vector-database",
+    "information-retrieval"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

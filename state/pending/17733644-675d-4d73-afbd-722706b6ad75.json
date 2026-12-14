@@ -1,0 +1,23 @@
+{
+  "id": "17733644-675d-4d73-afbd-722706b6ad75",
+  "repo": "tashfeenahmed/freellmapi",
+  "url": "https://github.com/tashfeenahmed/freellmapi",
+  "category": "AI/LLM",
+  "summary": "API thống nhất truy cập 1.313 endpoint LLM miễn phí từ 87 nhà cung cấp, với routing thông minh và failover tự động.",
+  "usecases": [
+    "Nhà phát triển test nhiều mô hình LLM mà không cần quản lý nhiều API keys",
+    "Ứng dụng sản phẩm cần routing giữa các provider dựa trên chi phí hoặc hiệu suất",
+    "Nghiên cứu so sánh hiệu năng giữa các model LLM miễn phí"
+  ],
+  "ideas": [
+    "Tạo dashboard quản lý chi phí và hiệu suất LLM cho doanh nghiệp",
+    "Kết hợp với hệ thống cache để tối ưu chi phí gọi LLM",
+    "Phát triển bot tự động chọn model phù hợp cho từng tác vụ cụ thể"
+  ],
+  "stars": 65274,
+  "starsToday": 366,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

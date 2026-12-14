@@ -1,0 +1,26 @@
+{
+  "id": "b052ac27-a82c-4106-a992-94b1a53b5935",
+  "repo": "Wan-Video/Wan2.2",
+  "url": "https://github.com/Wan-Video/Wan2.2",
+  "category": "AI/LLM",
+  "summary": "Mô hình generative video lớn mở源源ly, capable tạo video chất lượng cao từ text hoặc điều khiển. Điểm nổi bật: nguồn mở, quy mô lớn, khả năng sinh video động từ prompt.",
+  "usecases": [
+    "Tạo video cho nội dung marketing và quảng cáo từ text.",
+    "Sinh video cho giáo dục và giải thích khái niệm phức tạp.",
+    "Tự động tạo cảnh cho phim hoạt hình hoặc game dựa trên kịch bản."
+  ],
+  "ideas": [
+    "Kết hợp với voiceover để tạo video bài giảng hoàn toàn tự động.",
+    "Sử dụng trong thựcità ảo (VR) để sinh cảnh môi trường tương tác.",
+    "Tạo hệ thống theo dõi chuyển động thể thao và sinh video highlight tự động."
+  ],
+  "stars": 19784,
+  "starsToday": 118,
+  "language": "Python",
+  "topics": [
+    "aigc",
+    "video-generation"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

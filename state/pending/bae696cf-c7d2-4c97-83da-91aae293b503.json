@@ -1,0 +1,30 @@
+{
+  "id": "bae696cf-c7d2-4c97-83da-91aae293b503",
+  "repo": "AlexsJones/llmfit",
+  "url": "https://github.com/AlexsJones/llmfit",
+  "category": "AI/LLM",
+  "summary": "llmfit là công cụ CLI giúp người dùng tìm nhanh các mô hình LLM phù hợp với cấu hình phần cứng của mình, hỗ trợ nhiều provider và định dạng như GGUF, MLX, Unsloth.",
+  "usecases": [
+    "Phát triển viên kiểm tra mô hình có chạy được trên GPU/CPU của mình trước khi tải về.",
+    "Chuyển đổi giữa các framework LLM (LocalAI, MLX, Unsloth) một cách mượt mà.",
+    "Tối ưu chi phí bằng cách tìm phiên bản nhẹ nhất đáp ứng yêu cầu hiệu năng."
+  ],
+  "ideas": [
+    "Tích hợp vào CI/CD để tự động kiểm tra tương thích mô hình trước khi deploy.",
+    "Phát triển dashboard web để trực quan hóa khả năng chạy mô hình trên các thiết bị khác nhau.",
+    "Mở rộng hỗ trợ cho các định dạng mới của mô hình LLM trong tương lai."
+  ],
+  "stars": 40176,
+  "starsToday": 202,
+  "language": "Rust",
+  "topics": [
+    "llm",
+    "skill",
+    "localai",
+    "gguf",
+    "mlx",
+    "unsloth"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

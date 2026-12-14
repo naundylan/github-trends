@@ -1,0 +1,23 @@
+{
+  "id": "e923a729-d0f0-4b57-be98-9a37831e0a55",
+  "repo": "openai/skills",
+  "url": "https://github.com/openai/skills",
+  "category": "Developer Tool",
+  "summary": "Danh mục kỹ năng cho Codex, giúp quản lý và truy xuất các prompt và khả năng code generation. Điểm nổi bật: nguồn mở, tập trung vào tổ chức kỹ năng cho Codex.",
+  "usecases": [
+    "Quản lý và tổ chức các prompt code generation cho dự án phát triển phần mềm.",
+    "Tìm kiếm và tái sử dụng các đoạn code hoặc kỹ năng đã được xác định trước.",
+    "Tích hợp vào pipeline CI/CD để tự động tạo code hoặc documentation."
+  ],
+  "ideas": [
+    "Phát triển plugin tự động gợi ý kỹ năng cho developers dựa trên context code.",
+    "Tạo dashboard thống kê kỹ năng sử dụng trong team development.",
+    "Kết hợp với AI chatbot để trả lời câu hỏi code bằng cách truy xuất từ catalog skills."
+  ],
+  "stars": 29590,
+  "starsToday": 99,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

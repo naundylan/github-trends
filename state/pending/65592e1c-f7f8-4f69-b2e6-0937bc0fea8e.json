@@ -1,0 +1,23 @@
+{
+  "id": "65592e1c-f7f8-4f69-b2e6-0937bc0fea8e",
+  "repo": "openai/codex",
+  "url": "https://github.com/openai/codex",
+  "category": "CLI Tool",
+  "summary": "Một agent coding nhẹ chạy trong terminal, tự động hóa việc viết code và quản lý tác vụ phát triển.",
+  "usecases": [
+    "Tự động hoàn thành code và sinh hàm dựa trên lệnh terminal",
+    "Giúp review code và tìm bugs trong quy trình CI",
+    "Tích hợp với shell để thực hiện tác vụ phát triển nhanh mà không rời terminal"
+  ],
+  "ideas": [
+    "Sử dụng làm nền tảng cho IDE tích hợp command-line coding assistant",
+    "Kết hợp với các mô hình LLM riêng để tạo ra một coding agent cá nhân",
+    "Triển khai trong môi trường máy chủ không có giao đồ họa (headless) để tự động hóa sửa đổi code"
+  ],
+  "stars": 138266,
+  "starsToday": 155,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}

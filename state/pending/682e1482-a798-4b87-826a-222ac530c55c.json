@@ -1,0 +1,44 @@
+{
+  "id": "682e1482-a798-4b87-826a-222ac530c55c",
+  "repo": "KeygraphHQ/shannon",
+  "url": "https://github.com/KeygraphHQ/shannon",
+  "category": "Security/Pentest",
+  "summary": "Shannon là một trình kiểm tra bảo mật AI cho ứng dụng web và API, phân tích mã nguồn để xác định vectơ tấn công và thực hiện khai thác thực tế để chứng minh lỗ hổng trước khi triển khai vào sản xuất.",
+  "usecases": [
+    "Phát hiện và khai thác lỗ hổng bảo mật trong mã nguồn trước khi sản xuất",
+    "Tích hợp vào pipeline CI/CD để tự động kiểm tra bảo mật (DevSecOps)",
+    "Đánh giá an toàn cho các API web và ứng dụng dựa trên AI"
+  ],
+  "ideas": [
+    "Kết hợp với báo cáo SARIF để hiển thị lỗ hổng trực tiếp trong IDE",
+    "Phát triển module tự học từ các cuộc tấn công mới để cải thiện chính xác phát hiện",
+    "Sử dụng để tạo bài tập bảo mật thực tế cho đào tạo an ninh mạng"
+  ],
+  "stars": 53388,
+  "starsToday": 83,
+  "language": "TypeScript",
+  "topics": [
+    "penetration-testing",
+    "pentesting",
+    "security-audit",
+    "security-automation",
+    "security-tools",
+    "ai-penetration-testing",
+    "ai-security",
+    "cybersecurity",
+    "ethical-hacking",
+    "offensive-security",
+    "pentesting-tools",
+    "red-teaming",
+    "security",
+    "security-testing",
+    "api-security",
+    "appsec",
+    "devsecops",
+    "owasp",
+    "sarif",
+    "ci-cd"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-14T00:24:28.174Z"
+}
