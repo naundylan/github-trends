@@ -1,0 +1,30 @@
+{
+  "id": "370c673c-847b-4657-9a96-518497b28a7f",
+  "repo": "motiondivision/motion",
+  "url": "https://github.com/motiondivision/motion",
+  "category": "UI/Component Library",
+  "summary": "motion là thư viện animation hiện đại cho React và JavaScript, cung cấp các hiệu ứng mượt mà và cơ chế spring physics để tạo giao diện tương tác phong phú.",
+  "usecases": [
+    "Tạo animation chuyển động cho navigation bar, dropdown menus trong web application.",
+    "Phát sinh hiệu ứng hover và transition cho card, image gallery trên trang chủ.",
+    "Xây dựng animation phức tạp cho web-based storytelling hoặc interactive presentation."
+  ],
+  "ideas": [
+    "Kết hợp motion với Tailwind CSS để tạo animation-responsive hoàn toàn dựa trên CSS utility classes.",
+    "Sử dụng motion làm engine animation cho các web-based presentation hoặc interactive storytelling.",
+    "Tích hợp motion với Three.js để điều khiển animation 3D thông qua gesture hoặc scroll progress."
+  ],
+  "stars": 36628,
+  "starsToday": 157,
+  "language": "TypeScript",
+  "topics": [
+    "animation",
+    "animation-js",
+    "motion",
+    "react",
+    "reactanimations",
+    "spring"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

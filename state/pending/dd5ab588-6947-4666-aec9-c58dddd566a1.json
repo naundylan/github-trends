@@ -1,0 +1,23 @@
+{
+  "id": "dd5ab588-6947-4666-aec9-c58dddd566a1",
+  "repo": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "category": "Code Editor/IDE Extension",
+  "summary": "Bộ plugin và specification cho trình chỉnh sửa mã Cursor AI, mở rộng tính năng cho phát triển hỗ trợ bởi trí tuệ nhân tạo.",
+  "usecases": [
+    "Nâng cấp tính năng autocomplete và chat của Cursor với các lệnh tùy chỉnh",
+    "Tích hợp các công cụ và workflow bên thứ ba trực tiếp vào editor",
+    "Xây dựng các extension domain-specific cho các tác vụ phát triển chuyên sâu"
+  ],
+  "ideas": [
+    "Tạo plugin đồng bộ settings Cursor qua Git giữa các team",
+    "Phát triển plugin refactoring có ngữ cảnh sử dụng LLM APIs",
+    "Xây dựng plugin trực quan hóa metrics hoặc dependency graphs thời gian thực"
+  ],
+  "stars": 25191,
+  "starsToday": 780,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Code-Editor-IDE-Extension.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

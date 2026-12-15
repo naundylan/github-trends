@@ -1,0 +1,28 @@
+{
+  "id": "b9d93351-b700-4470-a6cb-28a44696715c",
+  "repo": "cjpais/Handy",
+  "url": "https://github.com/cjpais/Handy",
+  "category": "Desktop App",
+  "summary": "Handy là ứng dụng speech-to-text mã nguồn mở, chạy hoàn toàn ngoại tuyến trên desktop sử dụng Tauri và Rust, mang lại khả năng nhận dạng giọng nói chính xác mà không cần kết nối internet.",
+  "usecases": [
+    "Ghi chép ghi âm phỏng vấn hoặc cuộc họp không cần kết nối internet.",
+    "Ứng dụng hỗ trợ người khiếm thính hoặc nhập liệu giọng nói an toàn dữ liệu cá nhân.",
+    "Phần mềm ghi chú nhanh cho developers và writers trên nhiều nền tảng desktop."
+  ],
+  "ideas": [
+    "Kết hợp voice control để điều khiển ứng dụng desktop chỉ bằng giọng nói.",
+    "Triển khai đa ngôn ngữ STT cho ứng dụng giáo dục học ngoại ngữ.",
+    "Sử dụng mô hình nhẹ để tích hợp vào thiết bị IoT hoặc Raspberry Pi cho dự án tự động hóa."
+  ],
+  "stars": 42682,
+  "starsToday": 162,
+  "language": "Rust",
+  "topics": [
+    "speech-to-text",
+    "tauri-v2",
+    "accessibility",
+    "cross-platform"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

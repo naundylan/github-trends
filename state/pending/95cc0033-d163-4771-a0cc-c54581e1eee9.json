@@ -1,0 +1,23 @@
+{
+  "id": "95cc0033-d163-4771-a0cc-c54581e1eee9",
+  "repo": "AgnesAI-Labs/agnes-harness",
+  "url": "https://github.com/AgnesAI-Labs/agnes-harness",
+  "category": "AI Agent/Automation",
+  "summary": "Agnes Harness là framework linh hoạt cho Forward Deployed Engineering, cho phép xây dựng và quản lý agent mở rộng và tin cậy trong sản xuất.",
+  "usecases": [
+    "Triển khai tự động hóa quy trình cho các dự án forward deployed",
+    "Quản lý lifecycle các agent trong môi trường sản xuất",
+    "Tích hợp agent với các hệ thống bên ngoài thông qua plugin"
+  ],
+  "ideas": [
+    "Sử dụng cho tự động hóa bảo mật và phản ứng sự cố",
+    "Kết hợp với LLM để tạo ra các agent phân tích dữ liệu phức tạp",
+    "Triển khai agent cho dịch vụ khách hàng và hỗ trợ tự động"
+  ],
+  "stars": 4562,
+  "starsToday": 182,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2b90e3da-6f85-405a-9b73-fb987090840a",
+  "repo": "microsoft/markitdown",
+  "url": "https://github.com/microsoft/markitdown",
+  "category": "Developer Tool",
+  "summary": "Markitdown là công cụ Python để chuyển đổi files và tài liệu Office sang Markdown, giúp xuất nội dung từ Word, PDF sang định dạng lightweight cho phát triển web.",
+  "usecases": [
+    "Chuyển đổi tài liệu Word và Excel sang Markdown để publish trên blog hoặc docs",
+    "Tích hợp vào pipeline CI để tự động hóa chuyển đổi file trước khi deploy",
+    "Hỗ trợ xuất PDF sang Markdown để tái sử dụng nội dung trong hệ thống CMS"
+  ],
+  "ideas": [
+    "Tạo plugin cho VS Code để preview Markdown ngay khi convert file",
+    "Kết hợp với LangChain để tự động trích xuất nội dung từ file Office cho LLM",
+    "Phát triển API service chuyển đổi file hàng loạt trên cloud"
+  ],
+  "stars": 202041,
+  "starsToday": 299,
+  "language": "Python",
+  "topics": [
+    "langchain",
+    "openai",
+    "autogen-extension",
+    "autogen",
+    "markdown",
+    "microsoft-office",
+    "pdf"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

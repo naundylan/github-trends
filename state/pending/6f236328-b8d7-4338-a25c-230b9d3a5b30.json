@@ -1,0 +1,32 @@
+{
+  "id": "6f236328-b8d7-4338-a25c-230b9d3a5b30",
+  "repo": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "category": "AI Agent/Automation",
+  "summary": "Superpowers là framework kỹ năng agentic và phương pháp phát triển phần mềm, tự động hóa quy trình SDLC thông qua subagent-driven development để tăng hiệu suất tạo code và brainstorming.",
+  "usecases": [
+    "Tự động hóa việc viết code và review cho dự án phần mềm lớn",
+    "Hỗ trợ brainstorming và thiết kế kiến trúc bằng nhiều agent song song",
+    "Tối ưu hóa quy trình SDLC bằng cách phân tán tác vụ cho các subagent"
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để tự động tạo Pull Request",
+    "Phát triển plugin cho IDE để agent tương tác trực tiếp với codebase",
+    "Sử dụng framework để quản lý đội ngũ developer AI trong startup"
+  ],
+  "stars": 338245,
+  "starsToday": 589,
+  "language": "Shell",
+  "topics": [
+    "ai",
+    "brainstorming",
+    "coding",
+    "obra",
+    "sdlc",
+    "skills",
+    "superpowers",
+    "subagent-driven-development"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

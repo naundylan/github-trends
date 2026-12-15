@@ -1,0 +1,28 @@
+{
+  "id": "c763a2c6-3d8e-4938-9940-2ae523525ad6",
+  "repo": "danieldaeschle/rusty-teams",
+  "url": "https://github.com/danieldaeschle/rusty-teams",
+  "category": "Desktop App",
+  "summary": "Một ứng dụng desktop native cho Microsoft Teams viết bằng Rust, cung cấp tốc độ và hiệu suất cao hơn so với ứng dụng chính thức.",
+  "usecases": [
+    "Sử dụng như một client Teams nhẹ trên máy có cấu hình hạn chế",
+    "Tích hợp chat Teams vào các workflow tự động hoặc scripts",
+    "Chạy Teams trong môi trường containerized hoặc headless cho testing phát triển"
+  ],
+  "ideas": [
+    "Fork và thêm mã hóa end-to-end cho tin nhắn Teams",
+    "Tích hợp với task manager để chuyển đổi các hành động trong chat thành tickets",
+    "Xây dựng util hệ thống tray hiển thị thông báo Teams với các hành động nhanh"
+  ],
+  "stars": 1570,
+  "starsToday": 616,
+  "language": "Rust",
+  "topics": [
+    "artcraft",
+    "gpui",
+    "ms-teams",
+    "rust"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

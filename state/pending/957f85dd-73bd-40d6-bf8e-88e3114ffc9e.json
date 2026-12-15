@@ -1,0 +1,44 @@
+{
+  "id": "957f85dd-73bd-40d6-bf8e-88e3114ffc9e",
+  "repo": "beenuar/AiSOC",
+  "url": "https://github.com/beenuar/AiSOC",
+  "category": "AI Agent/Automation",
+  "summary": "AiSOC là trung tâm vận hành an ninh mạng mã nguồn mở sử dụng AI tổng hợp cảnh báo, phân loại qua LLM và điều tra dựa trên MITRE ATT&CK, cung cấp ledger replay cho từng bước agent, self-hostable không cần API keys.",
+  "usecases": [
+    "Phân tích và tổng hợp cảnh báo bảo mật tự động cho SOC",
+    "Triage và điều tra các mối đe dọa sử dụng LLM và MITRE ATT&CK",
+    "Tự động hóa incident response với truy xuất lại lịch sử quyết định"
+  ],
+  "ideas": [
+    "Kết hợp với SIEM hiện có để tăng cường khả năng phân tích bảo mật",
+    "Sử dụng cho purple team exercises và training an ninh mạng",
+    "Triển khai làm platform tự động hóa an ninh cho doanh nghiệp vừa và nhỏ"
+  ],
+  "stars": 8992,
+  "starsToday": 175,
+  "language": "Python",
+  "topics": [
+    "ai-security",
+    "alert-triage",
+    "cybersecurity",
+    "detection-engineering",
+    "incident-response",
+    "mitre-attack",
+    "purple-team",
+    "security-operations",
+    "self-hosted",
+    "siem",
+    "soar",
+    "soc",
+    "threat-detection",
+    "threat-intelligence",
+    "agentic-ai",
+    "langgraph",
+    "blue-team",
+    "llm-agents",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

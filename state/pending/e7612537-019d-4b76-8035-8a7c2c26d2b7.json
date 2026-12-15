@@ -1,0 +1,31 @@
+{
+  "id": "e7612537-019d-4b76-8035-8a7c2c26d2b7",
+  "repo": "juliangarnier/anime",
+  "url": "https://github.com/juliangarnier/anime",
+  "category": "Web Frontend",
+  "summary": "Anime.js 是一个轻量级的 JavaScript 动画引擎，广泛用于创建 SVG、Canvas 和 CSS 动画，兼容性好，是网页交互和可视化项目的首选库。",
+  "usecases": [
+    "网页入口动画和用户交互反馈",
+    "数据可视化图表的平滑过渡动画",
+    "SVG 角色或图标的动态状态切换"
+  ],
+  "ideas": [
+    "结合 Three.js 实现 3D 场景的动画效果",
+    "作为 React/Vue 组件的动画引擎",
+    "开发无障碍访问的动画替代方案以提升网页可访问性"
+  ],
+  "stars": 75875,
+  "starsToday": 110,
+  "language": "JavaScript",
+  "topics": [
+    "animation",
+    "anime",
+    "javascript-library",
+    "svg",
+    "canvas",
+    "css",
+    "javascript"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}

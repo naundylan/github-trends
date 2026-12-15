@@ -1,0 +1,35 @@
+{
+  "id": "d0efc6b1-dc0c-4392-9467-1769e940160a",
+  "repo": "ocsjs/ocsjs",
+  "url": "https://github.com/ocsjs/ocsjs",
+  "category": "Developer Tool",
+  "summary": "OCSjs 是一个 TypeScript 基础的开源脚本助手，专为自动化网课任务而设计，支持超星学习通、知道智慧树等主流平台，可在脚本猫或油猴等管理器中运行。",
+  "usecases": [
+    "自动化完成在线考试与作业提交",
+    "定时刷取课程学习时长以满足学分要求",
+    "提取网课视频资源或字幕以便离线学习"
+  ],
+  "ideas": [
+    "结合大模型实现自动生成答案解析",
+    "开发跨平台统一配置管理界面",
+    "集成浏览器扩展实现一键登录与进度同步"
+  ],
+  "stars": 6067,
+  "starsToday": 136,
+  "language": "TypeScript",
+  "topics": [
+    "ocs",
+    "vue3",
+    "ant-desgin-vue",
+    "electron",
+    "script",
+    "nodejs",
+    "playwright",
+    "typescript",
+    "scriptcat",
+    "tampermonkey",
+    "ocsjs"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-15T15:16:27.935Z"
+}
