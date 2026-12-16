@@ -1,0 +1,30 @@
+{
+  "id": "58d6c97e-c63e-48b3-bb98-88fdeddd363e",
+  "repo": "razeencheng/iosbackup",
+  "url": "https://github.com/razeencheng/iosbackup",
+  "category": "Other",
+  "summary": "Công tự lưu trữ iPhone/iPad tự hosting cho NAS/Linux, hỗ trợ kết nối USB/Wi-Fi, sao lưu định kỳ, mã hóa và thông báo.",
+  "usecases": [
+    "Người dùng NAS sao lưu dữ liệu iPhone/iPad cục bộ an toàn mà không phụ thuộc iCloud.",
+    "Nhóm phát triển quản lý và sao lưu nhiều thiết bị iOS qua mạng nội bộ cho các dự án.",
+    "Người dùng cá nhân định kỳ sao lưu tin nhắn, ảnh và dữ liệu ứng dụng iPhone lên server Linux riêng với mã hóa."
+  ],
+  "ideas": [
+    "Kết hợp với self-hosted cloud storage để thay thế hoàn toàn iCloud cho người dùng iOS.",
+    "Thêm tính năng giám sát sức khỏe thiết bị iOS và sao lưu cơ sở dữ liệu ứng dụng.",
+    "Tạo dashboard web quản lý backup cho nhiều NAS cùng một lúc với quyền truy cập đa người dùng."
+  ],
+  "stars": 578,
+  "starsToday": 45,
+  "language": "Go",
+  "topics": [
+    "backup",
+    "ios",
+    "nas",
+    "security",
+    "synology",
+    "wifi"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-16T08:23:12.364Z"
+}

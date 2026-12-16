@@ -1,0 +1,35 @@
+{
+  "id": "de656ebb-4150-49ca-86cb-7e2019330792",
+  "repo": "safing/portmaster",
+  "url": "https://github.com/safing/portmaster",
+  "category": "Networking",
+  "summary": "Portmaster là một ứng dụng firewall viết bằng Go, cung cấp bảo vệ mạng và bảo vệ quyền riêng tư bằng cách chặn các truy cập không mong muốn.",
+  "usecases": [
+    "Bảo vệ thiết bị khỏi truy cập mạng không mong muốn",
+    "Kiểm soát DNS và traffic để tăng tính riêng tư",
+    "Tạo tường lửa tùy chỉnh cho môi trường self-hosted"
+  ],
+  "ideas": [
+    "Kết hợp với VPN để tạo hệ thống mạng riêng tư toàn diện",
+    "Dùng làm firewall cho Raspberry Pi hoặc các thiết bị IoT",
+    "Tích hợp vào hệ thống giám sát mạng để thông báo về các kết nối đáng ngờ"
+  ],
+  "stars": 14470,
+  "starsToday": 66,
+  "language": "Go",
+  "topics": [
+    "application-firewall",
+    "dns",
+    "firewall",
+    "go",
+    "golang",
+    "privacy",
+    "privacy-by-design",
+    "privacy-protection",
+    "privacy-enhancing-technologies",
+    "privacy-tools",
+    "networking"
+  ],
+  "notePath": "notes/Networking.md",
+  "createdAt": "2026-12-16T08:23:12.364Z"
+}

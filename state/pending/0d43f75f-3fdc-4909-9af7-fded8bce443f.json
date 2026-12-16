@@ -1,0 +1,44 @@
+{
+  "id": "0d43f75f-3fdc-4909-9af7-fded8bce443f",
+  "repo": "vshulcz/deja-vu",
+  "url": "https://github.com/vshulcz/deja-vu",
+  "category": "AI/LLM",
+  "summary": "Hệ bộ nhớ cục bộ zero-cloud cho agent LLM viết code, lập chỉ mục log session với schema MCP 590-token và tìm kiếm dưới 1ms.",
+  "usecases": [
+    "Agent Claude Code ghi lại lịch sử session và khôi phục lại trạng thái dự án sau khi restart.",
+    "Nhiều coding agents (Cursor, Qwen Code) chia sẻ cùng một bộ nhớ local để duy nhất nhất context dự án.",
+    "Lập chỉ mục log dài dài và truy xuất nhanh đoạn code hoặc lỗi cũ mà không cần gửi lên server."
+  ],
+  "ideas": [
+    "Kết hợp với local LLM runner để tạo 'memory loop' tự cải thiện code dựa trên lịch sử session.",
+    "Phát triển plugin VS Code hiển thị lịch sử memory agent trực tiếp trong editor để tăng hiệu suất làm việc.",
+    "Sử dụng làm nền tảng cho tự động hóa code review và refactoring không cần cloud."
+  ],
+  "stars": 1922,
+  "starsToday": 44,
+  "language": "Go",
+  "topics": [
+    "claude-code",
+    "codex",
+    "cursor",
+    "openclaw",
+    "llm-memory",
+    "opencode",
+    "agent-memory",
+    "claude-code-memory",
+    "session-history",
+    "claude-code-hooks",
+    "cline",
+    "gemini-cli-extension",
+    "qwen-code",
+    "codex-memory",
+    "cursor-mcp",
+    "mcp",
+    "dsh-plugin",
+    "kimi-code",
+    "zed-extension",
+    "memory"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-16T08:23:12.364Z"
+}

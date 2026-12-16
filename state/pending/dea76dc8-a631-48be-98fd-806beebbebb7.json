@@ -1,0 +1,37 @@
+{
+  "id": "dea76dc8-a631-48be-98fd-806beebbebb7",
+  "repo": "gotify/server",
+  "url": "https://github.com/gotify/server",
+  "category": "Web Frontend",
+  "summary": "Gotify server là một ứng dụng Go cung cấp giao tiếp thời gian thực qua WebSocket kèm UI web đẹp mắt, cho phép gửi và nhận tin nhắn.",
+  "usecases": [
+    "Gửi thông báo tự động cho các dịch vụ self-hosted",
+    "Chat thời gian thực giữa các thiết bị",
+    "Tích hợp API để các ứng dụng bên thứ ba gửi thông báo"
+  ],
+  "ideas": [
+    "Kết nối với Home Assistant để nhận thông báo sự kiện",
+    "Sử dụng làm nền tảng chat lightweight cho cộng đồng open-source",
+    "Thay thế cho các dịch vụ chat thương mại như Slack trong môi trường self-hosted"
+  ],
+  "stars": 16544,
+  "starsToday": 103,
+  "language": "Go",
+  "topics": [
+    "golang",
+    "notifications",
+    "api",
+    "react",
+    "javascript",
+    "gotify",
+    "selfhosted",
+    "self-hosted",
+    "privacy",
+    "cloud",
+    "hosting",
+    "free-software",
+    "self-hosting"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-16T08:23:12.364Z"
+}

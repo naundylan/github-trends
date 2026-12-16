@@ -1,0 +1,30 @@
+{
+  "id": "aac72d54-2341-4923-b8b6-c140669fab1a",
+  "repo": "pmndrs/react-three-fiber",
+  "url": "https://github.com/pmndrs/react-three-fiber",
+  "category": "Web Frontend",
+  "summary": "react-three-fiber là renderer React cho Three.js, cho phép phát triển trải nghiệm 3D trên web bằng cú pháp React acquainted với hiệu suất mượt mà và tương tác động.",
+  "usecases": [
+    "Xây dựng các trò chơi 3D chạy trên trình duyệt không cần plugin thêm.",
+    "Phát triển trực quan hóa dữ liệu 3D và mô hình tương tác cho các trang web thương mại hoặc giáo dục.",
+    "Tạo trải nghiệm augmented reality (AR) trên web sử dụng Three.js và WebXR."
+  ],
+  "ideas": [
+    "Kết hợp react-three-fiber với React state management để xây dựng sản phẩm hiển thị sản phẩm 3D tương tác cho e-commerce.",
+    "Sử dụng WebXR API cùng react-three-fiber tạo trải nghiệm VR trên web mà không cần cài đặt thêm phần mềm.",
+    "Phát triển dashboard trực quan hóa dữ liệu thời thực với các mô hình 3D động cập nhật từ API live."
+  ],
+  "stars": 34431,
+  "starsToday": 38,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "threejs",
+    "fiber",
+    "renderer",
+    "3d",
+    "animation"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-16T08:23:12.364Z"
+}

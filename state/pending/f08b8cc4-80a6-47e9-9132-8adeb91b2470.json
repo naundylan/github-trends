@@ -1,0 +1,27 @@
+{
+  "id": "f08b8cc4-80a6-47e9-9132-8adeb91b2470",
+  "repo": "T-Auto/dsh-ops",
+  "url": "https://github.com/T-Auto/dsh-ops",
+  "category": "Developer Tool",
+  "summary": "dsh-ops là toolkit thao tác low-level cho DSH, nhằm giảm token usage và thời gian thực thi tác vụ.",
+  "usecases": [
+    "Tối ưu hóa quy trình tự động hóa trong hệ thống DSH, giảm chi phí token cho mô hình LLM",
+    "Tự động hóa tác vụ quản lý hạ tầng hoặc deployment với ít mã và ít token hơn",
+    "Giúp nhà phát triển viết scripts thao tác low-level nhanh hơn cho platform DSH"
+  ],
+  "ideas": [
+    "Kết hợp với Zapier hoặc n8n để tạo workflow tiết kiệm token",
+    "Phát triển plugin cho IDE thực hiện thao tác low-level DSH một-click",
+    "Sử dụng trong hệ thống monitoring và self-healing cho ứng dụng dựa trên DSH"
+  ],
+  "stars": 6371,
+  "starsToday": 41,
+  "language": "JavaScript",
+  "topics": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-plugins"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-16T08:23:12.364Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "453c5e6c-a719-4125-a84c-157f1c525f2a",
+  "repo": "airbnb/lottie-web",
+  "url": "https://github.com/airbnb/lottie-web",
+  "category": "Web Frontend",
+  "summary": "Lottie-web là thư viện JavaScript cho phép render các hoạt hình After Effects trực tiếp trên web, Android và iOS mà không cần plugin bổ trợ.",
+  "usecases": [
+    "Hiển thị animation loading đẹp mắt cho trang web hoặc ứng dụng di động thay thế cho GIF hoặc video.",
+    "Sử dụng trong landing page để tạo hiệu ứng tương tác sinh động và nhẹ nhàng.",
+    "Tích hợp animation vào giao diện React Native cho ứng dụng di động."
+  ],
+  "ideas": [
+    "Tạo hệ thống đánh giá sao động bằng Lottie cho phép tùy chỉnh màu sắc và kích thước theo chủ đề ứng dụng.",
+    "Thiết kế bộ icon animation động có thể thay đổi theo tương tác người dùng hoặc trạng thái hệ thống.",
+    "Sử dụng Lottie trong email marketing gửi các hoạt hình nhẹ nhàng tương thích đa nền tảng và kích thước nhỏ."
+  ],
+  "stars": 33046,
+  "starsToday": 46,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-16T08:23:12.364Z"
+}

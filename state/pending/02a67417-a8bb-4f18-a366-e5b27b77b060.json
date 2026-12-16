@@ -1,0 +1,36 @@
+{
+  "id": "02a67417-a8bb-4f18-a366-e5b27b77b060",
+  "repo": "NextAgentX/qoder-trae-workbuddy-switch",
+  "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch",
+  "category": "Desktop App",
+  "summary": "Qoder-Trae-WorkBuddy-Switch là ứng dụng desktop mã nguồn mở giúp chuyển đổi giữa các phiên bản nội địa và quốc tế của Qoder, Trae và WorkBuddy, kèm theo theo dõi điểm hết hạn, kiểm tra và chuyển đổi API.",
+  "usecases": [
+    "Phát triển viên sử dụng nhiều phiên bản Trae/Qoder cùng một lúc mà không cần đăng xuất/login lại.",
+    "Theo dõi và quản lý điểm tích lũy/điểm hết hạn của tài khoản code buddy để tối ưu chi phí API.",
+    "Chuyển đổi API giữa các môi trường domestic và international một cách liền mạch cho các dự án đa khu vực."
+  ],
+  "ideas": [
+    "Mở rộng ứng dụng để hỗ trợ tự động đồng bộ cài đặt và dự án giữa các phiên bản domestic/international.",
+    "Tích hợp tính năng cảnh báo tự động khi điểm sắp hết hạn và thực hiện chuyển API theo lịch trình định kỳ.",
+    "Phát triển plugin cho IDE để kết nối trực tiếp với ứng dụng này và quản lý tài khoản code buddy trong lúc code."
+  ],
+  "stars": 634,
+  "starsToday": 31,
+  "language": "Rust",
+  "topics": [
+    "codebuddy",
+    "trae",
+    "traework",
+    "workbuddy",
+    "trae2api",
+    "traesolo",
+    "traework-cn-solo",
+    "workbuddy2api",
+    "traework2api",
+    "accountswitcher",
+    "qoder",
+    "qoder2api"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-16T08:23:12.364Z"
+}
