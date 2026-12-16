@@ -1,0 +1,43 @@
+{
+  "id": "29b36d51-15dc-44d9-bcd5-1b1dd3220b88",
+  "repo": "rustdesk/rustdesk",
+  "url": "https://github.com/rustdesk/rustdesk",
+  "category": "Desktop App",
+  "summary": "Remote desktop mã nguồn mở cho tự-hosting, cho phép điều khiển từ xa an toàn trên nhiều nền tảng như Windows, macOS, Linux, Android và iOS mà không phụ thuộc vào dịch vụ bên thứ ba.",
+  "usecases": [
+    "Hỗ trợ kỹ thuật và điều khiển máy tính từ xa cho cá nhân hoặc doanh nghiệp.",
+    "Truy cập file và ứng dụng trên thiết bị khác khi di động an toàn.",
+    "Tự-hosting để kiểm soát dữ liệu và tuân thủ chính sách bảo mật nội bộ."
+  ],
+  "ideas": [
+    "Kết hợp P2P networking để tạo mạng remote desktop phân tán không cần server trung tâm.",
+    "Phát triển plugin Flutter để điều khiển thiết bị di động từ desktop một cách mượt mà.",
+    "Sử dụng làm nền tảng cho hệ thống hỗ trợ khách hàng tự-hosting trên đám mây riêng."
+  ],
+  "stars": 135793,
+  "starsToday": 234,
+  "language": "Rust",
+  "topics": [
+    "remote-control",
+    "remote-desktop",
+    "teamviewer",
+    "anydesk",
+    "vnc",
+    "rdp",
+    "rust",
+    "p2p",
+    "flutter",
+    "flutter-apps",
+    "dart",
+    "rust-lang",
+    "wayland",
+    "linux",
+    "android",
+    "flatpak",
+    "ios",
+    "macos",
+    "windows"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-16T19:16:56.041Z"
+}

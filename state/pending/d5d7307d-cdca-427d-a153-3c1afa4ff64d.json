@@ -1,0 +1,32 @@
+{
+  "id": "d5d7307d-cdca-427d-a153-3c1afa4ff64d",
+  "repo": "Zaneris/passenger",
+  "url": "https://github.com/Zaneris/passenger",
+  "category": "Developer Tool",
+  "summary": "IDE mã nguồn mở cho C# và .NET trên Avalonia, tích hợp Roslyn-powered editor, debugger Hot Reload, profiler CPU/memory và tooling XAML cho cross-platform development.",
+  "usecases": [
+    "Phát triển ứng dụng C#/.NET đa nền tplatform với IDE nhẹ và mạnh mẽ",
+    "Sử dụng Hot Reload và profiler để debug và tối ưu hiệu suất code nhanh chóng",
+    "Tích hợp MCP server để hỗ trợ tác nhân coding trong tự động hóa và CI/CD"
+  ],
+  "ideas": [
+    "Mở rộng IDE hỗ trợ phát triển game C# cho Unity/Godot",
+    "Tích hợp AI code completion cục bộ sử dụng models nhẹ trên client",
+    "Xây dựng extension MCP để cho phép điều khiển IDE theo chương trình bởi tác nhân AI"
+  ],
+  "stars": 1811,
+  "starsToday": 521,
+  "language": "C#",
+  "topics": [
+    "avalonia",
+    "csharp",
+    "debugger",
+    "dotnet",
+    "ide",
+    "mcp",
+    "profiler",
+    "roslyn"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-16T19:16:56.041Z"
+}

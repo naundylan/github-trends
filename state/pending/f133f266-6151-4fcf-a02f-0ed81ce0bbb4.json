@@ -1,0 +1,44 @@
+{
+  "id": "f133f266-6151-4fcf-a02f-0ed81ce0bbb4",
+  "repo": "wshobson/agents",
+  "url": "https://github.com/wshobson/agents",
+  "category": "AI Agent/Automation",
+  "summary": "Bộ plugin và kỹ năng cho các agent AI như Claude Code, Cursor, GitHub Copilot, giúp tự động hóa viết code, test và quản lý quy trình phát triển bằng Markdown.",
+  "usecases": [
+    "Tự động hoàn thành code và review dựa trên ý cầu của developer.",
+    "Tạo các quy trình CI/CD tùy chỉnh thông qua các agent skills viết bằng Markdown.",
+    "Tích hợp agent vào IDE để hỗ trợ debug, refactor và sinh tài liệu tự động."
+  ],
+  "ideas": [
+    "Tạo ra một 'super agent' kết hợp nhiều skill từ Claude Code, Cursor và Copilot để quản lý cả dự án từ code đến deploy.",
+    "Sử dụng agents để tự động hóa viết test case và docstring cho code legacy.",
+    "Phát triển marketplace skills cho phép developer share và reuse các quy trình agent giữa các team."
+  ],
+  "stars": 43828,
+  "starsToday": 203,
+  "language": "Python",
+  "topics": [
+    "anthropic",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "cursor",
+    "cursor-rules",
+    "mcp",
+    "multi-agent",
+    "opencode",
+    "claude-code",
+    "antigravity",
+    "claude",
+    "claude-skills",
+    "subagents",
+    "codex",
+    "claude-code-marketplace",
+    "claude-code-plugin",
+    "github-copilot",
+    "pi-coding-agent",
+    "coding-agents"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-16T19:16:56.041Z"
+}

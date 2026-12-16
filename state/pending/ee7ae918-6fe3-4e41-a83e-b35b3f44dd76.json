@@ -1,0 +1,23 @@
+{
+  "id": "ee7ae918-6fe3-4e41-a83e-b35b3f44dd76",
+  "repo": "jamwithai/production-agentic-rag-course",
+  "url": "https://github.com/jamwithai/production-agentic-rag-course",
+  "category": "Documentation/Learning Resource",
+  "summary": "Khóa học hướng dẫn xây dựng các hệ thống RAG agentic cấp sản xuất bằng Python, tập trung vào retrieval, agent reasoning và deployment thực tế.",
+  "usecases": [
+    "Học và triển khai pipeline RAG agentic trong các dự án AI thực tế",
+    "Tích hợp khả năng reasoning và tool use vào ứng dụng Retrieval-Augmented Generation",
+    "Nhanh chóng prototyping các hệ thống AI agent cho các tác vụ phức tạp"
+  ],
+  "ideas": [
+    "Xây dựng personal assistant AI sử dụng RAG agentic để truy cập tài liệu nội bộ",
+    "Kết hợp với voice interface tạo hệ thống trợ lý thông minh đa-modality",
+    "Phát triển plugin VS Code hỗ trợ code review tự động dựa trên RAG"
+  ],
+  "stars": 10822,
+  "starsToday": 170,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Documentation-Learning-Resource.md",
+  "createdAt": "2026-12-16T19:16:56.041Z"
+}

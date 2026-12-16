@@ -1,0 +1,42 @@
+{
+  "id": "62d9b3f2-0bdb-4f01-a29a-c45316a770fe",
+  "repo": "t8y2/dbx",
+  "url": "https://github.com/t8y2/dbx",
+  "category": "Database",
+  "summary": "Khách hàng cơ sở dữ liệu đa nền tảng nhẹweight hỗ trợ hơn 100 loại cơ sở dữ liệu, tích hợp AI, giao diện desktop và CLI, cũng có thể đóng gói qua Docker.",
+  "usecases": [
+    "Quản lý và truy vấn nhiều loại cơ sở dữ liệu (MySQL, PostgreSQL, MongoDB, DuckDB, v.v.) từ một giao diện duy nhất.",
+    "Phân tích và sửa đổi dữ liệu bằng trợ lý AI tích hợp cho các nhà phát triển và quản trị viên cơ sở dữ liệu.",
+    "Tích hợp vào quy trình CI/CD hoặc tự động hóa qua CLI cho các tác vụ database management không cần giao diện."
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng đám mây để theo dõi hiệu suất database trong thời gian thực thông qua web dashboard.",
+    "Phát triển module mở rộng cho phép AI tự động tạo các câu truy vấn tối ưu dựa trên lịch sử truy vấn.",
+    "Sử dụng MCP Server để kết nối với các agente AI để thực hiện tác vụ dữ liệu tự động (ví dụ: sao lưu, di chuyển schema)."
+  ],
+  "stars": 33561,
+  "starsToday": 191,
+  "language": "Rust",
+  "topics": [
+    "clickhouse",
+    "database",
+    "database-client",
+    "database-management",
+    "gui",
+    "mongodb",
+    "mysql",
+    "postgresql",
+    "redis",
+    "rust",
+    "sql-server",
+    "sqlite",
+    "tauri",
+    "vue",
+    "ai",
+    "cli",
+    "docker",
+    "mcp"
+  ],
+  "notePath": "notes/Database.md",
+  "createdAt": "2026-12-16T19:16:56.041Z"
+}

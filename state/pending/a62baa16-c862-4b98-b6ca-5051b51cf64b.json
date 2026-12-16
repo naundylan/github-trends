@@ -1,0 +1,23 @@
+{
+  "id": "a62baa16-c862-4b98-b6ca-5051b51cf64b",
+  "repo": "anthropics/knowledge-work-plugins",
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "category": "AI/LLM",
+  "summary": "Bộ plugin mã nguồn mở cho phép người làm việc kiến thức mở rộng chức năng trong Claude Cowork, tự động hóa tác vụ và tăng năng suất làm việc.",
+  "usecases": [
+    "Tự động tóm tắt và phân tích tài liệu dài trong các dự án nghiên cứu hoặc báo cáo kinh doanh.",
+    "Tích hợp với calendar và email để lập lịch và trả lời tin nhắn tự động dựa trên ngữ cảnh dự án.",
+    "Phát triển các báo cáo định kỳ và xuất dữ liệu từ nhiều nguồn nội bộ một cách tự động."
+  ],
+  "ideas": [
+    "Kết hợp với các cơ sở dữ liệu vector để thực hiện tìm kiếm thông tin nội bộ và RAG (Retrieval-Augmented Generation) cho các dự án lớn.",
+    "Tạo plugin tự động hóa quy trình phê duyệt code hoặc review tài liệu bằng cách liên kết với repo Git.",
+    "Phát triển plugin đa ngôn ngữ hỗ trợ dịch và chỉnh sửa tài liệu cùng lúc cho các đội ngũ quốc tế."
+  ],
+  "stars": 38300,
+  "starsToday": 181,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-16T19:16:56.041Z"
+}

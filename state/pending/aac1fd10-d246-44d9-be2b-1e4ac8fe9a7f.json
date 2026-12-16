@@ -1,0 +1,36 @@
+{
+  "id": "aac1fd10-d246-44d9-be2b-1e4ac8fe9a7f",
+  "repo": "ardia-browser/ardia",
+  "url": "https://github.com/ardia-browser/ardia",
+  "category": "Desktop App",
+  "summary": "Trình duyệt Chromium mã nguồn mở miễn phí, tích hợp sidebar Arc, polish Dia, uBlock Origin và CLI cho agent, hỗ trợ macOS, Windows, Linux, iOS & Android.",
+  "usecases": [
+    "Tự động hóa web browsing và dữ liệu scraping với uBlock Origin và sidebar tùy chỉnh",
+    "Phát triển AI agent riêng sử dụng CLI của browser để tương tác với web",
+    "Sử dụng làm môi trường đa nền tảng cho các tác vụ tự động hóa trên desktop và mobile"
+  ],
+  "ideas": [
+    "Tích hợp CLI browser vào workflow CI/CD để test web apps trên nhiều nền tảng tự động",
+    "Tạo browser agent tự động thực hiện tác vụ mua sắm, điền form trên web",
+    "Sử dụng cho nghiên cứu an ninh cyber an toàn với kiểm soát browser toàn diện"
+  ],
+  "stars": 4436,
+  "starsToday": 166,
+  "language": "Rust",
+  "topics": [
+    "arc-alternative",
+    "browser",
+    "browser-automation",
+    "chromium",
+    "claude-code",
+    "codex",
+    "linux",
+    "macos",
+    "open-source",
+    "sidebar",
+    "ublock-origin",
+    "windows"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-16T19:16:56.041Z"
+}
