@@ -1,0 +1,23 @@
+{
+  "id": "d7098540-9357-4824-9387-c69c374fcea5",
+  "repo": "koush/scrypted",
+  "url": "https://github.com/koush/scrypted",
+  "category": "AI Agent/Automation",
+  "summary": "Scrypted là nền tảng tự động hóa và tích hợp video cao hiệu suất, cho phép kết nối và quản lý các thiết bị camera an ninh cùng hệ thống tự động hóa nhà thông minh.",
+  "usecases": [
+    "Tích hợp camera IP và RTSP streams vào hệ thống nhà thông minh để theo dõi và ghi nhận sự kiện.",
+    "Tự động hóa cảnh báo và hành động khi phát hiện chuyển động hoặc nhận diện đối tượng.",
+    "Centralize quản lý nhiều thiết bị video từ các thương hiệu khác nhau trên một nền tảng duy nhất."
+  ],
+  "ideas": [
+    "Kết hợp với mô hình AI nhận diện khuôn mặt để tạo hệ thống kiểm soát truy cập tự động.",
+    "Xây dựng dashboard giám sát an ninh real-time với các cảnh báo gửi qua điện thoại.",
+    "Tự động hóa quy trình sao lưu và xóa video dựa trên lịch trình hoặc kích thước lưu trữ."
+  ],
+  "stars": 6313,
+  "starsToday": 32,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-17T01:42:42.125Z"
+}

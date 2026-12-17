@@ -1,0 +1,30 @@
+{
+  "id": "e06b43bc-5e55-4e78-906e-24de407aab8a",
+  "repo": "maboloshi/github-chinese",
+  "url": "https://github.com/maboloshi/github-chinese",
+  "category": "Developer Tool",
+  "summary": "Một userscript chuyển giao diện GitHub thành tiếng Trung, cung cấp trải nghiệm dùng GitHub hoàn toàn bằng tiếng Trung mà không cần thay đổi localization.",
+  "usecases": [
+    "Nhà phát triển thích giao diện Chinese dùng GitHub hàng ngày.",
+    "Kiểm thử localization cho các nền tảng giống GitHub.",
+    "Mục đích giáo dục để hiểu cấu trúc frontend GitHub."
+  ],
+  "ideas": [
+    "Mở rộng hỗ trợ nhiều ngôn ngữ/dynamic localization.",
+    "Kết hợp với các script Tampermonkey để tự động hóa GitHub.",
+    "Đáp ứng cho GitLab hoặc Bitbucket."
+  ],
+  "stars": 41078,
+  "starsToday": 148,
+  "language": "JavaScript",
+  "topics": [
+    "github",
+    "userscript",
+    "tampermonkey",
+    "violentmonkey",
+    "greasyfork",
+    "macaque"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-17T01:42:42.125Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "7bafee93-46e7-4e87-9dee-ff37407d2716",
+  "repo": "promptfoo/promptfoo",
+  "url": "https://github.com/promptfoo/promptfoo",
+  "category": "AI/LLM",
+  "summary": "Promptfoo là framework mã nguồn mở để test, evaluate và red team prompt, agent và RAG systems, hỗ trợ so sánh hiệu suất nhiều LLM và thực hiện vulnerability scanning cho AI.",
+  "usecases": [
+    "Test và so sánh chất lượng output của các model LLM trong pipeline CI/CD",
+    "Red teaming và tìm vulnerability cho ứng dụng AI",
+    "Evaluate và monitor hiệu suất RAG systems trong production"
+  ],
+  "ideas": [
+    "Tích hợp cảnh báo tự động khi hiệu suất prompt giảm qua các phiên bản deployment",
+    "Tạo dashboard so sánh chi phí vs accuracy giữa GPT, Claude, Gemini",
+    "Phát triển plugin tự động generate test cases từ lịch sử tương tác user"
+  ],
+  "stars": 28521,
+  "starsToday": 52,
+  "language": "TypeScript",
+  "topics": [
+    "llm",
+    "prompt-engineering",
+    "prompts",
+    "llmops",
+    "prompt-testing",
+    "testing",
+    "rag",
+    "evaluation",
+    "evaluation-framework",
+    "llm-eval",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "ci",
+    "ci-cd",
+    "cicd",
+    "pentesting",
+    "red-teaming",
+    "vulnerability-scanners"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-17T01:42:42.125Z"
+}

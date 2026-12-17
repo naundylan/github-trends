@@ -1,0 +1,36 @@
+{
+  "id": "32972f8f-b7d1-493f-96c7-916104b30f73",
+  "repo": "konvajs/konva",
+  "url": "https://github.com/konvajs/konva",
+  "category": "Web Frontend",
+  "summary": "Framework HTML5 Canvas cho JavaScript tạo đồ họa tương tác, biên tập thiết kế, trắngboard và đồ thị với scene graph, kéo-thả và hoạt ảnh.",
+  "usecases": [
+    "Tạo trình biên tập đồ họa trực quan trong web (web-based design editor).",
+    "Phát triển bảng vẽ trắngboard tương tác và đồ thị phức tạp.",
+    "Xây dựng game hoặc ứng dụng cần manipulate đồ họa 2D trên canvas."
+  ],
+  "ideas": [
+    "Kết hợp với AI để tự động tạo đồ họa hoặc chỉnh sửa dựa trên lệnh text.",
+    "Sử dụng trong thực tế tăng reality (AR) web để render đối tượng 2D lên camera.",
+    "Phát triển plugin cho Figma/Sketch tương thích với Konva scene graph."
+  ],
+  "stars": 15300,
+  "starsToday": 59,
+  "language": "TypeScript",
+  "topics": [
+    "konva",
+    "javascript",
+    "shape",
+    "node-canvas",
+    "canvas",
+    "animation",
+    "drag-and-drop",
+    "graphics",
+    "canvas-editor",
+    "design-editor",
+    "html5-canvas",
+    "whiteboard"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-17T01:42:42.125Z"
+}

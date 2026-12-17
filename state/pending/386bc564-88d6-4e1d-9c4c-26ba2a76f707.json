@@ -1,0 +1,42 @@
+{
+  "id": "386bc564-88d6-4e1d-9c4c-26ba2a76f707",
+  "repo": "apache/superset",
+  "url": "https://github.com/apache/superset",
+  "category": "Data Visualization",
+  "summary": "Apache Superset 是一个开源的数据可视化和数据探索平台，支持连接多种数据库，通过交互式图表和仪表盘帮助用户分析和展示数据。",
+  "usecases": [
+    "企业级业务智能分析，通过交互式仪表盘实时监控关键指标",
+    "数据科学家和分析师快速探索数据、创建可视化报告并分享给利益相关方",
+    "替代商业BI工具，支持多种数据库连接和大规模数据集的可视化"
+  ],
+  "ideas": [
+    "集成自然语言查询，让用户用自然语言生成SQL并自动创建可视化图表",
+    "开发实时流数据可视化插件，支持Kafka/Spark流处理的动态图表展示",
+    "结合大模型，实现基于文本的数据探索和自动洞察生成"
+  ],
+  "stars": 75980,
+  "starsToday": 35,
+  "language": "Python",
+  "topics": [
+    "superset",
+    "apache",
+    "apache-superset",
+    "data-visualization",
+    "data-viz",
+    "analytics",
+    "business-intelligence",
+    "data-science",
+    "data-engineering",
+    "asf",
+    "bi",
+    "business-analytics",
+    "data-analytics",
+    "data-analysis",
+    "python",
+    "react",
+    "sql-editor",
+    "flask"
+  ],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2026-12-17T01:42:42.125Z"
+}

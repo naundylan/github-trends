@@ -1,0 +1,23 @@
+{
+  "id": "ba7e188f-e91a-4315-b9a5-e3030c44282e",
+  "repo": "mattdesl/gifenc",
+  "url": "https://github.com/mattdesl/gifenc",
+  "category": "CLI Tool",
+  "summary": "gifenc là thư viện JavaScript nhanh để encode GIF, sử dụng qua CLI hoặc API để tạo GIF từ video hoặc ảnh với hiệu năng cao.",
+  "usecases": [
+    "Tạo GIF từ video trong ứng dụng web có giới hạn tài nguyên",
+    "Encode batch GIF cho dự án marketing hoặc automation social media",
+    "Sử dụng trong CLI tools để chuyển đổi định dạng video sang GIF nhanh chóng"
+  ],
+  "ideas": [
+    "Phát triển plugin cho các tool design (Figma, Sketch) để xuất GIF trực tiếp",
+    "Tích hợp với image processing functions để tối ưu kích thước GIF tự động",
+    "Tạo CLI wrapper với giao diện thân thiện cho non-technical users"
+  ],
+  "stars": 583,
+  "starsToday": 48,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-17T01:42:42.125Z"
+}

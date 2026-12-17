@@ -1,0 +1,38 @@
+{
+  "id": "13fb30ba-4d3a-420d-ab00-66fd5e858bed",
+  "repo": "jonobr1/two.js",
+  "url": "https://github.com/jonobr1/two.js",
+  "category": "Web Frontend",
+  "summary": "API vẽ hai chiều renderer-agnostic hỗ trợ SVG, WebGL và Canvas cho đồ họa vector, text và hoạt ảnh trên web.",
+  "usecases": [
+    "Render đồ họa vector mượt mà thay thế SVG/Canvas với renderer linh hoạt.",
+    "Tạo animation và chuyển đổi đồ họa trên web với hỗ trợ đa nền tảng.",
+    "Xây dựng ứng dụng đồ họa cần tương thích với nhiều renderer (SVG, WebGL, Canvas) cùng lúc."
+  ],
+  "ideas": [
+    "Sử dụng làm backend rendering engine cho đồ họa vector trên Node.js.",
+    "Tích hợp với LLM để tạo ra đồ họa vector từ mô tả ngôn ngữ tự nhiên.",
+    "Xây dựng công cụ so sánh và chuyển đổi giữa SVG, Canvas, WebGL output tự động."
+  ],
+  "stars": 9009,
+  "starsToday": 55,
+  "language": "JavaScript",
+  "topics": [
+    "svg",
+    "webgl",
+    "javascript",
+    "canvas",
+    "scenegraph",
+    "renderer",
+    "html5",
+    "es6",
+    "2d",
+    "rendering-engine",
+    "vector-graphics",
+    "bitmap-graphics",
+    "text-rendering",
+    "animation"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-17T01:42:42.125Z"
+}

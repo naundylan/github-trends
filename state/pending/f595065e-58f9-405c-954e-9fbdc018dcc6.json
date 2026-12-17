@@ -1,0 +1,34 @@
+{
+  "id": "f595065e-58f9-405c-954e-9fbdc018dcc6",
+  "repo": "sqfcyily/deva",
+  "url": "https://github.com/sqfcyily/deva",
+  "category": "AI Agent/Automation",
+  "summary": "Một trợ lý AI hội thoại tích năng lực Agent trực tiếp vào giao diện chat, cho phép sử dụng chức năng Agent mà không cần cấu hình phức tạp, tương tác như trò chuyện, hỗ trợ trên Feishu và Telegram.",
+  "usecases": [
+    "Triển khai nhanh chatbot AI-powered cho hỗ trợ khách hàng.",
+    "Đội ngũ phát triển dùng AI Agent cho review code hoặc tự động hóa tác vụ trong chat.",
+    "Trợ lý sản phẩm cá nhân trên các nền tảng tin nhắn."
+  ],
+  "ideas": [
+    "Kết hợp với local LLMs để AI hỗ trợ ngoại tuyến.",
+    "Mở rộng tương tác giọng nói hoặc lệnh hệ thống.",
+    "Kết hợp với công cụ tự động hóa workflow như Zapier hoặc n8n."
+  ],
+  "stars": 2365,
+  "starsToday": 82,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agent",
+    "ai-assistants",
+    "chatbot",
+    "coding-assistant",
+    "desktop-app",
+    "feishu",
+    "feishu-bot",
+    "feishu-robot",
+    "subagents",
+    "telegram-bot-ai-assistant"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-17T01:42:42.125Z"
+}
