@@ -1,0 +1,44 @@
+{
+  "id": "7e6b3866-dcf4-49d2-b3b9-e735974fc990",
+  "repo": "morluto/rea",
+  "url": "https://github.com/morluto/rea",
+  "category": "AI Agent/Automation",
+  "summary": "Dự án REA cho phép reverse engineer và tái tạo lại mọi thứ từ hành vi ứng dụng xuống bản nhị phân, kết hợp AI agents để phân tích và tái triển khai hệ thống.",
+  "usecases": [
+    "Phân tích bảo mật và đảo ngược ứng dụng di động/desktop",
+    "Tự động hóa tái tạo mã nguồn từ hành vi chạy",
+    "Phát triển agent AI có thể tương tác và thao tác với hệ thống native"
+  ],
+  "ideas": [
+    "Kết hợp với các mô hình LLM để tự động viết bài test từ hành vi ứng dụng",
+    "Tạo pipeline CI/CD tự động reverse engineer dependency mới",
+    "Phát triển giao diện web theo dõi kết quả reverse engineering real-time"
+  ],
+  "stars": 502678,
+  "starsToday": 1245,
+  "language": "TypeScript",
+  "topics": [
+    "cli",
+    "mcp",
+    "agent-skills",
+    "dsh-plugin",
+    "claude-code",
+    "rea",
+    "touhou",
+    "android",
+    "javascript",
+    "python",
+    "typescript",
+    "nodejs",
+    "linux",
+    "ai",
+    "security",
+    "java",
+    "cpp",
+    "rust",
+    "react",
+    "html"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-17T17:31:49.968Z"
+}

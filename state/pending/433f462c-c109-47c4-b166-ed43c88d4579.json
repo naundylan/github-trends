@@ -1,0 +1,32 @@
+{
+  "id": "433f462c-c109-47c4-b166-ed43c88d4579",
+  "repo": "storytold/pdfcraft",
+  "url": "https://github.com/storytold/pdfcraft",
+  "category": "Desktop App",
+  "summary": "PdfCraft là một trình đọc và sửa đổi PDF mã nguồn mở viết hoàn toàn bằng Rust, cung cấp giải pháp xử lý tài liệu không phụ thuộc vào bên thứ ba.",
+  "usecases": [
+    "Đọc và sửa đổi PDF trên desktop mà không cần phần mềm thương mại.",
+    "Tích hợp xử lý PDF vào ứng dụng Rust để tùy chỉnh luồng tài liệu.",
+    "Tạo công cụ tự động hóa xử lý tài liệu an toàn và nhanh."
+  ],
+  "ideas": [
+    "Kết hợp OCR để tạo công cụ chỉnh sửa PDF thông minh.",
+    "Phát triển plugin cho trình soạn thảo code để chèn tài liệu.",
+    "Xây dựng API REST thao tác PDF trên server Rust."
+  ],
+  "stars": 23757,
+  "starsToday": 199,
+  "language": "Rust",
+  "topics": [
+    "document-processing",
+    "documents",
+    "pdf",
+    "pdf-generation",
+    "pdf-processing",
+    "pdf-tools",
+    "pdf-viewer",
+    "rust"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-17T17:31:49.968Z"
+}

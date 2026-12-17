@@ -1,0 +1,30 @@
+{
+  "id": "38885909-39b0-4a79-9ec1-6d8087d3f8d7",
+  "repo": "truefoundry/trueforge",
+  "url": "https://github.com/truefoundry/trueforge",
+  "category": "AI Agent/Automation",
+  "summary": "Trueforge là harness runtime mã nguồn mở biến LLM thành tác nhân AI hoạt động thực tế, cung cấp lớp điều phối và thực thi cho ứng dụng agentic.",
+  "usecases": [
+    "Tự động hóa quy trình phát triển phần mềm thông qua các agent AI xử lý tác vụ lặp đi lặp lại",
+    "Xây dựng ứng dụng AI có khả năng lập kế hoạch và thực hiện các bước phức tạp tự động",
+    "Tích hợp agent vào hệ thống nội bộ để tự động hóa workflow và tăng năng suất"
+  ],
+  "ideas": [
+    "Kết hợp với cơ sở dữ liệu vector để agent truy xuất thông tin và thực hiện tác vụ có ngữ cảnh",
+    "Phát triển hệ thống multi-agent phối hợp giải quyết các vấn đề phức tạp hơn",
+    "Sử dụng harness làm nền tảng cho công tự động test và debug cho codebase lớn"
+  ],
+  "stars": 7230,
+  "starsToday": 263,
+  "language": "TypeScript",
+  "topics": [
+    "agent",
+    "agentic-ai",
+    "agents",
+    "harness",
+    "harness-engineering",
+    "engineering-team"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-17T17:31:49.968Z"
+}

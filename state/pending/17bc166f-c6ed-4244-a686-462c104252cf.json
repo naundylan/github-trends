@@ -1,0 +1,40 @@
+{
+  "id": "17bc166f-c6ed-4244-a686-462c104252cf",
+  "repo": "yikart/AiToEarn",
+  "url": "https://github.com/yikart/AiToEarn",
+  "category": "Desktop App",
+  "summary": "Ứng dụng desktop Electron sử dụng AI để tự động tạo và đăng nội dung lên các nền tảng video ngắn như Douyin, Xiaohongshu, Kwai để tạo thu nhập.",
+  "usecases": [
+    "Tự động đăng video lên Douyin/Kuaishou với nội dung do AI tạo",
+    "Sử dụng AI để tạo bài viết và ảnh cho Xiaohongshu",
+    "Quản lý và đa nền tảng publish nội dung để tối đa hóa thu nhập từ nhiều kênh"
+  ],
+  "ideas": [
+    "Kết hợp phân tích xu hướng để AI tự động điều chỉnh nội dung và thời điểm đăng",
+    "Phát triển hệ thống kiếm tiền thụ động bằng AI đa nền tảng",
+    "Tạo agent AI cá nhân hóa nội dung theo sở thích và hành vi người dùng"
+  ],
+  "stars": 29836,
+  "starsToday": 215,
+  "language": "TypeScript",
+  "topics": [
+    "auto-publish",
+    "douyin",
+    "electron-app",
+    "electron-react",
+    "kuaishou",
+    "tool",
+    "xiaohongshu",
+    "kwai",
+    "published",
+    "shipinhao",
+    "douyin-api",
+    "agent-skills",
+    "codex-skills",
+    "dsh-plugin",
+    "mcp",
+    "mcp-server"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-17T17:31:49.968Z"
+}

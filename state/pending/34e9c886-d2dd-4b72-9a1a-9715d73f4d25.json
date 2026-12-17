@@ -1,0 +1,32 @@
+{
+  "id": "34e9c886-d2dd-4b72-9a1a-9715d73f4d25",
+  "repo": "clash-verge-rev/clash-verge-rev",
+  "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+  "category": "Desktop App",
+  "summary": "Clash Verge Rev là một ứng dụng GUI hiện đại dựa trên Tauri, cung cấp trải nghiệm proxy tùy chỉnh cho Windows, macOS và Linux.",
+  "usecases": [
+    "Quản lý và chuyển đổi proxy (proxy rules) trên desktop đa nền tảng",
+    "Cấu hình và giám sát kết nối network cho các ứng dụng cần proxy",
+    "Sử dụng làm client thay thế cho Clash/Meta trên desktop"
+  ],
+  "ideas": [
+    "Tích hợp thêm tính năng chuyển đổi proxy tự động dựa trên AI",
+    "Phát triển plugin cho phép tùy chỉnh rule trực tiếp từ bên trong ứng dụng",
+    "Kết hợp với các mạng VPN để tạo giải pháp mạng an toàn toàn cầu"
+  ],
+  "stars": 165420,
+  "starsToday": 339,
+  "language": "TypeScript",
+  "topics": [
+    "clash",
+    "clash-meta",
+    "clash-verge",
+    "linux",
+    "mac",
+    "tauri-app",
+    "windows",
+    "mihomo"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-17T17:31:49.968Z"
+}

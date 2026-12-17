@@ -1,0 +1,30 @@
+{
+  "id": "a2025ae9-342a-4000-80fb-c526c37cf4bd",
+  "repo": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "category": "Developer Tool",
+  "summary": "Tạo các film giới thiệu và motion design cinematic thuần túy từ code, sử dụng Remotion và coding agent để sinh video launch.",
+  "usecases": [
+    "Thiết kế video giới thiệu sản phẩm cho các dự án developer",
+    "Tự động sinh thumbnail và launch video cho repo GitHub",
+    "Tích hợp với coding agent để sinh motion design theo kịch bản code"
+  ],
+  "ideas": [
+    "Tạo hệ thống sinh video tự động từ commit history",
+    "Kết hợp với AI để tạo storyboard từ mô tả văn bản",
+    "Phát triển plugin cho VS Code sinh motion design trực tiếp"
+  ],
+  "stars": 2822,
+  "starsToday": 670,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-17T17:31:49.968Z"
+}

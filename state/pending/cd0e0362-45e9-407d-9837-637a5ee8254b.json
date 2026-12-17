@@ -1,0 +1,27 @@
+{
+  "id": "cd0e0362-45e9-407d-9837-637a5ee8254b",
+  "repo": "google-gemini/gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "category": "AI/LLM",
+  "summary": "Bộ kỹ năng và ví dụ mã nguồn giúp phát triển ứng dụng sử dụng Gemini API, bao gồm tương tác model/agent và các khả năng AI nâng cao.",
+  "usecases": [
+    "Tạo chatbot thông minh và assistant sử dụng Gemini API",
+    "Phát triển agent tự động hóa tác vụ với khả năng tương tác model",
+    "Xây dựng ứng dụng tạo nội dung và phân tích dữ liệu bằng AI"
+  ],
+  "ideas": [
+    "Kết hợp Gemini API với dữ liệu thời thực để tạo báo cáo tự động",
+    "Phát triển assistant cá nhân đa ngôn ngữ và đa nền tảng",
+    "Xây dựng hệ thống phân tích cảm xúc thị trường tài chính trong thời gian thực"
+  ],
+  "stars": 5817,
+  "starsToday": 242,
+  "language": "Python",
+  "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-17T17:31:49.968Z"
+}
