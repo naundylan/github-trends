@@ -1,0 +1,31 @@
+{
+  "id": "1ef5dcb2-2182-4c0e-bafc-91f9d2e19226",
+  "repo": "ant-design/ant-design",
+  "url": "https://github.com/ant-design/ant-design",
+  "category": "UI/Component Library",
+  "summary": "Ant Design là ngôn ngữ thiết kế và thư viện UI cấp Enterprise cho React, cung cấp bộ komponen giao diện phong cách, đáp ứng tốt cho các ứng dụng quản trị và sản phẩm công nghiệp.",
+  "usecases": [
+    "Xây dựng giao diện quản trị (admin dashboard) cho các hệ thống nội bộ",
+    "Phát triển nhanh các trang landing page và ứng dụng web doanh nghiệp",
+    "Đảm bảo tính nhất quán UI/UX across nhiều dự án và team"
+  ],
+  "ideas": [
+    "Tích hợp Ant Design với TypeScript strict mode và custom theming cho sản phẩm brand-specific",
+    "Sử dụng Ant Design trong các dự án React Native Web để đồng bộ UI giữa web và mobile",
+    "Phát triển bộ plugin Figma dựa trên Ant Design system để prototyping nhanh"
+  ],
+  "stars": 100621,
+  "starsToday": 16,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "ui-kit",
+    "typescript",
+    "antd",
+    "ant-design",
+    "design-systems",
+    "ui-library"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}

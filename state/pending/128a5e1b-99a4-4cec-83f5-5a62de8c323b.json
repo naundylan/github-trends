@@ -1,0 +1,36 @@
+{
+  "id": "128a5e1b-99a4-4cec-83f5-5a62de8c323b",
+  "repo": "NextAgentX/qoder-trae-workbuddy-switch",
+  "url": "https://github.com/NextAgentX/qoder-trae-workbuddy-switch",
+  "category": "Desktop App",
+  "summary": "Ứng dụngdesktop (Tauri) chuyển đổi tài khoản giữa các phiên bản trong nước và nước ngoài của WorkBuddy, Trae và Qoder, hỗ trợ theo dõi hết hạn điểm, kiểm tra và chuyển đổi sang API.",
+  "usecases": [
+    "Quản lý và chuyển đổi nhanh giữa nhiều tài khoản Qoder/Trae cho phát triển phần mềm",
+    "Theo dõi điểm tích lũy và hạn sử dụng của các phiên bản bản quyền",
+    "Chuyển đổi API key giữa các môi trường domestic và international"
+  ],
+  "ideas": [
+    "Mở rộng hỗ trợ cho các ứng dụng AI code khác như Cursor hay Claude Code",
+    "Tích hợp đồng bộ cài đặt qua đám mây cho các phiên bản tài khoản",
+    "Phát triển plugin cho trình soạn thảo code để kích hoạt chuyển đổi tài khoản trực tiếp"
+  ],
+  "stars": 657,
+  "starsToday": 25,
+  "language": "Rust",
+  "topics": [
+    "codebuddy",
+    "trae",
+    "traework",
+    "workbuddy",
+    "trae2api",
+    "traesolo",
+    "traework-cn-solo",
+    "workbuddy2api",
+    "traework2api",
+    "accountswitcher",
+    "qoder",
+    "qoder2api"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}

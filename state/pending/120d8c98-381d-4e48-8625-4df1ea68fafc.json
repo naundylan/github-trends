@@ -1,0 +1,30 @@
+{
+  "id": "120d8c98-381d-4e48-8625-4df1ea68fafc",
+  "repo": "elastic/kibana",
+  "url": "https://github.com/elastic/kibana",
+  "category": "Data Visualization",
+  "summary": "Bảng điều khiển trực quan hóa dữ liệu cho Elasticsearch, cho phép xem logs, metrics và tạo dashboard tùy chỉnh.",
+  "usecases": [
+    "Tạo dashboard trực quan hóa logs và metrics cho teams vận hành và phát triển.",
+    "Phân tích dữ liệu bảo mật và theo dõi các sự kiện hệ thống theo thời gian thực."
+  ],
+  "ideas": [
+    "Phát triển plugin tùy chỉnh để hiển thị dữ liệu từ các nguồn không phải Elasticsearch.",
+    "Sử dụng làm nền tảng cho báo cáo tự động định kỳ cho các department.",
+    "Tích hợp trực quan hóa dữ liệu thời gian thực với các công nghệ web hiện đại."
+  ],
+  "stars": 21433,
+  "starsToday": 4,
+  "language": "TypeScript",
+  "topics": [
+    "kibana",
+    "elasticsearch",
+    "visualizations",
+    "metrics",
+    "observability",
+    "dashboards",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}

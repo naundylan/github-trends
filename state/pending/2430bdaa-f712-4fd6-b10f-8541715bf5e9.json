@@ -1,0 +1,34 @@
+{
+  "id": "2430bdaa-f712-4fd6-b10f-8541715bf5e9",
+  "repo": "jitsi/jitsi-meet",
+  "url": "https://github.com/jitsi/jitsi-meet",
+  "category": "Web Frontend",
+  "summary": "Jitsi Meet là một ứng dụng video conference mã nguồn mở an toàn, cho phép họp trực tiếp hoặc nhúng vào web sử dụng WebRTC và architecture SFU.",
+  "usecases": [
+    "Hỗ họp trực tiếp cho đội ngũ phân tán",
+    "Nhúng tính năng video conference vào ứng dụng web bên thứ ba",
+    "Cung cấp giải pháp video conference an toàn cho doanh nghiệp không phụ thuộc vào dịch vụ bên thứ ba"
+  ],
+  "ideas": [
+    "Kết hợp với xác thực SSO doanh nghiệp để tạo meeting room tự động",
+    "Phát triển plugin nhẹ cho trình duyệt để bắt đầu meeting một click",
+    "Sử dụng API để tích hợp khả năng record và lưu trữ video lên đám mây"
+  ],
+  "stars": 30440,
+  "starsToday": 14,
+  "language": "TypeScript",
+  "topics": [
+    "webrtc",
+    "sfu",
+    "video",
+    "video-conferencing",
+    "video-communication",
+    "jitsi",
+    "jitsi-meet",
+    "scalable-video-conferences",
+    "debian",
+    "deep-video"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}

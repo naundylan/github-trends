@@ -1,0 +1,29 @@
+{
+  "id": "503d17e8-60f3-4d3f-a9e9-0e5ddc6a144b",
+  "repo": "go-gorm/gorm",
+  "url": "https://github.com/go-gorm/gorm",
+  "category": "Database",
+  "summary": "Gorm là thư viện ORM mạnh mẽ cho Go, giúp tương tác với cơ sở dữ liệu một cách dễ dàng và hiệu quả.",
+  "usecases": [
+    "Simplifying database operations in Go web services and APIs.",
+    "Managing migrations and relationships for e-commerce platforms.",
+    "Building microservices with automated schema management."
+  ],
+  "ideas": [
+    "Combining Gorm with GIN framework to build high-performance REST APIs.",
+    "Using Gorm's hooks for soft-delete functionality in content management systems.",
+    "Integrating Gorm with PostgreSQL for complex reporting and analytics dashboards."
+  ],
+  "stars": 40030,
+  "starsToday": 5,
+  "language": "Go",
+  "topics": [
+    "go",
+    "golang",
+    "orm",
+    "web",
+    "gorm"
+  ],
+  "notePath": "notes/Database.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}

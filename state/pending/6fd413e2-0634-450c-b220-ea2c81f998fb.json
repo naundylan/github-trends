@@ -1,0 +1,29 @@
+{
+  "id": "6fd413e2-0634-450c-b220-ea2c81f998fb",
+  "repo": "wagtail/wagtail",
+  "url": "https://github.com/wagtail/wagtail",
+  "category": "Backend Framework",
+  "summary": "Wagtail là CMS Django linh hoạt, tập trung vào trải nghiệm người dùng và quản lý nội dung dễ dàng.",
+  "usecases": [
+    "Xây dựng website nội bộ công ty với quản lý bài viết và trang dễ dàng",
+    "Phát triển blog cá nhân hoặc thương mại với giao diện responsive",
+    "Dùng làm nền tảng cho ứng dụng nội dung đa ngôn ngữ với Django i18n"
+  ],
+  "ideas": [
+    "Tích hợp headless CMS functionality để cung cấp nội dung cho mobile apps",
+    "Phát triển custom blocks cho Block-based editing",
+    "Tích hợp AI suggestions cho nội dung bài viết"
+  ],
+  "stars": 20782,
+  "starsToday": 9,
+  "language": "Python",
+  "topics": [
+    "python",
+    "django",
+    "cms",
+    "wagtail",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Backend-Framework.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}

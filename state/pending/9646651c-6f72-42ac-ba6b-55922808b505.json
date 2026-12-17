@@ -1,0 +1,29 @@
+{
+  "id": "9646651c-6f72-42ac-ba6b-55922808b505",
+  "repo": "open-telemetry/opentelemetry-collector",
+  "url": "https://github.com/open-telemetry/opentelemetry-collector",
+  "category": "DevOps/CI-CD",
+  "summary": "Thư viện OpenTelemetry dùng để thu thập, xử lý và xuất telemetry (metrics, traces, logs) cho các hệ thống giám sát.",
+  "usecases": [
+    "Thu thập metrics và traces từ ứng dụng phân tán gửi đến backend monitoring.",
+    "Tổng hợp logs từ nhiều dịch vụ và xuất ra hệ thống lưu trữ hoặc phân tích."
+  ],
+  "ideas": [
+    "Triển khai collector tại biên (edge) để giám sát các thiết bị IoT.",
+    "Sử dụng dữ liệu telemetry để training mô hình dự đoán sự cố hệ thống.",
+    "Kết hợp với AI agents để tự động điều chỉnh tài nguyên dựa trên observability data."
+  ],
+  "stars": 7883,
+  "starsToday": 5,
+  "language": "Go",
+  "topics": [
+    "opentelemetry",
+    "open-telemetry",
+    "telemetry",
+    "metrics",
+    "monitoring",
+    "observability"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}

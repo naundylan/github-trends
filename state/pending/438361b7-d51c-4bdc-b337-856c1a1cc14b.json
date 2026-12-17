@@ -1,0 +1,42 @@
+{
+  "id": "438361b7-d51c-4bdc-b337-856c1a1cc14b",
+  "repo": "ionic-team/ionic-framework",
+  "url": "https://github.com/ionic-team/ionic-framework",
+  "category": "UI/Component Library",
+  "summary": "Ionic là một bộ công cụ UI đa nền tảng cho phép xây dựng các ứng dụng iOS, Android và PWA chất lượng native sử dụng HTML, CSS và JavaScript.",
+  "usecases": [
+    "Building cross-platform mobile apps with a single codebase for iOS and Android.",
+    "Creating Progressive Web Apps (PWA) with native-like experience.",
+    "Rapid prototyping of mobile interfaces with pre-designed UI components."
+  ],
+  "ideas": [
+    "Integrating Ionic with Capacitor and AI-powered chatbot interfaces.",
+    "Using Ionic's theming engine to build enterprise dashboard UIs that adapt to both light/dark modes.",
+    "Combining Ionic with serverless backends to build offline-first mobile applications."
+  ],
+  "stars": 52817,
+  "starsToday": 6,
+  "language": "TypeScript",
+  "topics": [
+    "ionic",
+    "mobile",
+    "framework",
+    "angular",
+    "javascript",
+    "frontend",
+    "pwa",
+    "typescript",
+    "web",
+    "stencil",
+    "stenciljs",
+    "capacitor",
+    "react",
+    "vue",
+    "webcomponents",
+    "ios",
+    "material-design",
+    "ui-components"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}

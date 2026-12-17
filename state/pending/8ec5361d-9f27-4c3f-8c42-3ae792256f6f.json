@@ -1,0 +1,23 @@
+{
+  "id": "8ec5361d-9f27-4c3f-8c42-3ae792256f6f",
+  "repo": "Zie619/n8n-workflows",
+  "url": "https://github.com/Zie619/n8n-workflows",
+  "category": "AI Agent/Automation",
+  "summary": "Tổng hợp các workflow cho n8n, công cụ tự động hóa quy trình mã nguồn mở giúp kết nối ứng dụng và dịch vụ để tự động hóa tác vụ lặp lại.",
+  "usecases": [
+    "Tự động hóa đồng bộ dữ liệu giữa CRM và email marketing",
+    "Tạo quy trình xử lý tệp tin và gửi thông báo thay đổi",
+    "Tích hợp dịch vụ bên thứ ba để tự động hóa báo cáo định kỳ"
+  ],
+  "ideas": [
+    "Kết hợp AI agents để trích xuất dữ liệu tự động từ tài liệu",
+    "Phát triển mẫu workflow cho tự động hóa CI/CD DevOps",
+    "Tạo dashboard quản lý workflows trực quan qua web"
+  ],
+  "stars": 57566,
+  "starsToday": 25,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-17T09:08:21.786Z"
+}
