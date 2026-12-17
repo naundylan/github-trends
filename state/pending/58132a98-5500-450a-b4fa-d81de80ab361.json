@@ -1,0 +1,44 @@
+{
+  "id": "58132a98-5500-450a-b4fa-d81de80ab361",
+  "repo": "jaisurya-dev-art/rigby2d",
+  "url": "https://github.com/jaisurya-dev-art/rigby2d",
+  "category": "Game Dev",
+  "summary": "Editor 2D skeletal animation cho game và phim, tự động rig PSD, hỗ trợ lip-sync, physics, xuất JSON và chạy trên nhiều runtime.",
+  "usecases": [
+    "Tạo animation cho nhân vật game 2D với skeletal animation và IK",
+    "Export animation sang JSON/.skel để tích hợp vào Godot, Unity hoặc Godot GDExtension",
+    "Sử dụng MCP server để AI assistants tự động tạo hoặc sửa animation dựa trên audio"
+  ],
+  "ideas": [
+    "Tích hợp real-time voice lip-sync cho avatar trong virtual streaming",
+    "Phát triển plugin cho Blender để xuất animation trực tiếp sang rigby2d format",
+    "Tạo công cụ batch convert animation từ các file PSD khác nhau sang format runtime"
+  ],
+  "stars": 607,
+  "starsToday": 19,
+  "language": "JavaScript",
+  "topics": [
+    "2d-animation",
+    "animation",
+    "animation-editor",
+    "game-development",
+    "javascript",
+    "psd",
+    "rigging",
+    "skeletal-animation",
+    "ai",
+    "film",
+    "mcp",
+    "game-runtime",
+    "gdextension",
+    "godot-engine",
+    "rust",
+    "lip-sync",
+    "unity-runtime",
+    "unity2d",
+    "cocos-creator",
+    "defold"
+  ],
+  "notePath": "notes/Game-Dev.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

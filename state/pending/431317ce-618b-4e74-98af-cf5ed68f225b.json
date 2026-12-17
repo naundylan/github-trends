@@ -1,0 +1,26 @@
+{
+  "id": "431317ce-618b-4e74-98af-cf5ed68f225b",
+  "repo": "Wan-Video/Wan2.1",
+  "url": "https://github.com/Wan-Video/Wan2.1",
+  "category": "AI/LLM",
+  "summary": "Mô hình generative AI lớn mã nguồn mở tạo video từ text, tiên phong trong video generation với chất lượng cao.",
+  "usecases": [
+    "Sinh video promotional hoặc giải trí từ prompt text ngắn",
+    "Tạo nội dung video cho giáo dục hoặc training với animation tự động",
+    "Hỗ trợ tạo scene cho film/game dựa trên kịch bản text"
+  ],
+  "ideas": [
+    "Kết hợp với hệ thống voiceover để tạo video hoàn chỉnh từ script",
+    "Sử dụng trong thựcitàảo (VR/AR) để sinh môi trường động theo yêu cầu người dùng",
+    "Phát triển API riêng cho doanh nghiệp sinh video training nội bộ an toàn"
+  ],
+  "stars": 17721,
+  "starsToday": 50,
+  "language": "Python",
+  "topics": [
+    "aigc",
+    "videogeneration"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

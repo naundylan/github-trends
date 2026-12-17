@@ -1,0 +1,32 @@
+{
+  "id": "e2e6fa86-9c9e-4648-9842-5a3975f0d57f",
+  "repo": "mermaid-js/mermaid",
+  "url": "https://github.com/mermaid-js/mermaid",
+  "category": "Developer Tool",
+  "summary": "Thư viện TypeScript tạo diagram (flowchart, sequence, UML, mindmap) từ text, cho phép viết diagram như markdown và thường dùng trong tài liệu kỹ thuật.",
+  "usecases": [
+    "Tự động tạo flowchart cho tài liệu kỹ thuật và README",
+    "Trực quan hóa luồng xử lý hệ thống trong báo cáo kỹ thuật",
+    "Tích hợp vào platform viết blog hoặc CMS để hiển thị diagram động"
+  ],
+  "ideas": [
+    "Kết hợp với AI để tự động sinh diagram từ mô tả yêu cầu tự nhiên",
+    "Tạo plugin cho VS Code hiển thị preview diagram real-time khi viết code",
+    "Sử dụng trong hệ thống báo cáo tự động cho các dự án phần mềm lớn"
+  ],
+  "stars": 91558,
+  "starsToday": 52,
+  "language": "TypeScript",
+  "topics": [
+    "documentation",
+    "flowchart",
+    "javascript",
+    "typescript",
+    "uml-diagrams",
+    "diagrams",
+    "diagrams-as-code",
+    "mindmap"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

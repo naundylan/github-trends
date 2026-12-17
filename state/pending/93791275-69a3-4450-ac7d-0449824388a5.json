@@ -1,0 +1,27 @@
+{
+  "id": "93791275-69a3-4450-ac7d-0449824388a5",
+  "repo": "emilkowalski/sonner",
+  "url": "https://github.com/emilkowalski/sonner",
+  "category": "UI/Component Library",
+  "summary": "Thư viện toast thông báo có ý kiến cho ứng dụng React, cung cấp giao diện nhẹ và dễ tùy chỉnh.",
+  "usecases": [
+    "Hiển thị thông báo thành công/lỗi cho người dùng trong web app React",
+    "Thông báo quá trình tải dài hoặc xác nhận hành động",
+    "Toast tự động消失 (auto-dismiss) với thời gian tùy chỉnh"
+  ],
+  "ideas": [
+    "Kết hợp với state management như Zustand để quản lý lịch sử toast",
+    "Thêm hỗ trợ toast đa ngôn ngữ cho ứng dụng quốc tế",
+    "Tích hợp animation tùy chỉnh theo chủ đề (theme) của ứng dụng"
+  ],
+  "stars": 13535,
+  "starsToday": 24,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "toast",
+    "notifications"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

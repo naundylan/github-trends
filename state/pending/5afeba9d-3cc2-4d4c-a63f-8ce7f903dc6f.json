@@ -1,0 +1,26 @@
+{
+  "id": "5afeba9d-3cc2-4d4c-a63f-8ce7f903dc6f",
+  "repo": "rust-unofficial/awesome-rust",
+  "url": "https://github.com/rust-unofficial/awesome-rust",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Danh sách nguồn tài liệu và mã nguồn Rust được curate, cung cấp cho nhà phát triển tìm kiếm các thư viện, công cụ và resources xuất sắc trong ecosystem Rust.",
+  "usecases": [
+    "Tìm kiếm và đánh giá thư viện Rust mới cho dự án",
+    "Học tập resources tốt nhất cho Rust thông qua danh sách tập trung",
+    "Theo dõi các cập nhật và contribution mới trong community Rust"
+  ],
+  "ideas": [
+    "Tạo web app tìm kiếm tương tác từ danh sách resources",
+    "Kết hợp AI để gợi ý thư viện phù hợp với yêu cầu dự án",
+    "Phát triển extension VS Code hiển thị danh sách trực tiếp trong editor"
+  ],
+  "stars": 61572,
+  "starsToday": 47,
+  "language": "Rust",
+  "topics": [
+    "rust",
+    "awesome"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

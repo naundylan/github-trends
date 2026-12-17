@@ -1,0 +1,23 @@
+{
+  "id": "0c882f5a-5a34-4753-b5e4-4414933f6f41",
+  "repo": "gaotianliuyun/gao",
+  "url": "https://github.com/gaotianliuyun/gao",
+  "category": "Awesome List/Curated Resource",
+  "summary": "FongMi和tvbox配置文件集合，提供丰富的影视资源链接和频道配置，适用于媒体流播放器。",
+  "usecases": [
+    "用于自建电视盒子的影视频道列表",
+    "作为FongMi流媒体服务的配置基础",
+    "供开发者自定义和扩展自己喜欢的电视源"
+  ],
+  "ideas": [
+    "结合AI自动生成匹配用户喜好的tvbox配置",
+    "作为去中心化影视资源聚合的基础，配合IPFS存储",
+    "开发浏览器扩展一键导入配置到不同媒体播放器"
+  ],
+  "stars": 8444,
+  "starsToday": 26,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

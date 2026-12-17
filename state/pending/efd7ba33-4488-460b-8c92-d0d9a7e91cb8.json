@@ -1,0 +1,42 @@
+{
+  "id": "efd7ba33-4488-460b-8c92-d0d9a7e91cb8",
+  "repo": "apache/superset",
+  "url": "https://github.com/apache/superset",
+  "category": "Data Visualization",
+  "summary": "Apache Superset là nền tảng trực quan hóa và khám phá dữ liệu mã nguồn mở, hỗ trợ tạo bảng điều khiển BI, biểu đồ và truy vấn SQL qua giao diện web hiện đại.",
+  "usecases": [
+    "Tạo bảng điều khiển trực quan hóa dữ liệu cho bộ phận Phân tích kinh doanh và báo cáo tự động.",
+    "Cho phép nhà khoa dữ liệu truy vấn và khám phá dữ liệu qua giao diện web mà không cần viết câu lệnh phức tạp.",
+    "Tích hợp với nhiều cơ sở dữ liệu (SQL, Snowflake, BigQuery) để thống nhất và trực quan hóa dữ liệu đa nguồn."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tự động tạo biểu đồ và phân tích dữ liệu dựa trên câu hỏi tự nhiên.",
+    "Phát triển plugin xuất báo cáo trực tiếp vào PowerPoint hoặc Google Slides.",
+    "Tạo môi trường đa-tenant cho các dự án khác nhau cùng sử dụng cùng một instance Superset."
+  ],
+  "stars": 76007,
+  "starsToday": 32,
+  "language": "Python",
+  "topics": [
+    "superset",
+    "apache",
+    "apache-superset",
+    "data-visualization",
+    "data-viz",
+    "analytics",
+    "business-intelligence",
+    "data-science",
+    "data-engineering",
+    "asf",
+    "bi",
+    "business-analytics",
+    "data-analytics",
+    "data-analysis",
+    "python",
+    "react",
+    "sql-editor",
+    "flask"
+  ],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

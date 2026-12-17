@@ -1,0 +1,31 @@
+{
+  "id": "c3e9fa40-d05b-498e-b75e-169a6fdb372d",
+  "repo": "degenview/degenview",
+  "url": "https://github.com/degenview/degenview",
+  "category": "Web Frontend",
+  "summary": "Open-source TradingView替代品，支持Pine脚本用于绘制金融图表和交易分析。",
+  "usecases": [
+    "作为专业金融图表分析的轻量级替代品",
+    "交易员可以使用Pine Script自定义指标和策略",
+    "可集成到个人交易博客或分析仪表板中"
+  ],
+  "ideas": [
+    "结合区块链数据实时绘制加密K线图",
+    "作为教育工具教初学者如何编写Pine Script策略",
+    "移动端轻量版，让交易者在手机上随时随地查看自定义指标"
+  ],
+  "stars": 466,
+  "starsToday": 26,
+  "language": "Rust",
+  "topics": [
+    "charts",
+    "crypto",
+    "stock",
+    "trading",
+    "tradingview",
+    "pine-script",
+    "pinescript"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

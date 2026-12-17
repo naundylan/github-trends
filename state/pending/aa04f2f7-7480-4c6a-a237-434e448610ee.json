@@ -1,0 +1,27 @@
+{
+  "id": "aa04f2f7-7480-4c6a-a237-434e448610ee",
+  "repo": "komari-monitor/komari",
+  "url": "https://github.com/komari-monitor/komari",
+  "category": "DevOps/CI-CD",
+  "summary": "Công cụ monitor server đơn giản cho phép theo dõi và quản lý trạng thái server từ xa, hỗ trợ remote control.",
+  "usecases": [
+    "Giám sát sức khỏe và hiệu suất server trong môi trường production",
+    "Kiểm tra trạng thái remote server từ địa điểm khác",
+    "Tích hợp vào quy trình DevOps để cảnh báo khi server gặp vấn đề"
+  ],
+  "ideas": [
+    "Mở rộng platform monitor toàn diện với nhiều protocol hỗ trợ",
+    "Tích hợp hệ thống cảnh báo (alerting) như Slack hoặc Pushover",
+    "Phát triển phiên bản mobile để theo dõi server trên đi lại"
+  ],
+  "stars": 7714,
+  "starsToday": 41,
+  "language": "Go",
+  "topics": [
+    "monitoring",
+    "monitoring-tool",
+    "remote-control"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}

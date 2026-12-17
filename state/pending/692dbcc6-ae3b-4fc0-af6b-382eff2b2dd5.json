@@ -1,0 +1,23 @@
+{
+  "id": "692dbcc6-ae3b-4fc0-af6b-382eff2b2dd5",
+  "repo": "sun168567/cc-desk-tunnel",
+  "url": "https://github.com/sun168567/cc-desk-tunnel",
+  "category": "Developer Tool",
+  "summary": "cc-desk-tunnel cho phép chạy Claude Code tập trung trên máy chủ và truy cập từ nhiều thiết bị (máy tính, điện thoại, terminal) cùng lúc, hỗ trợ hoạt động mà không cần IP công cộng và đồng bộ phiên làm việc xuyên nền.",
+  "usecases": [
+    "Cho phép nhóm phát triển cùng một phiên Claude Code trên các thiết bị khác nhau (desktop, laptop, điện thoại) mà không cần cấu hình mạng phức tạp.",
+    "Hoạt động an toàn trên các máy không có IP công cộng (như máy trong mạng nội bộ/doanh nghiệp), phù hợp cho môi trường nội bộ.",
+    "Tích hợp với quy trình tự động hóa phát triển hoặc CI/CD để chạy tác vụ code trên server tập trung."
+  ],
+  "ideas": [
+    "Phát triển ứng dụng đồng bộ phiên làm việc giữa desktop và terminal trên mobile thông qua QR code hoặc link an toàn.",
+    "Kết hợp với các nền tảng đám mây (AWS/GCP) để cung cấp phiên bản managed Claude Code tunnel.",
+    "Tạo giao diện web nhẹ để theo dõi tiến độ và lịch sử tác vụ của Claude Code trên các thiết bị kết nối."
+  ],
+  "stars": 1789,
+  "starsToday": 32,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-17T21:43:10.719Z"
+}
