@@ -1,0 +1,28 @@
+{
+  "id": "e13a55fe-d7e0-47c6-942e-3af8392da09e",
+  "repo": "longbridge/nsh",
+  "url": "https://github.com/longbridge/nsh",
+  "category": "Cross-platform Mobile",
+  "summary": "NSH (Native Shell) là framework UI native đa nền tảng viết bằng Rust, cho phép xây dựng ứng dụng iOS, Android, macOS, Windows, Linux và Web từ một codebase duy nhất với hiệu năng native.",
+  "usecases": [
+    "Phát triển ứng dụng mobile/desktop hiệu năng cao chia sẻ logic UI",
+    "Tạo công cụ nội bộ cross-platform cho đội ngũ engineering",
+    "Xây dựng ứng dụng trading/market data real-time cần độ trễ thấp"
+  ],
+  "ideas": [
+    "Kết hợp với Tauri/Wry để tạo hybrid app Rust + Web frontend",
+    "Tạo component library thiết kế hệ thống (design system) đa nền tảng",
+    "Phát triển plugin hot-reload cho trải nghiệm developer experience tốt hơn"
+  ],
+  "stars": 5007,
+  "starsToday": 120,
+  "language": "Rust",
+  "topics": [
+    "cross-platform",
+    "native",
+    "nsh",
+    "gui"
+  ],
+  "notePath": "notes/Cross-platform-Mobile.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}

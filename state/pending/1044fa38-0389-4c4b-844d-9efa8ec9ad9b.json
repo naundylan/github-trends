@@ -1,0 +1,35 @@
+{
+  "id": "1044fa38-0389-4c4b-844d-9efa8ec9ad9b",
+  "repo": "Leonxlnx/taste-skill",
+  "url": "https://github.com/Leonxlnx/taste-skill",
+  "category": "AI Agent/Automation",
+  "summary": "Một bộ kỹ năng cho các agent viết code, giúp chúng có khả năng định hướng nghệ thuật, tham chiếu hình ảnh và kiểm tra trình duyệt, thay thế cho các trang AI chung chung, nhằm tạo ra trải nghiệm UI/UX hơn cho các dự án code.",
+  "usecases": [
+    "Tự động tạo giao diện UI/UX cho các dự án frontend dựa trên hướng dẫn thiết kế",
+    "Giúp agent code tham khảo hình ảnh tham khảo và hướng nghệ thuật khi tạo code",
+    "Tích hợp vào workflow development để cải thiện chất lượng thiết kế sản phẩm phần mềm"
+  ],
+  "ideas": [
+    "Kết hợp với các thiết kế hệ thống component library để tự động sinh code UI từ hình ảnh tham chiếu",
+    "Tạo một dashboard quản lý kỹ năng agent cho các team development",
+    "Phát triển plugin cho các IDE phổ biến để agent có thể truy cập các kỹ năng taste này trực tiếp"
+  ],
+  "stars": 130732,
+  "starsToday": 574,
+  "language": "JavaScript",
+  "topics": [
+    "claude-code",
+    "codex",
+    "frontend",
+    "agent-skills",
+    "ai-agents",
+    "anti-slop",
+    "cursor",
+    "design-system",
+    "landing-page",
+    "ui-design",
+    "web-design"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}

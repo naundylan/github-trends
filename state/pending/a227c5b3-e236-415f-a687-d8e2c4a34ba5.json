@@ -1,0 +1,23 @@
+{
+  "id": "a227c5b3-e236-415f-a687-d8e2c4a34ba5",
+  "repo": "anomalyco/opencode",
+  "url": "https://github.com/anomalyco/opencode",
+  "category": "AI Agent/Automation",
+  "summary": "Một coding agent mã nguồn mở dùng để tự động hóa các tác vụ lập trình và hỗ trợ phát triển phần mềm.",
+  "usecases": [
+    "Automate routine coding tasks such as boilerplate generation and bug fixing in large projects.",
+    "Integrate as an IDE extension to provide context-aware code completion and suggestions.",
+    "Serve as a backend agent for SaaS platforms requiring on-demand code generation."
+  ],
+  "ideas": [
+    "Deploy as a self-hosted coding assistant for internal developer productivity.",
+    "Combine with knowledge bases to tailor code style and patterns to specific organizational standards.",
+    "Use for rapid prototyping of new product features without manual coding."
+  ],
+  "stars": 234072,
+  "starsToday": 406,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}

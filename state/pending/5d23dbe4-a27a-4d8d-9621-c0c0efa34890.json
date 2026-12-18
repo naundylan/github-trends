@@ -1,0 +1,29 @@
+{
+  "id": "5d23dbe4-a27a-4d8d-9621-c0c0efa34890",
+  "repo": "pbakaus/impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "category": "AI Agent/Automation",
+  "summary": "Cung cấp từ vựng thiết kế cho coding agent, giúp kiểm soát phong cách code, đánh giá chất lượng và phát hiện 'AI slop' trước khi triển khai.",
+  "usecases": [
+    "Automated code review for AI-generated commits ensuring design vocabulary compliance.",
+    "Detect and block AI slop in pull requests before merging to main branches.",
+    "Integrate design guidelines into CI/CD pipelines for consistent code style across teams."
+  ],
+  "ideas": [
+    "Develop a VS Code plugin that real-time flags vocabulary violations while coding.",
+    "Use as a scoring metric in AI coding benchmarks to evaluate agent output quality.",
+    "Combine with prompt engineering frameworks to steer AI agents toward polished code generation."
+  ],
+  "stars": 127949,
+  "starsToday": 429,
+  "language": "Rust",
+  "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}

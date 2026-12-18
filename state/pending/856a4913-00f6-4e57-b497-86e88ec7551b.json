@@ -1,0 +1,44 @@
+{
+  "id": "856a4913-00f6-4e57-b497-86e88ec7551b",
+  "repo": "0x4m4/hexstrike-ai",
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "category": "Security/Pentest",
+  "summary": "Một server MCP tiên tiến cho phép các agent AI (Claude, GPT, Copilot) tự động chạy hơn 150 công cụ bảo mật để thực hiện pentesting, tìm lỗ hổng, tự động hóa bug bounty và nghiên cứu an ninh mạng.",
+  "usecases": [
+    "Tự động hóa quy trình kiểm tra lỗ hổng an ninh cho các ứng dụng web và mạng",
+    "Hỗ trợ nghiên cứu bảo mật và Capture The Flag (CTF) bằng cách chạy các công cụ pentesting tự động",
+    "Giúp tự động hóa bug bounty bằng cách quét và phát hiện các điểm yếu bảo mật"
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng cloud security để giám sát và phát hiện xâm nhập theo thời gian thực",
+    "Tự động tạo báo cáo bảo mật chi tiết sau mỗi lần pentesting tự động",
+    "Phát triển hệ thống cảnh báo sớm dựa trên kết quả phân tích từ các công cụ cybersecurity"
+  ],
+  "stars": 15090,
+  "starsToday": 521,
+  "language": "Python",
+  "topics": [
+    "0x4m4",
+    "ai",
+    "ai-agents",
+    "ai-cybersecurity",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-security-tool",
+    "artificial-intelligence",
+    "ctf-tools",
+    "generative-ai",
+    "kali-linux",
+    "kali-tools",
+    "llm",
+    "llm-integration",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "pentesting",
+    "pentesting-tools",
+    "hexstrike"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}

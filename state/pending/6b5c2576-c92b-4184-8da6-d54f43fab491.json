@@ -1,0 +1,40 @@
+{
+  "id": "6b5c2576-c92b-4184-8da6-d54f43fab491",
+  "repo": "BerriAI/litellm",
+  "url": "https://github.com/BerriAI/litellm",
+  "category": "AI/LLM",
+  "summary": "Cổng thông minh cho các mô hình LLM, cho phép gọi 100+ API LLM với định dạng OpenAI, theo dõi chi phí, cân bằng tải và kiểm soát guardrails.",
+  "usecases": [
+    "Một điểm truy cập thống nhất để gọi các mô hình LLM khác nhau (OpenAI, Anthropic, VertexAI) với định dạng chung.",
+    "Theo dõi chi phí và quản lý ngân sách cho các ứng dụng AI trong doanh nghiệp.",
+    "Cân bằng tải và guardrails để đảm bảo an toàn và hiệu suất khi gọi nhiều provider LLM."
+  ],
+  "ideas": [
+    "Xây dựng hệ thống tự động chuyển đổi giữa các provider LLM khi một provider bị down hoặc quá đắt.",
+    "Kết hợp với LangChain để tạo ra các pipeline AI phức tạp với chi phí tối ưu.",
+    "Sử dụng làm gateway cho các ứng dụng AI trên edge/desktop với logging chi tiết."
+  ],
+  "stars": 65271,
+  "starsToday": 86,
+  "language": "Python",
+  "topics": [
+    "anthropic",
+    "langchain",
+    "llm",
+    "llmops",
+    "openai",
+    "ai-gateway",
+    "azure-openai",
+    "bedrock",
+    "gateway",
+    "openai-proxy",
+    "vertex-ai",
+    "llm-gateway",
+    "litellm",
+    "mcp-gateway",
+    "rust",
+    "rust-ai"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}

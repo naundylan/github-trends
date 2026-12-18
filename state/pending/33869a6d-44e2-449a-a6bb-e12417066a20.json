@@ -1,0 +1,30 @@
+{
+  "id": "33869a6d-44e2-449a-a6bb-e12417066a20",
+  "repo": "unitycatalog/unitycatalog",
+  "url": "https://github.com/unitycatalog/unitycatalog",
+  "category": "Database",
+  "summary": "Unity Catalog là catalog mở thống nhất quản lý metadata cho dữ liệu và AI, hỗ trợ đa dạng định dạng bảng như Apache Iceberg, Delta Lake và Hudi qua giao diện REST chuẩn.",
+  "usecases": [
+    "Quản lý metadata tập trung cho data lakehouse đa cloud",
+    "Điều phối quyền truy cập và lineage dữ liệu cho mô hình AI/ML",
+    "Tích hợp catalog thống nhất cho Spark, Flink, Trino và các engine truy vấn khác"
+  ],
+  "ideas": [
+    "Xây dựng data governance platform kết hợp với policy engine tự động",
+    "Tạo plugin sync metadata real-time sang DataHub hoặc Amundsen",
+    "Phát triển AI assistant truy vấn catalog bằng ngôn ngữ tự nhiên"
+  ],
+  "stars": 3792,
+  "starsToday": 137,
+  "language": "Java",
+  "topics": [
+    "apache-iceberg",
+    "apache-spark",
+    "catalog-managed-tables",
+    "delta-lake",
+    "iceberg-rest-catalog",
+    "unity-catalog"
+  ],
+  "notePath": "notes/Database.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}

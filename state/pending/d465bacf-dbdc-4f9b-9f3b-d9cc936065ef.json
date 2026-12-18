@@ -1,0 +1,41 @@
+{
+  "id": "d465bacf-dbdc-4f9b-9f3b-d9cc936065ef",
+  "repo": "shadcn-ui/ui",
+  "url": "https://github.com/shadcn-ui/ui",
+  "category": "UI/Component Library",
+  "summary": "Thư viện thành phần UI linh hoạt và có thể tùy chỉnh, cung cấp các component có sẵn có thể truy cập được, giúp xây dựng nhanh ứng dụng với Tailwind CSS và React.",
+  "usecases": [
+    "Tạo giao diện người dùng nhanh cho web app Next.js/React với Tailwind CSS.",
+    "Xây dựng hệ thống design system tùy chỉnh cho doanh nghiệp.",
+    "Tích hợp component có sẵn vào project hiện có mà không bị khóa vendor."
+  ],
+  "ideas": [
+    "Kết hợp với AI code generator để tạo component tự động từ prompt.",
+    "Xuất component thành library riêng và đăng lên npm để chia sẻ trong team.",
+    "Tạo theme động dựa trên hành vi người dùng với Tailwind JIT."
+  ],
+  "stars": 130937,
+  "starsToday": 93,
+  "language": "TypeScript",
+  "topics": [
+    "components",
+    "nextjs",
+    "radix-ui",
+    "react",
+    "tailwindcss",
+    "ui",
+    "shadcn",
+    "base-ui",
+    "laravel",
+    "tanstack",
+    "vite",
+    "react-aria",
+    "react-aria-components",
+    "ai",
+    "gen-ui",
+    "generative-ai",
+    "generative-ui"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "08ff9e9a-eae5-4a1a-acff-84afd5b1d64d",
+  "repo": "tailscale/tailscale",
+  "url": "https://github.com/tailscale/tailscale",
+  "category": "Networking",
+  "summary": "Dịch vụ VPN đa nền tảng an toàn và nhẹ, sử dụng WireGuard để kết nối các thiết bị, mạng nội bộ một cách mã hóa cao cấp mà không cần cấu hình phức tạp.",
+  "usecases": [
+    "Kết nối an toàn giữa các máy tính cá nhân và server trong mạng nội bộ.",
+    "Cho phép nhân viên làm việc từ xa truy cập tài nguyên công ty như nếu họ đang ở văn phòng.",
+    "Mở ports hoặc cấu hình firewall phức tạp, thay vào đó dùng Tailscale để tạo tunnel an toàn."
+  ],
+  "ideas": [
+    "Kết hợp với Authenticator apps để thực hiện 2FA toàn diện cho truy cập mạng nội bộ.",
+    "Triển khai Zero Trust Network Access cho các doanh nghiệp nhỏ mà không cần VPN truyền thống.",
+    "Sử dụng Tailscale làm nền tảng cho các ứng dụng IoT cần kết nối an toàn giữa các thiết bị phân tán."
+  ],
+  "stars": 41076,
+  "starsToday": 97,
+  "language": "Go",
+  "topics": [
+    "wireguard",
+    "oauth",
+    "sso",
+    "2fa",
+    "vpn",
+    "tailscale"
+  ],
+  "notePath": "notes/Networking.md",
+  "createdAt": "2026-12-18T11:53:08.470Z"
+}
