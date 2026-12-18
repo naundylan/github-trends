@@ -1,0 +1,32 @@
+{
+  "id": "b10547a3-adcb-4bfa-88d9-9b0f2f881a9d",
+  "repo": "storytold/pdfcraft",
+  "url": "https://github.com/storytold/pdfcraft",
+  "category": "Developer Tool",
+  "summary": "PdfCraft là trình đọc và chỉnh sửa PDF mã nguồn mở được viết hoàn toàn bằng Rust từ đầu, tập trung vào hiệu năng và an toàn bộ nhớ.",
+  "usecases": [
+    "Xem và chỉnh sửa tài liệu PDF trên desktop mà không phụ thuộc runtime nặng",
+    "Tích hợp xử lý PDF vào ứng dụng Rust khác nhờ thư viện core tách biệt",
+    "Thay thế công cụ PDF thương mại bằng giải pháp tự host, miễn phí hoàn toàn"
+  ],
+  "ideas": [
+    "Xây dựng CLI batch xử lý PDF (merge, split, watermark) dựa trên core library",
+    "Tạo plugin cho editor code (VS Code, Zed) xem trước PDF khi hover link tài liệu",
+    "Kết hợp với OCR Rust (như ocrs) để biến PdfCraft thành công cụ scan-to-searchable-PDF"
+  ],
+  "stars": 23801,
+  "starsToday": 164,
+  "language": "Rust",
+  "topics": [
+    "document-processing",
+    "documents",
+    "pdf",
+    "pdf-generation",
+    "pdf-processing",
+    "pdf-tools",
+    "pdf-viewer",
+    "rust"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-18T03:31:22.064Z"
+}

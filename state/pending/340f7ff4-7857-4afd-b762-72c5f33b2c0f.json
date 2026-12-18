@@ -1,0 +1,44 @@
+{
+  "id": "340f7ff4-7857-4afd-b762-72c5f33b2c0f",
+  "repo": "ui-layouts/uilayouts",
+  "url": "https://github.com/ui-layouts/uilayouts",
+  "category": "UI/Component Library",
+  "summary": "UI Layouts là một thư viện/component toàn diện cho front-end, cung cấp các block, hiệu ứng và mẫu sẵn để xây dựng giao diện hiện đại nhanh hơn.",
+  "usecases": [
+    "Tạo giao diện web nhanh chóng bằng các block và component sẵn có.",
+    "Thiết kế giao diện có animation mượt mà với Framer Motion và Tailwind CSS.",
+    "Tích hợp dễ dàng vào các dự án React với phong cách shadcn UI."
+  ],
+  "ideas": [
+    "Xây dựng bộ theme tùy chỉnh cho các dự án SaaS sử dụng các layout blocks.",
+    "Kết hợp với CMS headless để generate trang động từ các component.",
+    "Tạo template dashboard admin với các component đã được tối ưu."
+  ],
+  "stars": 3957,
+  "starsToday": 12,
+  "language": "TypeScript",
+  "topics": [
+    "component-library",
+    "framer-motion",
+    "react-animation-components",
+    "tailwindcss",
+    "accordion-component",
+    "animated-tabs",
+    "components",
+    "components-react",
+    "drawer",
+    "modal",
+    "mouse-animation",
+    "mousetrail",
+    "react",
+    "shadcn",
+    "sparkles",
+    "spotlight",
+    "image-mousetrail",
+    "shadcnui",
+    "codehike",
+    "apple-ui"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-18T03:31:22.064Z"
+}

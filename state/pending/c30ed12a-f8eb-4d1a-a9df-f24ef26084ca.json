@@ -1,0 +1,41 @@
+{
+  "id": "c30ed12a-f8eb-4d1a-a9df-f24ef26084ca",
+  "repo": "FB208/OpenBidKit_Yibiao",
+  "url": "https://github.com/FB208/OpenBidKit_Yibiao",
+  "category": "AI Agent/Automation",
+  "summary": "OpenBidKit là bộ công cụ AI viết chuẩn bị hồ sơ thầu (bid/proposal) hoàn chỉnh: sinh nội dung bằng LLM, RAG tra cứu kiến thức, kiểm tra trùng lặp và lỗi loại trừ, đóng gói Electron + React + TypeScript.",
+  "usecases": [
+    "Doanh nghiệp xây dựng, IT, tư vấn tự động hóa quy trình lập hồ sơ thầu hàng trăm trang",
+    "Tư vấn viên thầu sử dụng knowledge base nội bộ để sinh nhanh phần kỹ thuật, báo giá",
+    "Kiểm tra tự động các điều kiện loại trừ (disqualification) trước khi nộp thầu"
+  ],
+  "ideas": [
+    "Mở rộng thành SaaS multi-tenant cho các công ty tư vấn thầu nhỏ, tính phí theo hồ sơ",
+    "Tích hợp LLM cục bộ (Ollama, llama.cpp) để chạy hoàn toàn offline, bảo mật dữ liệu thầu nhạy cảm",
+    "Thêm module so sánh giá thầu (bid comparison) tự động phân tích file Excel/PDF của đối thủ"
+  ],
+  "stars": 3524,
+  "starsToday": 14,
+  "language": "JavaScript",
+  "topics": [
+    "services",
+    "ai",
+    "document-ai",
+    "electron",
+    "llm",
+    "office-automation",
+    "proposal-generator",
+    "react",
+    "tender",
+    "typescript",
+    "ai-writing",
+    "bid",
+    "bidding",
+    "proposal-writing",
+    "rag",
+    "tender-document",
+    "service"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-18T03:31:22.064Z"
+}

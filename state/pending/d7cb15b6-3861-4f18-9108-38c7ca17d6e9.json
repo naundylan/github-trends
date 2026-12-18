@@ -1,0 +1,30 @@
+{
+  "id": "d7cb15b6-3861-4f18-9108-38c7ca17d6e9",
+  "repo": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "category": "AI/LLM",
+  "summary": "Dự án tạo ra các đoạn film launch và motion design cinematic hoàn toàn bằng code, được điều khiển bởi AI coding agent.",
+  "usecases": [
+    "Tự động sinh video launch film cho các repository hoặc sản phẩm thông qua code.",
+    "Tích hợp với AI coding agents để tạo motion design trong quy trình phát triển.",
+    "Tạo nội dung video demo và quảng cáo cho các dự án open source."
+  ],
+  "ideas": [
+    "Kết hợp với các model sinh video tiên tiến (như Sora) để nâng cấp chất lượng cinematic.",
+    "Phát triển plugin VS Code để sinh video launch một-click từ codebase.",
+    "Sử dụng để tạo tự động video cho CI/CD pipeline của các dự án."
+  ],
+  "stars": 3067,
+  "starsToday": 812,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-18T03:31:22.063Z"
+}

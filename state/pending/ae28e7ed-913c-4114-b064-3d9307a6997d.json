@@ -1,0 +1,34 @@
+{
+  "id": "ae28e7ed-913c-4114-b064-3d9307a6997d",
+  "repo": "go-acme/lego",
+  "url": "https://github.com/go-acme/lego",
+  "category": "Security/Pentest",
+  "summary": "Lego là thư viện viết bằng Go thực hiện giao thức ACME, tự động cấp chứng chỉ TLS từ Let's Encrypt và quản lý certificate.",
+  "usecases": [
+    "Tự động hóa cấp và renew chứng chỉ TLS cho các domain trên server.",
+    "Tích hợp vào script DevOps để quản lý certificate của nhiều subdomain.",
+    "Dùng làm foundation để xây dựng ACME client tùy cho DNS challenge."
+  ],
+  "ideas": [
+    "Xây dựng service riêng issue certificate cho client nội bộ (internal PKI).",
+    "Kết hợp API DNS provider để tự động validate và renew certificate hàng ngày.",
+    "Sử dụng trong environment containerized để quản lý TLS cho microservices."
+  ],
+  "stars": 10110,
+  "starsToday": 9,
+  "language": "Go",
+  "topics": [
+    "letsencrypt",
+    "acme",
+    "certificate",
+    "tls",
+    "security",
+    "acme-client",
+    "dns",
+    "rfc8555",
+    "rfc8737",
+    "rfc8738"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-18T03:31:22.064Z"
+}
