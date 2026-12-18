@@ -1,0 +1,30 @@
+{
+  "id": "015b6801-5cfd-43c6-a1bb-813cbdf4ecf3",
+  "repo": "unitycatalog/unitycatalog",
+  "url": "https://github.com/unitycatalog/unitycatalog",
+  "category": "Data Engineering/ETL",
+  "summary": "Catalog mở đa phương thức cho Data & AI, quản lý metadata thống nhất cho Apache Iceberg, Delta Lake, Apache Spark, hỗ trợ Iceberg REST Catalog và quản lý bảng (managed tables).",
+  "usecases": [
+    "Quản lý metadata tập trung cho data lakehouse đa engine (Spark, Flink, Trino, Polars)",
+    "Governance dữ liệu: lineage, access control, audit cho bảng Iceberg/Delta",
+    "Kết nối AI/ML workloads với dữ liệu có schema, versioning và time travel"
+  ],
+  "ideas": [
+    "Xây dựng data discovery portal tự động sinh documentation từ Unity Catalog metadata",
+    "Tích hợp với data quality tools (Great Expectations, Soda) để enforce contract tại catalog level",
+    "Phát triển AI-powered semantic layer tự động map business terms vào physical tables"
+  ],
+  "stars": 3951,
+  "starsToday": 112,
+  "language": "Java",
+  "topics": [
+    "apache-iceberg",
+    "apache-spark",
+    "catalog-managed-tables",
+    "delta-lake",
+    "iceberg-rest-catalog",
+    "unity-catalog"
+  ],
+  "notePath": "notes/Data-Engineering-ETL.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

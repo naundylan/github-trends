@@ -1,0 +1,28 @@
+{
+  "id": "3fa98451-d0f4-4c5e-8553-5104595a1c48",
+  "repo": "longbridge/nsh",
+  "url": "https://github.com/longbridge/nsh",
+  "category": "Cross-platform Mobile",
+  "summary": "Framework giao diện người dùng gốc cho iOS, Android, macOS, Windows, Linux và web, được viết bằng Rust. Cho phép xây dựng ứng dụng native đa nền tảng từ một mã nguồn.",
+  "usecases": [
+    "Phát triển ứng dụng di động native trên iOS và Android bằng Rust",
+    "Xây dựng ứng dụng máy tính để bàn đa nền tảng (macOS, Windows, Linux)",
+    "Tạo giao diện web và native đồng bộ từ một codebase Rust duy nhất"
+  ],
+  "ideas": [
+    "Kết hợp nsh với WASM để chạy ứng dụng native trên trình duyệt mà không cần cài đặt",
+    "Xây dựng trình chỉnh sửa mã hoặc công cụ produtivity đa nền tảng hiệu năng cao bằng Rust",
+    "Tích hợp nsh vào hệ sinh thái Rust để tạo dashboard IoT điều khiển thiết bị embedded"
+  ],
+  "stars": 5087,
+  "starsToday": 120,
+  "language": "Rust",
+  "topics": [
+    "cross-platform",
+    "native",
+    "nsh",
+    "gui"
+  ],
+  "notePath": "notes/Cross-platform-Mobile.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

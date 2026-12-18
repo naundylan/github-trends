@@ -1,0 +1,30 @@
+{
+  "id": "8da30776-8283-44bf-a855-d47f8801d431",
+  "repo": "timschneeb/awesome-shizuku",
+  "url": "https://github.com/timschneeb/awesome-shizuku",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Danh sách curated các ứng dụng Android tận dụng Shizuku để điều khiển thiết bị từ PC qua ADB, không cần root.",
+  "usecases": [
+    "Khởi động và điều khiển app Android từ máy tính",
+    "Truyền video hoặc âm thanh từ Android sang PC",
+    "Tự động hoá các tác vụ trên Android bằng Python script"
+  ],
+  "ideas": [
+    "Kết hợp với các công cụ AI để tạo bot điều khiển Android",
+    "Sử dụng trong giáo dục để điều hành máy Android từ distance",
+    "Tạo plugin cho VS Code để quản lý Shizuku"
+  ],
+  "stars": 11314,
+  "starsToday": 19,
+  "language": "Python",
+  "topics": [
+    "android",
+    "shizuku",
+    "adb",
+    "android-mods",
+    "no-root",
+    "rootless"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

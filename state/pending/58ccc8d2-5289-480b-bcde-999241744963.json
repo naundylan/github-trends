@@ -1,0 +1,39 @@
+{
+  "id": "58ccc8d2-5289-480b-bcde-999241744963",
+  "repo": "lencx/ChatGPT",
+  "url": "https://github.com/lencx/ChatGPT",
+  "category": "Desktop App",
+  "summary": "lencx/ChatGPT là một desktop app đa nền tảng (macOS, Windows, Linux) sử dụng Tauri và Rust để cung cấp giao diện nhẹ và tùy chỉnh cho ChatGPT.",
+  "usecases": [
+    "Truy cập ChatGPT nhanh chóng từ thanh bar hoặc menu desktop mà không cần mở trình duyệt.",
+    "Sử dụng ChatGPT trong môi trường không có internet (nếu mô hình được lưuлокально) cho công việc riêng tư.",
+    "Tích hợp ChatGPT vào workflow productiveness như ghi chú, tạo snippet code, hoặc hỗ trợ học tập."
+  ],
+  "ideas": [
+    "Tạo theme/custom UI cho ChatGPT desktop, cho phép người dùng thay đổi màu sắc, font và layout.",
+    "Kết hợp với các công cụ ghi chú như Obsidian hoặc Notion để lưu lại cuộc trò chuyện.",
+    "Đưa vào VS Code hoặc JetBrains IDE như một extension để hỗ trợ chat trong môi trường phát triển."
+  ],
+  "stars": 54778,
+  "starsToday": 17,
+  "language": "Rust",
+  "topics": [
+    "application",
+    "chatgpt",
+    "linux",
+    "macos",
+    "windows",
+    "tauri",
+    "desktop-app",
+    "openai",
+    "gpt-3",
+    "rust",
+    "webview",
+    "notes-app",
+    "ai",
+    "app",
+    "gpt"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

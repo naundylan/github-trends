@@ -1,0 +1,43 @@
+{
+  "id": "eeedd054-9f7f-4631-a0c4-81de16a231ce",
+  "repo": "grapedjuice/ytm-rs",
+  "url": "https://github.com/grapedjuice/ytm-rs",
+  "category": "Desktop App",
+  "summary": "Ứng dụng YouTube Music desktop native đa nền tảng viết bằng Rust và egui, không dùng Electron, hỗ trợ lời bài hát karaoke đồng bộ, 30 theme, Discord Rich Presence và Last.fm scrobbling.",
+  "usecases": [
+    "Nghe nhạc YouTube Music trên desktop mà không tốn RAM như Electron app",
+    "Xem lời bài hát karaoke real-time khi nghe nhạc",
+    "Tích hợp Discord hiển thị bài hát đang nghe và scrobble lên Last.fm"
+  ],
+  "ideas": [
+    "Kết hợp với local music library để quản lý nhạc offline/online thống nhất",
+    "Phát triển plugin system cho visualizer, equalizer hoặc lyrics translation",
+    "Tích hợp AI để gợi ý playlist dựa trên lịch sử nghe và lyrics sentiment"
+  ],
+  "stars": 5121,
+  "starsToday": 114,
+  "language": "Rust",
+  "topics": [
+    "desktop-app",
+    "egui",
+    "electron-alternative",
+    "lyrics",
+    "music-player",
+    "rodio",
+    "rust",
+    "windows",
+    "youtube-music",
+    "youtube-music-desktop",
+    "youtube-music-client",
+    "cross-platform",
+    "discord-rich-presence",
+    "lastfm",
+    "linux",
+    "macos",
+    "native-app",
+    "rust-gui",
+    "synced-lyrics"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

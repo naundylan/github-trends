@@ -1,0 +1,44 @@
+{
+  "id": "27a0be40-8a79-4a39-aae5-644a7ba6e4c4",
+  "repo": "0x4m4/hexstrike-ai",
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "category": "AI Agent/Automation",
+  "summary": "MCP server cho phép các AI agent tự động chạy hơn 150 công cụ bảo mật nhằm kiểm tra thâm nhập, phát hiện lỗ hổng và tự động hóa bug bounty. Nền tảng kết nối LLM với khả năng tấn công bảo mật thực tế.",
+  "usecases": [
+    "Tự động hóa quy trình pentesting và khai thác lỗ hổng qua các agent AI",
+    "Nghiên cứu bảo mật và phát hiện lỗ hổng trên hệ thống mục tiêu",
+    "Tự động hóa bug bounty cho các nhà nghiên cứu bảo mật"
+  ],
+  "ideas": [
+    "Kết hợp với SIEM để agent AI tự động phản ứng và khắc phục lỗ hổng thực tế",
+    "Xây dựng nền tảng CTF tự động hóa với agent AI giải quyết thử thách bảo mật",
+    "Tích hợp vào pipeline DevSecOps để quét bảo mật liên tục bằng AI agent"
+  ],
+  "stars": 15274,
+  "starsToday": 521,
+  "language": "Python",
+  "topics": [
+    "0x4m4",
+    "ai",
+    "ai-agents",
+    "ai-cybersecurity",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-security-tool",
+    "artificial-intelligence",
+    "ctf-tools",
+    "generative-ai",
+    "kali-linux",
+    "kali-tools",
+    "llm",
+    "llm-integration",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "pentesting",
+    "pentesting-tools",
+    "hexstrike"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

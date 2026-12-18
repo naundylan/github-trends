@@ -1,0 +1,38 @@
+{
+  "id": "e4e588a9-2330-4591-946f-fe205c81e0de",
+  "repo": "peetzweg/opendisplay",
+  "url": "https://github.com/peetzweg/opendisplay",
+  "category": "Desktop App",
+  "summary": "Ứng dụng mã nguồn mở bằng Rust cho phép biến iPhone, iPad, Android hoặc laptop cũ thành màn hình mở rộng thực tế cho Mac hoặc Linux.",
+  "usecases": [
+    "Mở rộng màn hình cho laptop không có cổng HDMI",
+    "Chia sẻ màn hình giữa Mac và thiết bị di động",
+    "Tạo môi trường làm việc đa màn hình cho Linux server"
+  ],
+  "ideas": [
+    "Kết hợp với công cụ quản lý năng lượng để tắt màn hình phụ khi không cần",
+    "Sử dụng làm bảng thông báo trong phòng họp",
+    "Tạo ứng dụng kiểm tra hiệu suất GPU trên các thiết bị"
+  ],
+  "stars": 7016,
+  "starsToday": 23,
+  "language": "Rust",
+  "topics": [
+    "duet-display",
+    "external-display",
+    "ipad",
+    "iphone",
+    "macos",
+    "screen-extension",
+    "screencapturekit",
+    "second-monitor",
+    "sidecar",
+    "swift",
+    "videotoolbox",
+    "virtual-display",
+    "android",
+    "linux"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

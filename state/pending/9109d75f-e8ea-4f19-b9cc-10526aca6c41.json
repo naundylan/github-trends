@@ -1,0 +1,36 @@
+{
+  "id": "9109d75f-e8ea-4f19-b9cc-10526aca6c41",
+  "repo": "YishenTu/claudian",
+  "url": "https://github.com/YishenTu/claudian",
+  "category": "Note-taking/Knowledge Management",
+  "summary": "Mở rộng Obsidian bằng plugin để tích hợp Claude Code, Codex và các agente AI vào vault, hỗ trợ làm việc hợp tác và tự động hóa ghi chú.",
+  "usecases": [
+    "Tạo các ghi chú thông minh trong Obsidian với trợ lý AI tích hợp",
+    "Tự động hóa nghiên cứu và viết code bằng cách gọi Claude Code trong môi trường Obsidian",
+    "Cải thiện quy trình học tập và làm việc nhóm bằng cách chia sẻ prompt và kết quả AI trong vault"
+  ],
+  "ideas": [
+    "Phát triển theme Obsidian để hiển thị kết quả AI một cách trực quan",
+    "Kết hợp với công cụ quản lý tác vụ để tạo checklist dựa trên output của Claude",
+    "Tạo plugin phụ cho các ứng dụng note-taking khác (Notion, Logseq) để mở rộng tính năng AI"
+  ],
+  "stars": 16323,
+  "starsToday": 11,
+  "language": "TypeScript",
+  "topics": [
+    "claude-code",
+    "obsidian",
+    "obsidian-plugin",
+    "productivity",
+    "ide",
+    "codex",
+    "grok",
+    "opencode",
+    "pi",
+    "deepseek-harness",
+    "antigravity",
+    "ade"
+  ],
+  "notePath": "notes/Note-taking-Knowledge-Management.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

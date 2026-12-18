@@ -1,0 +1,44 @@
+{
+  "id": "0a66f5ed-84a8-443f-8404-1433ac5f4568",
+  "repo": "digitalsamba/agent-video-toolkit",
+  "url": "https://github.com/digitalsamba/agent-video-toolkit",
+  "category": "AI Agent/Automation",
+  "summary": "Toolkit cho phép tạo video tự động bằng cách kết hợp script, giọng AI, nhạc, clip video và mô hình mã nguồn mở với chi phí thấp.",
+  "usecases": [
+    "Tạo video hướng dẫn công nghệ từ script chỉ bằng cú pháp Python",
+    "Sản xuất video marketing với giọng AI và nhạc nền bằng mô hình chi phí thấp",
+    "Tự động tạo nội dung video cho YouTube hoặc các kênh xã hội bằng text-to-video"
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để tự động tạo video release notes từ commit",
+    "Sử dụng để tạo video học tập tự động từ tài liệu markdown",
+    "Tích hợp với các nền tảng streaming để phát布 video AI-generated trực tiếp"
+  ],
+  "stars": 3075,
+  "starsToday": 11,
+  "language": "Python",
+  "topics": [
+    "ai-video-generator",
+    "claude-code",
+    "elevenlabs",
+    "programmatic-video",
+    "remotion",
+    "text-to-speech",
+    "video-editing",
+    "video-production",
+    "agent-skills",
+    "ai-video",
+    "claude",
+    "ltx-video",
+    "text-to-video",
+    "blender",
+    "codex-cli",
+    "open-source",
+    "opencode-ai",
+    "playwright",
+    "qwen-tts",
+    "youtube"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}

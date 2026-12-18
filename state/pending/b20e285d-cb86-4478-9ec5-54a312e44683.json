@@ -1,0 +1,44 @@
+{
+  "id": "b20e285d-cb86-4478-9ec5-54a312e44683",
+  "repo": "AlexxIT/go2rtc",
+  "url": "https://github.com/AlexxIT/go2rtc",
+  "category": "Backend Framework",
+  "summary": "AlexxIT/go2rtc là một ứng dụng streaming camera và gateway media low‑latency viết bằng Go, hỗ trợ RTSP, RTMP, WebRTC, HLS và nhiều protocol khác để cung cấp video trực tiếp cho các hệ thống home‑assistant và các ứng dụng IoT.",
+  "usecases": [
+    "Stream video từ camera IP vào Home Assistant để giám sát real‑time.",
+    "Cung cấp nguồn video low‑latency cho các ứng dụng streaming như Twitch, YouTube Live hoặc các hệ thống hội động.",
+    "Tạo server media nội bộ cho các thiết bị IoT cần truyền video ngay lập tức."
+  ],
+  "ideas": [
+    "Kết hợp với AI video analytics để phân tích nội dung video trong thời gian thực.",
+    "Đưa ra plugin cho các nền tảng home‑automation như Home Assistant, Node‑RED.",
+    "Sử dụng làm nền tảng cho các dịch vụ streaming riêng tư thay vì các dịch vụ thương mại."
+  ],
+  "stars": 14952,
+  "starsToday": 19,
+  "language": "Go",
+  "topics": [
+    "ffmpeg",
+    "home-assistant",
+    "rtmp",
+    "rtsp",
+    "webrtc",
+    "streaming",
+    "hls",
+    "mjpeg",
+    "homekit",
+    "media-server",
+    "rtsp-server",
+    "mp4",
+    "onvif",
+    "golang",
+    "camera",
+    "ip-camera",
+    "low-latency",
+    "rtp",
+    "self-hosted",
+    "video-streaming"
+  ],
+  "notePath": "notes/Backend-Framework.md",
+  "createdAt": "2026-12-18T21:50:38.609Z"
+}
