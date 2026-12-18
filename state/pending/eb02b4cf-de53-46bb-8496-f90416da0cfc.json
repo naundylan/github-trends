@@ -1,0 +1,40 @@
+{
+  "id": "eb02b4cf-de53-46bb-8496-f90416da0cfc",
+  "repo": "lexmount/moli",
+  "url": "https://github.com/lexmount/moli",
+  "category": "AI Agent/Automation",
+  "summary": "Moli là trình duyệt headless nhẹ và nhanh viết bằng Rust, được thiết kế cho các tác vụ AI agent, tự động hóa browser và web scraping cao hiệu quả.",
+  "usecases": [
+    "Tự động hóa tương tác web và thu thập dữ liệu cho các ứng dụng AI agent.",
+    "Thay thế Playwright/Selenium với tốc độ cao hơn và tài nguyên thấp hơn cho web scraping quy mô lớn.",
+    "Xây dựng công cụ kiểm thử tự động cho ứng dụng web trong môi trường headless."
+  ],
+  "ideas": [
+    "Kết hợp Moli với các agent LLM để thực hiện tác vụ browser phức tạp như đặt vé, điền form tự động.",
+    "Sử dụng Moli làm nền tảng cho cloud browser riêng tư an toàn cho doanh nghiệp.",
+    "Phát triển extension tự động hóa cho các tác vụ lặp lại trong web mà không cần trình duyệt truyền thống."
+  ],
+  "stars": 25273,
+  "starsToday": 37,
+  "language": "Rust",
+  "topics": [
+    "browser",
+    "rust",
+    "servo",
+    "browser-automation",
+    "playwright",
+    "ai-agents",
+    "ai-tools",
+    "cloud-browser",
+    "puppeteer",
+    "web-crawler",
+    "web-crawling",
+    "web-scraper",
+    "web-scraping",
+    "kitesurf",
+    "headless",
+    "headless-browser"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-18T17:18:20.591Z"
+}

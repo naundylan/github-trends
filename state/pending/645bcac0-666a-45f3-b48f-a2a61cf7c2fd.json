@@ -1,0 +1,37 @@
+{
+  "id": "645bcac0-666a-45f3-b48f-a2a61cf7c2fd",
+  "repo": "NVIDIA/physicsnemo",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "category": "AI/LLM",
+  "summary": "PhysicsNeMo là một framework mã nguồn mở cho NVIDIA để nghiên cứu, triển khai, huấn luyện và triển khai các mô hình Physics-AI tiên tiến, hỗ trợ mô phỏng vật lý và học máy khoa học bằng PyTorch.",
+  "usecases": [
+    "Huấn luyện mô hình vật lý học máy để dự báo thời tiết và kỹ thuật cấu trúc.",
+    "Nghiên cứu các phương pháp PDE và CFD dựa trên AI để mô phỏng dòng chảy và hiện tượng vật lý.",
+    "Triển khai các mô hình Physics-AI vào sản xuất cho mô phỏng kỹ thuật thực tế."
+  ],
+  "ideas": [
+    "Kết hợp PhysicsNeMo với mô hình thời tiết để tạo hệ thống dự báo chính xác hơn cho biến đổi khí hậu.",
+    "Sử dụng framework này để phát triển mô phỏng vật lý trong không gian ảo dựa trên AI.",
+    "Tích hợp với CAD/CAM để tự động hóa thiết kế cấu trúc dựa trên luật vật lý."
+  ],
+  "stars": 3738,
+  "starsToday": 37,
+  "language": "Python",
+  "topics": [
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "physics",
+    "pytorch",
+    "nvidia-warp",
+    "cfd",
+    "pde",
+    "physics-ai",
+    "scientific-machine-learning",
+    "sciml",
+    "weather",
+    "structural-engineering"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-18T17:18:20.591Z"
+}

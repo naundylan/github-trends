@@ -1,0 +1,34 @@
+{
+  "id": "bea160dd-a37d-4458-829a-59f37ca1e7bb",
+  "repo": "mbillow/localthings",
+  "url": "https://github.com/mbillow/localthings",
+  "category": "Embedded/IoT",
+  "summary": "Thành phần tùy chỉnh Home Assistant cho phép kiểm soát thiết bị Samsung qua mạng nội bộ mà không cần tài khoản đám mây.",
+  "usecases": [
+    "Tự động hóa điều khiển tivi, lò vi sóng Samsung trong hệ thống nhà thông minh",
+    "Truy cập và quản lý thiết bị Samsung an toàn trong LAN mà không đi qua server đám mây",
+    "Kết hợp với rule Home Assistant để kích hoạt tự động dựa trên thời gian hoặc cảm biến"
+  ],
+  "ideas": [
+    "Mở rộng hỗ trợ cho các thương hiệu điện gia dụng khác thông qua giao thức CoAP",
+    "Tích hợp với voice assistant Home Assistant để điều khiển bằng giọng nói",
+    "Phát triển dashboard tùy chỉnh theo dõi trạng thái thiết bị Samsung theo thời thực"
+  ],
+  "stars": 1886,
+  "starsToday": 51,
+  "language": "Python",
+  "topics": [
+    "custom-component",
+    "hacs",
+    "hacs-integration",
+    "home-assistant",
+    "home-automation",
+    "samsung",
+    "smartthings",
+    "coap-protocol",
+    "coap-server",
+    "dtls"
+  ],
+  "notePath": "notes/Embedded-IoT.md",
+  "createdAt": "2026-12-18T17:18:20.591Z"
+}

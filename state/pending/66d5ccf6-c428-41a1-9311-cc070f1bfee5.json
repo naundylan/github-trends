@@ -1,0 +1,31 @@
+{
+  "id": "66d5ccf6-c428-41a1-9311-cc070f1bfee5",
+  "repo": "oxc-project/oxc",
+  "url": "https://github.com/oxc-project/oxc",
+  "category": "Developer Tool",
+  "summary": "Oxc là bộ công cụ hiệu suất cao viết bằng Rust cho JavaScript/TypeScript, bao gồm parser, linter, minifier và transpiler.",
+  "usecases": [
+    "Thay thế ESLint/Terser với tốc độ cao hơn trong dự án lớn",
+    "Tích hợp vào pipeline CI/CD để kiểm tra và tối ưu code tự động",
+    "Cung cấp foundation cho các công cụ build custom như bundler hoặc IDE extension"
+  ],
+  "ideas": [
+    "Xây dựng trình soạn thảo code tùy chỉnh dựa trên parser Oxc",
+    "Tạo plugin tự động sửa lỗi và tối ưu cho framework JS/TX cụ thể",
+    "Kết hợp với AI để phân tích lỗi code và đề xuất fix"
+  ],
+  "stars": 23901,
+  "starsToday": 25,
+  "language": "Rust",
+  "topics": [
+    "compiler",
+    "javascript",
+    "linter",
+    "minifier",
+    "parser",
+    "typescript",
+    "transpiler"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-18T17:18:20.591Z"
+}
