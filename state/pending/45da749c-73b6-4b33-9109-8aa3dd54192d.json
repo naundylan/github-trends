@@ -1,0 +1,37 @@
+{
+  "id": "45da749c-73b6-4b33-9109-8aa3dd54192d",
+  "repo": "NVIDIA/physicsnemo",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "category": "Machine Learning",
+  "summary": "Framework mã nguồn mở cho nghiên cứu và triển khai các mô hình Physics-AI tiên tiến, cho phép máy học khoa học cho CFD, PDEs, thời tiết và kỹ thuật cấu trúc.",
+  "usecases": [
+    "Training AI models to solve partial differential equations (PDEs) for weather forecasting",
+    "Simulating structural engineering scenarios and material behavior under stress",
+    "Developing CFD (Computational Fluid Dynamics) models for fluid flow analysis"
+  ],
+  "ideas": [
+    "Combine with NVIDIA's Warp framework for GPU-accelerated physics-informed neural networks",
+    "Deploy as a service for engineering firms to simulate structural integrity without physical prototypes",
+    "Extend to multi-physics simulations coupling fluid dynamics with thermal and structural analysis"
+  ],
+  "stars": 3850,
+  "starsToday": 38,
+  "language": "Python",
+  "topics": [
+    "deep-learning",
+    "machine-learning",
+    "nvidia-gpu",
+    "physics",
+    "pytorch",
+    "nvidia-warp",
+    "cfd",
+    "pde",
+    "physics-ai",
+    "scientific-machine-learning",
+    "sciml",
+    "weather",
+    "structural-engineering"
+  ],
+  "notePath": "notes/Machine-Learning.md",
+  "createdAt": "2026-12-19T03:22:43.415Z"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "a1239759-edfa-4359-b455-5b5d61279960",
+  "repo": "mbillow/localthings",
+  "url": "https://github.com/mbillow/localthings",
+  "category": "Embedded/IoT",
+  "summary": "Localthings là tùy chỉnh Home Assistant cho phép kiểm soát các thiết bị Samsung qua mạng nội bộ, không cần cloud, sử dụng giao thức COAP và DTLS.",
+  "usecases": [
+    "Kiểm soát lạnh, giường nóng và các thiết bị gia dụng Samsung qua Home Assistant",
+    "Tích hợp thiết bị Samsung vào các quy tắc tự động hóa nhà thông minh",
+    "Quản lý và giám sát thiết bị IoT trong mạng nội bộ an toàn"
+  ],
+  "ideas": [
+    "Mở rộng hỗ trợ cho các thương hiệu điện gia dụng khác qua cùng giao thức COAP",
+    "Tích hợp với trợ lý giọng nói cho điều khiển bằng giọng nói",
+    "Phát triển API riêng cho truy cập từ xa an toàn qua VPN"
+  ],
+  "stars": 1899,
+  "starsToday": 48,
+  "language": "Python",
+  "topics": [
+    "custom-component",
+    "hacs",
+    "hacs-integration",
+    "home-assistant",
+    "home-automation",
+    "samsung",
+    "smartthings",
+    "coap-protocol",
+    "coap-server",
+    "dtls"
+  ],
+  "notePath": "notes/Embedded-IoT.md",
+  "createdAt": "2026-12-19T03:22:43.415Z"
+}

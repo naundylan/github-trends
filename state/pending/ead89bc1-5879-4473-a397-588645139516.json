@@ -1,0 +1,31 @@
+{
+  "id": "ead89bc1-5879-4473-a397-588645139516",
+  "repo": "getopenpost/openpost",
+  "url": "https://github.com/getopenpost/openpost",
+  "category": "Productivity/Personal Tool",
+  "summary": "Openpost là ứng dụng mã nguồn mở cho phép tạo, lịch trình và theo dõi bài đăng trên mạng xã hội, hỗ trợ self-hosted hoặc hosted.",
+  "usecases": [
+    "Quản lý và lịch trình bài đăng cho mạng xã hội cho doanh nghiệp nhỏ",
+    "Tự động hóa đăng bài cho tác giả nội dung độc lập",
+    "Giải pháp self-hosted cho đội ngũ muốn kiểm soát dữ liệu hoàn toàn"
+  ],
+  "ideas": [
+    "Kết hợp API thống kê để theo dõi hiệu quả bài viết",
+    "Xây dựng ứng dụng companion mobile để quản lý trên đi lại",
+    "Tạo plugin cho CMS để xuất bài viết tự động lên openpost"
+  ],
+  "stars": 1166,
+  "starsToday": 23,
+  "language": "Go",
+  "topics": [
+    "golang",
+    "svelte",
+    "automation",
+    "self-hosted",
+    "content-creation",
+    "mcp-server",
+    "social-media-scheduler"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-19T03:22:43.415Z"
+}

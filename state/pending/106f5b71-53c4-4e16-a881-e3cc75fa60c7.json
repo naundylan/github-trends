@@ -1,0 +1,39 @@
+{
+  "id": "106f5b71-53c4-4e16-a881-e3cc75fa60c7",
+  "repo": "gofiber/fiber",
+  "url": "https://github.com/gofiber/fiber",
+  "category": "Web Framework",
+  "summary": "Fiber là một web framework nhanh (high-performance) cho Go, được thiết kế theo mô hình Express.js, cung cấp routing, middleware và hiệu suất cao cho việc xây dựng API và web applications.",
+  "usecases": [
+    "Xây dựng RESTful API với tốc độ và overhead thấp cho ứng dụng doanh nghiệp.",
+    "Tạo web server với middleware tùy chỉnh cho xác thực, logging và CORS.",
+    "Xây dựng microservices với thời gian phản hồi nhanh và quản lý kết nối hiệu quả."
+  ],
+  "ideas": [
+    "Kết hợp với Go chi tiết để xây dựng serverless functions có performance cao.",
+    "Sử dụng làm foundation cho dashboard real-time với WebSocket integration.",
+    "Tích hợp với database ORM như GORM để tạo CRUD API nhanh chóng."
+  ],
+  "stars": 41092,
+  "starsToday": 209,
+  "language": "Go",
+  "topics": [
+    "go",
+    "golang",
+    "fiber",
+    "web",
+    "fast",
+    "flexible",
+    "friendly",
+    "rest-api",
+    "performance",
+    "nodejs",
+    "express",
+    "framework",
+    "expressjs",
+    "hacktoberfest",
+    "hacktoberfest2020"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-19T03:22:43.415Z"
+}

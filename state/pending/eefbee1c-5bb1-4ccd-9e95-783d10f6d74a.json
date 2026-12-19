@@ -1,0 +1,40 @@
+{
+  "id": "eefbee1c-5bb1-4ccd-9e95-783d10f6d74a",
+  "repo": "lexmount/moli",
+  "url": "https://github.com/lexmount/moli",
+  "category": "AI Agent/Automation",
+  "summary": "Trình duyệt headless tối ưu cho AI agents, xây dựng bằng Rust đảm bảo hiệu suất cao và tương thích với Playwright/Puppeteer.",
+  "usecases": [
+    "AI agent web automation and interaction with DOM elements",
+    "High-performance web scraping and data extraction at scale",
+    "Cloud-based browser automation for AI-powered testing and crawling"
+  ],
+  "ideas": [
+    "Integrate with LangChain or similar AI agent frameworks to enable autonomous web navigation",
+    "Build a serverless AI browsing service for real-time web data gathering",
+    "Combine with Rust-based AI tooling to create a lightweight AI browser extension for privacy-focused automation"
+  ],
+  "stars": 25248,
+  "starsToday": 39,
+  "language": "Rust",
+  "topics": [
+    "browser",
+    "rust",
+    "servo",
+    "browser-automation",
+    "playwright",
+    "ai-agents",
+    "ai-tools",
+    "cloud-browser",
+    "puppeteer",
+    "web-crawler",
+    "web-crawling",
+    "web-scraper",
+    "web-scraping",
+    "kitesurf",
+    "headless",
+    "headless-browser"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-19T03:22:43.415Z"
+}

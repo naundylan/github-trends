@@ -1,0 +1,35 @@
+{
+  "id": "732821a6-8110-4ee6-9ad2-a0c715670031",
+  "repo": "skydive-project/skydive",
+  "url": "https://github.com/skydive-project/skydive",
+  "category": "Networking",
+  "summary": "Skydive là công cụ phân tích mạng thời thực mở nguồn cho phép theo dõi topology, giao thức và lưu lượng трафик trong môi trường mạng phức tạp.",
+  "usecases": [
+    "Phân tích topology mạng doanh nghiệp trong thời gian thực",
+    "Giám sát và theo dõi lưu lượng трафик và metrics mạng",
+    "Debug và phân tích giao thức mạng sử dụng pcap và eBPF"
+  ],
+  "ideas": [
+    "Tích hợp với Grafana/Prometheus để trực quan hóa dữ liệu mạng",
+    "Phát triển plugin kiểm tra mạng cho Kubernetes clusters",
+    "Tạo dashboard tùy chỉnh cho các tình huống bảo mật mạng"
+  ],
+  "stars": 3103,
+  "starsToday": 59,
+  "language": "Go",
+  "topics": [
+    "networking",
+    "network-topology",
+    "flow",
+    "monitoring",
+    "traffic-analysis",
+    "traffic-monitoring",
+    "metrics",
+    "packet-sniffer",
+    "packet-analyzer",
+    "pcap",
+    "ebpf"
+  ],
+  "notePath": "notes/Networking.md",
+  "createdAt": "2026-12-19T03:22:43.415Z"
+}
