@@ -1,0 +1,23 @@
+{
+  "id": "25dcd845-a2f0-4c09-b434-2d72df2f2e86",
+  "repo": "antirez/ds4",
+  "url": "https://github.com/antirez/ds4",
+  "category": "AI/LLM",
+  "summary": "Trình inference local cao hiệu suất cho phép chạy các mô hình DeepSeek 4 Flash và PRO trên phần cứng Metal, CUDA và ROCm.",
+  "usecases": [
+    "Chạy các mô hình ngôn ngữ lớn trên macOS (Metal) cho ứng dụng đòi bảo mật dữ liệu.",
+    "Tăng tốc inference AI trong các cụm on-premise GPU sử dụng CUDA NVIDIA.",
+    "Cho phép phục vụ model AI có trễ thấp trên phần cứng ROCm AMD để tính chi phí hiệu quả."
+  ],
+  "ideas": [
+    "Tích hợp với Ollama hoặc LM Studio để mở rộng tương thích model và truy cập UI.",
+    "Xây dựng ứng dụng chatbot desktop chạy hoàn toàn offline dùng engine này.",
+    "Tối ưu cho thiết bị edge bằng cách lượng tử hóa model chạy trên GPU tiêu dùng dùng ds4."
+  ],
+  "stars": 24850,
+  "starsToday": 95,
+  "language": "C",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-19T23:43:01.159Z"
+}

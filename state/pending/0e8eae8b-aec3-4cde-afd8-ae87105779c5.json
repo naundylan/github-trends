@@ -1,0 +1,37 @@
+{
+  "id": "0e8eae8b-aec3-4cde-afd8-ae87105779c5",
+  "repo": "openbq-org/OpenBB",
+  "url": "https://github.com/openbq-org/OpenBB",
+  "category": "AI/LLM",
+  "summary": "Nền tảng dữ liệu mở cho nhà phân tích, quants và AI agents, cung cấp công cụ cho tài chính lượngitative, giao dịch chứng khoán và đa dạng như crypto, equity và derivatives.",
+  "usecases": [
+    "Phân tích dữ liệu tài chính và dự báo thị trường chứng khoán bằng AI.",
+    "Tạo các tác nhân AI tự động cho giao dịch crypto và derivatives.",
+    "Tổng hợp và trực quan hóa dữ liệu kinh tế và tài chính từ nhiều nguồn."
+  ],
+  "ideas": [
+    "Kết hợp với dữ liệu thời thực để tạo dashboard AI cá nhân cho đầu tư viên.",
+    "Triển khai assistant AI trên thiết bị di động thực thi lệnh giao dịch dựa trên lượngitative.",
+    "Xây dựng mạng lưới tác nhân AI phân tán cho arbitrage cross-sàn crypto."
+  ],
+  "stars": 76600,
+  "starsToday": 86,
+  "language": "Python",
+  "topics": [
+    "python",
+    "machine-learning",
+    "finance",
+    "stocks",
+    "quantitative-finance",
+    "economics",
+    "crypto",
+    "openbb",
+    "ai",
+    "derivatives",
+    "equity",
+    "fixed-income",
+    "options"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-19T23:43:01.159Z"
+}

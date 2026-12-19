@@ -1,0 +1,43 @@
+{
+  "id": "2ad675b4-aa90-422b-bae7-3fbd478f63cb",
+  "repo": "cube-js/cube",
+  "url": "https://github.com/cube-js/cube",
+  "category": "AI/LLM",
+  "summary": "Lớp ngữ nghĩa mã nguồn mở cho AI, BI và analytics nhúng, chuyển đổi truy vấn ngôn ngữ tự nhiên hoặc công cụ thành SQL tối ưu cho các cơ sở dữ liệu chính.",
+  "usecases": [
+    "Cho phép các AI agent tạo câu SQL chính xác từ các yêu cầu ngôn ngữ tự nhiên cho dữ liệu kinh doanh.",
+    "Nhúng các dashboard analytics vào sản phẩm SaaS mà không cần viết logic truy vấn backend.",
+    "Cung cấp lớp métriques thống nhất cho báo cáo KPI đồng nhất qua Tableau, PowerBI và các ứng dụng AI tùy chỉnh."
+  ],
+  "ideas": [
+    "Kết hợp với vector database để hỗ trợ generation tăng truy vấn (RAG) trên dữ liệu doanh nghiệp.",
+    "Dùng làm lớp trung gian để tự động tạo các endpoint TypeScript và API từ mô hình ngữ nghĩa.",
+    "Tích hợp với nền tảng AI hội thoại để người dùng khám phá dữ liệu qua chat mà không cần biết SQL."
+  ],
+  "stars": 21622,
+  "starsToday": 113,
+  "language": "Rust",
+  "topics": [
+    "analytics",
+    "cube",
+    "postgresql",
+    "mysql",
+    "bigquery",
+    "sql",
+    "rust",
+    "headless-bi",
+    "semantic-layer",
+    "databricks",
+    "snowflake",
+    "business-intelligence",
+    "businessintelligence",
+    "embedded-analytics",
+    "bi",
+    "agentic-analytics",
+    "conversational-analytics",
+    "agents",
+    "ai"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-19T23:43:01.159Z"
+}

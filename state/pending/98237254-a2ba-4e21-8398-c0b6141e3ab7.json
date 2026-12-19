@@ -1,0 +1,30 @@
+{
+  "id": "98237254-a2ba-4e21-8398-c0b6141e3ab7",
+  "repo": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "category": "AI Agent/Automation",
+  "summary": "Tạo video launch cinematic và motion design từ code, tự động hóa bằng AI agent kết hợp Remotion.",
+  "usecases": [
+    "Sinh video giới thiệu sản phẩm cho developer portfolio và release notes.",
+    "Tích hợp vào pipeline CI/CD để tự động tạo video khi deploy dự án mới.",
+    "Tạo nội dung video cho marketing cá nhân hoặc open-source dự án."
+  ],
+  "ideas": [
+    "Kết hợp Claude Code để sinh video dựa trên commit history và thay đổi code.",
+    "Tự động tạo thumbnail video động cho các repo trên GitHub Actions.",
+    "Xây dựng hệ thống sinh video cho các dự án theo chủ đề hoặc tech stack."
+  ],
+  "stars": 5263,
+  "starsToday": 1319,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-19T23:43:01.158Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "8c929977-9f80-4680-896e-eb55f6f5c369",
+  "repo": "Anil-matcha/open-skydive",
+  "url": "https://github.com/Anil-matcha/open-skydive",
+  "category": "AI Agent/Automation",
+  "summary": "Open-SkyDive là agent mã nguồn mở kết hợp giọng nói và màn hình, cho phép kiểm soát và tương tác với macOS thông qua lệnh thoại và LLM.",
+  "usecases": [
+    "Tự động hóa tác vụ desktop trên macOS bằng lệnh giọng nói.",
+    "Hỗ trợ điều khiển ứng dụng và tìm kiếm thông qua voice command kết hợp LLM.",
+    "Tạo assistant cá nhân tự động hóa quy trình làm việc cho developers hoặc người dùng nâng cao."
+  ],
+  "ideas": [
+    "Kết hợp với thiết bị IoT để điều khiển nhà thông minh bằng giọng nói.",
+    "Phát triển chế độ offline-first sử dụng local LLM trên máy khách.",
+    "Tích hợp với các nền tảng làm việc từ xa để tự động hóa presentation hoặc tương tác trình chiếu."
+  ],
+  "stars": 4261,
+  "starsToday": 129,
+  "language": "Python",
+  "topics": [
+    "ai-agent",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "computer-use",
+    "deepseek",
+    "desktop-automation",
+    "gemini",
+    "llm",
+    "local-llm",
+    "macos",
+    "mcp",
+    "ollama",
+    "open-source",
+    "openai",
+    "openrouter",
+    "skydive",
+    "skydive-alternative",
+    "voice-assistant",
+    "voice-control"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-19T23:43:01.159Z"
+}
