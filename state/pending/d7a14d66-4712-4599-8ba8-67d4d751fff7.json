@@ -1,0 +1,23 @@
+{
+  "id": "d7a14d66-4712-4599-8ba8-67d4d751fff7",
+  "repo": "betterleaks/betterleaks",
+  "url": "https://github.com/betterleaks/betterleaks",
+  "category": "Security/Pentest",
+  "summary": "betterleaks là một công cụ dựa trên Go để tìm và quét các bí mật bị rò rỉ, như khóa API và mật khẩu, trong các repository để ngăn chặn truy cập trái phép.",
+  "usecases": [
+    "Nhật ký bảo mật để xác định và xoá khóa API và mật khẩu bị rò rỉ trong mã nguồn.",
+    "Tích hợp vào pipeline CI/CD để잡 bắt rò rỉ bí mật trước khi triển khai.",
+    "Phản ứng sự cố để đánh giá phạm vi các bí mật bị lộ trong một vụ breach."
+  ],
+  "ideas": [
+    "Mở rộng hỗ trợ định dạng bí mật cụ thể cho cloud (AWS, GCP, Azure) với quy trình tự động thu hồi.",
+    "Xây dựng bảng điều khiển cộng tác cho đội ngũ theo dõi và khắc phục rò rỉ bí mật theo thời gian thực.",
+    "Kết hợp với các nền quản lý bí mật như HashiCorp Vault để tự động hóa quá trình khắc phục."
+  ],
+  "stars": 3580,
+  "starsToday": 128,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-19T20:53:16.768Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "719acd6c-f966-4b8d-80ba-9c961de4b4c1",
+  "repo": "westpoint-io/mimik",
+  "url": "https://github.com/westpoint-io/mimik",
+  "category": "Developer Tool",
+  "summary": "Trình mở rộng trình duyệt và ứng dụng máy tính để bàn chuyển các thao tác nhấp chuột thành hướng dẫn từng bước kèm ảnh chụp màn hình chú thích, hỗ trợ tạo tài liệu trực tuyến.",
+  "usecases": [
+    "Tạo hướng dẫn sử dụng phần mềm cho nhân viên mới trong doanh nghiệp",
+    "Ghi lại quy trình làm việc và chia sẻ kiến thức nội bộ nhóm",
+    "Tutorial sản phẩm hoặc hướng dẫn khắc phục sự cố cho khách hàng"
+  ],
+  "ideas": [
+    "Kết hợp AI tự động viết mô tả chi tiết từng bước từ ảnh chụp màn hình",
+    "Tích hợp vào hệ thống quản lý kiến thức nội bộ để tạo wiki tự động",
+    "Phát triển plugin hỗ trợ khách hàng tự động tạo hướng dẫn khắc phục sự cố"
+  ],
+  "stars": 2701,
+  "starsToday": 261,
+  "language": "TypeScript",
+  "topics": [
+    "browser-extension",
+    "chrome-extension",
+    "documentation",
+    "firefox-extension",
+    "local-first",
+    "manifest-v3",
+    "privacy-first",
+    "productivity",
+    "react",
+    "screenshot",
+    "step-by-step-guide",
+    "tutorial",
+    "typescript",
+    "workflow",
+    "wxt",
+    "guide-generator"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-19T20:53:16.768Z"
+}

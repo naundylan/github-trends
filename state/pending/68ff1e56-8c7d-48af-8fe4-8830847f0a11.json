@@ -1,0 +1,35 @@
+{
+  "id": "68ff1e56-8c7d-48af-8fe4-8830847f0a11",
+  "repo": "AienTech/dossier",
+  "url": "https://github.com/AienTech/dossier",
+  "category": "Other",
+  "summary": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+  "usecases": [
+    "Khám phá và đánh giá AienTech/dossier cho các dự án phần mềm phù hợp.",
+    "Tham khảo cách dự án được tổ chức và triển khai."
+  ],
+  "ideas": [
+    "Kết hợp dự án này với các công cụ AI hoặc automation để xây dựng workflow mới.",
+    "Phân tích source code để tìm các thành phần có thể tái sử dụng trong dự án khác."
+  ],
+  "stars": 6167,
+  "starsToday": 125,
+  "language": "TypeScript",
+  "topics": [
+    "caprover",
+    "cover-letter",
+    "docker",
+    "job-application-tracker",
+    "job-search",
+    "llm",
+    "local-llm",
+    "nextjs",
+    "ollama",
+    "postgresql",
+    "resume",
+    "self-hosted",
+    "typescript"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-19T20:53:16.768Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "a3fe208f-4be5-49b2-a758-aa3685d29232",
+  "repo": "seemoo-lab/openhaystack",
+  "url": "https://github.com/seemoo-lab/openhaystack",
+  "category": "Embedded/IoT",
+  "summary": "Khung công cụ cho phép xây dựng thiết bị theo dõi cá nhân kiểu AirTag sử dụng mạng Find My của Apple với định vị Bluetooth offline.",
+  "usecases": [
+    "Theo dõi khóa, ví hoặc đồ dùng cá nhân qua ứng dụng Find My trên iPhone/iPad.",
+    "Xây dựng thiết bị theo dõi cá nhân tùy chỉnh với phần cứng microcontroller.",
+    "Sử dụng mạng Find My toàn cầu để giảm phụ thuộc vào thiết bị Apple riêng."
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng định vị khác (như Google Find My Device) để đa nền tảng.",
+    "Áp dụng trong quản lý tài sản cho doanh nghiệp nhỏ không dùng giải pháp thương mại.",
+    "Phát triển ứng dụng theo dõi kết hợp với thiết bị đeoables Bluetooth Low Energy."
+  ],
+  "stars": 14896,
+  "starsToday": 189,
+  "language": "Swift",
+  "topics": [
+    "apple",
+    "offline-finding",
+    "bluetooth",
+    "microbit",
+    "location-tracker",
+    "macos",
+    "find-my",
+    "airtag",
+    "reverse-engineering"
+  ],
+  "notePath": "notes/Embedded-IoT.md",
+  "createdAt": "2026-12-19T20:53:16.768Z"
+}

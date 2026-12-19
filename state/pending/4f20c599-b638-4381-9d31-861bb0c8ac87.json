@@ -1,0 +1,23 @@
+{
+  "id": "4f20c599-b638-4381-9d31-861bb0c8ac87",
+  "repo": "tobi/qmd",
+  "url": "https://github.com/tobi/qmd",
+  "category": "CLI Tool",
+  "summary": "CLI tìm kiếm địa phương cho tài liệu và knowledge bases, hỗ trợ index ngữ nghĩa và theo dõi các phương pháp SOTA.",
+  "usecases": [
+    "Truy xuất nhanh thông tin từ kho file markdown cục bộ",
+    "Quản lý và tìm kiếm kiến thức cho dự án ghi chú cá nhân",
+    "Tìm code snippets hoặc tài liệu mà không cần kết nối mạng"
+  ],
+  "ideas": [
+    "Tích hợp với LLM để tạo câu trả lời dựa trên kết quả tìm kiếm",
+    "Phát triển ứng dụng desktop GUI bao bọc chức năng CLI",
+    "Hỗ trợ multi-user knowledge base sync qua cloud storage"
+  ],
+  "stars": 32144,
+  "starsToday": 22,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-19T20:53:16.768Z"
+}

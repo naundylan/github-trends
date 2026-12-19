@@ -1,0 +1,28 @@
+{
+  "id": "74b44a79-0b47-4e91-af12-f65e1dbe2792",
+  "repo": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "category": "Computer Vision",
+  "summary": "Hệ sinh thái mã nguồn mở các mô hình người tham số và stack nhận thức, bắt đầu với GNM Head, tập trung vào mô hình hóa khuôn mặt người số.",
+  "usecases": [
+    "Tạo avatar số và nhân vật 3D cho trò chơi, phim ảnh",
+    "Phân tích và tái tạo khuôn mặt từ ảnh hoặc video đầu vào",
+    "Xây dựng công cụ thử makeup hoặc chỉnh sửa dung mạo AR"
+  ],
+  "ideas": [
+    "Kết hợp với mô hình AI sinh hình để tạo nhân vật 3D từ mô tả văn bản",
+    "Tích hợp vào hệ thống xác thực sinh trắc học khuôn mặt bảo mật",
+    "Phát triển ứng dụng mạng xã hội cho phép người dùng tạo bản nhân bản số cá nhân hóa"
+  ],
+  "stars": 2800,
+  "starsToday": 329,
+  "language": "Python",
+  "topics": [
+    "3dmm",
+    "gnm",
+    "parametric-model",
+    "digital-human"
+  ],
+  "notePath": "notes/Computer-Vision.md",
+  "createdAt": "2026-12-19T20:53:16.768Z"
+}

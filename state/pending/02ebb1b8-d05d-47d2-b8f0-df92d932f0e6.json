@@ -1,0 +1,44 @@
+{
+  "id": "02ebb1b8-d05d-47d2-b8f0-df92d932f0e6",
+  "repo": "CloakHQ/CloakBrowser",
+  "url": "https://github.com/CloakHQ/CloakBrowser",
+  "category": "AI Agent/Automation",
+  "summary": "CloakBrowser là một trình duyệt Chromium giấu nắp giúp vượt qua các kiểm tra phát hiện bot, hoạt động như một thay thế drop-in cho Playwright với patches cấp nguồn để tự động hóa web không bị phát hiện.",
+  "usecases": [
+    "Trích dữ liệu web quy mô lớn vượt qua các thử thách Cloudflare và CAPTCHA.",
+    "Tương tác và duyệt web bởi các AI agent mà không bị chặn bởi hệ thống chống bot.",
+    "Chạy thử nghiệm tự động web từ môi trường mô phỏng hành vi người dùng thực tế trong khi tránh được phát hiện."
+  ],
+  "ideas": [
+    "Kết hợp với các agent dựa trên LLM để duyệt web tự chủ và trích xuất dữ liệu.",
+    "Tạo cơ sở hạ tầng trích xuất phân tán, không phát hiện bằng cách kết hợp với mạng proxy.",
+    "Phát triển tiện trình trình duyệt bảo vệ dấu vân tay người dùng trên các trang web."
+  ],
+  "stars": 36194,
+  "starsToday": 165,
+  "language": "Python",
+  "topics": [
+    "anti-detect",
+    "bot-detection",
+    "browser-automation",
+    "chromium",
+    "cloudflare",
+    "fingerprint",
+    "playwright",
+    "recaptcha",
+    "stealth-browser",
+    "web-scraping",
+    "ai-agents",
+    "antidetect-browser",
+    "captcha-bypass",
+    "cloudflare-bypass",
+    "headless-browser",
+    "puppeteer",
+    "python",
+    "selenium",
+    "undetected",
+    "webscraping"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-19T20:53:16.768Z"
+}

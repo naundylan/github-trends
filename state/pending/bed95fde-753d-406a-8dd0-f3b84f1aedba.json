@@ -1,0 +1,33 @@
+{
+  "id": "bed95fde-753d-406a-8dd0-f3b84f1aedba",
+  "repo": "skydive-project/skydive",
+  "url": "https://github.com/skydive-project/skydive",
+  "category": "Other",
+  "summary": "An open source real-time network topology and protocols analyzer",
+  "usecases": [
+    "Khám phá và đánh giá skydive-project/skydive cho các dự án phần mềm phù hợp.",
+    "Tham khảo cách dự án được tổ chức và triển khai."
+  ],
+  "ideas": [
+    "Kết hợp dự án này với các công cụ AI hoặc automation để xây dựng workflow mới.",
+    "Phân tích source code để tìm các thành phần có thể tái sử dụng trong dự án khác."
+  ],
+  "stars": 3123,
+  "starsToday": 33,
+  "language": "Go",
+  "topics": [
+    "networking",
+    "network-topology",
+    "flow",
+    "monitoring",
+    "traffic-analysis",
+    "traffic-monitoring",
+    "metrics",
+    "packet-sniffer",
+    "packet-analyzer",
+    "pcap",
+    "ebpf"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-19T20:53:16.768Z"
+}
