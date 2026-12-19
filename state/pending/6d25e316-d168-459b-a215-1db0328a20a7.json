@@ -1,0 +1,28 @@
+{
+  "id": "6d25e316-d168-459b-a215-1db0328a20a7",
+  "repo": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "category": "Computer Vision",
+  "summary": "GNM là một hệ sinh thái mở nguồn cho các mô hình con người parametric và các stack nhận thức, bắt đầu từ mô hình GNM Head, tập trung vào tạo ra các mô hình số nhân thể có thể điều chỉnh và các stack nhận thức cho ứng dụng số.",
+  "usecases": [
+    "Tạo ra các avatar 3D thựcistice cho hội họp trực tuyến và game.",
+    "Phát triển các ứng dụng y tế phân tích tư thế và chuyển động cơ thể.",
+    "Nghiên cứu và tạo ra các nhân bản số cho các thử nghiệm ảo trong ngành thời trang và thiết kế."
+  ],
+  "ideas": [
+    "Kết hợp với ARKit/ARCore để tạo ra các nhân vật augmented reality tương tác trong thời gian thực.",
+    "Sử dụng trong chẩn đoán y tế từ hình ảnh chụp để tạo mô hình 3D khớp với cơ thể bệnh nhân.",
+    "Phát triển một nền tảng tạo ra các nhân vật game tự động từ ảnh người dùng."
+  ],
+  "stars": 2286,
+  "starsToday": 329,
+  "language": "Python",
+  "topics": [
+    "3dmm",
+    "gnm",
+    "parametric-model",
+    "digital-human"
+  ],
+  "notePath": "notes/Computer-Vision.md",
+  "createdAt": "2026-12-19T11:20:01.514Z"
+}

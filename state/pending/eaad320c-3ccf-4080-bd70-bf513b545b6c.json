@@ -1,0 +1,35 @@
+{
+  "id": "eaad320c-3ccf-4080-bd70-bf513b545b6c",
+  "repo": "ahujasid/mcp-for-blender",
+  "url": "https://github.com/ahujasid/mcp-for-blender",
+  "category": "Desktop App",
+  "summary": "một plugin cộng đồng cho Blender cho phép điều khiển phần mềm 3D bằng LLM qua lệnh ngôn ngữ tự nhiên, không liên quan đến Foundations chính thức",
+  "usecases": [
+    "tự động tạo và sửa đổi mô hình 3D thông qua lệnh ngôn ngữ tự nhiên trong Blender",
+    "tích hợp với quy trình làm việc AI để tạo nội dung trực quan nhanh chóng mà không cần thao tác thủ công",
+    "giúp người dùng không chuyên lập trình tạo dựng scènes 3D bằng cách mô tả mong muốn bằng tiếng Việt/English"
+  ],
+  "ideas": [
+    "kết hợp với text-to-3D workflow để tạo ra hoàn cảnh hoàn chỉnh từ prompt đơn giản",
+    "phát chế chế độ 'voice-controlled' Blender cho artists đang làm việc",
+    "tạo ra hệ thống plugin mở cho phép các LLM khác (như Claude, Gemini) kết nối qua MCP protocol"
+  ],
+  "stars": 39999,
+  "starsToday": 197,
+  "language": "Python",
+  "topics": [
+    "3d-modeling",
+    "ai",
+    "blender",
+    "blender-addon",
+    "claude",
+    "generative-ai",
+    "llm",
+    "mcp",
+    "model-context-protocol",
+    "python",
+    "blender-mcp"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-19T11:20:01.514Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "624b6e48-1ac3-435e-9d62-c50625b8efd7",
+  "repo": "FortoGraphy/prism-download-manager",
+  "url": "https://github.com/FortoGraphy/prism-download-manager",
+  "category": "Productivity/Personal Tool",
+  "summary": "Trình quản lý tải xuống đa nền tảng thay thế IDM, hỗ trợ video, MP3, torrent và tích hợp trình duyệt với khôi phục an toàn khi crash.",
+  "usecases": [
+    "Tải xuống các tệp lớn với tốc độ kết nối cao",
+    "Lưu video và âm nhạc từ YouTube và các trang web khác",
+    "Khôi phục lại các tải xuống bị ngắt do restart hoặc crash"
+  ],
+  "ideas": [
+    "Tích hợp gợi ý nội dung có thể tải bằng AI",
+    "Xây dựng tiện ích trình duyệt tự động phát hiện và tải media",
+    "Tạo tính năng đồng bộ lịch sử tải xuống lên đám mây cho nhiều thiết bị"
+  ],
+  "stars": 5782,
+  "starsToday": 236,
+  "language": "Rust",
+  "topics": [
+    "bittorrent",
+    "browser-extension",
+    "cross-platform",
+    "download-manager",
+    "downloader",
+    "idm-alternative",
+    "open-source",
+    "rust",
+    "tauri",
+    "youtube-downloader",
+    "download-accelerator",
+    "huggingface",
+    "internet-download-manager",
+    "linux",
+    "macos",
+    "tauri-app",
+    "torrent-client",
+    "video-downloader",
+    "windows",
+    "yt-dlp"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-19T11:20:01.514Z"
+}

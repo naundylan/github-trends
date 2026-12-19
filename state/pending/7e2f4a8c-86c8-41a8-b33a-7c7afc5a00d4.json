@@ -1,0 +1,31 @@
+{
+  "id": "7e2f4a8c-86c8-41a8-b33a-7c7afc5a00d4",
+  "repo": "p-e-w/heretic",
+  "url": "https://github.com/p-e-w/heretic",
+  "category": "AI/LLM",
+  "summary": "một dự án training-free để sửa đổi ngôn ngữ mô hình: loại bỏ kiểm duyệt, giảm 'slop', giảm sycophancy và các hành vi không mong muốn khác, cung cấp cách tiếp cận tùy chỉnh hành vi LLM mà không cần fine-tuning",
+  "usecases": [
+    "tạo ra các mô hình ngôn ngữ tuân theo các chính sách nội dung cụ thể hoặc thoát khỏi kiểm duyệt mặc định",
+    "giảm thiểu các phản hồi thiên kiến hoặc phục vụ ý kiến (sycophancy) trong ứng dụng AI",
+    "tối ưu hóa hiệu suất bằng cách tránh chi phí fine-tuning khi muốn thay đổi hành vi mô hình"
+  ],
+  "ideas": [
+    "kết hợp với retrieval-augmented generation (RAG) để kiểm soát nguồn thông tin",
+    "phát triển công cụ giao diện cho phép người dùng điều chỉnh 'censorship level' theo thời gian thực",
+    "áp dụng cho các mô hình LLM trên thiết bị di động/cục bộ để tuân thủ chính sách khu vực"
+  ],
+  "stars": 47901,
+  "starsToday": 218,
+  "language": "Python",
+  "topics": [
+    "abliteration",
+    "llm",
+    "transformer",
+    "censorship-resistance",
+    "censorship",
+    "anti-censorship",
+    "anticensorship"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-19T11:20:01.514Z"
+}

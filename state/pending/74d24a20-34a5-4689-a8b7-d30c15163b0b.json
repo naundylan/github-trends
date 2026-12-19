@@ -1,0 +1,33 @@
+{
+  "id": "74d24a20-34a5-4689-a8b7-d30c15163b0b",
+  "repo": "seemoo-lab/openhaystack",
+  "url": "https://github.com/seemoo-lab/openhaystack",
+  "category": "Developer Tool",
+  "summary": "Khung công cụ cho phép theo dõi thiết bị Bluetooth cá nhân qua mạng Find My của Apple, tương tự AirTag trên macOS và iOS.",
+  "usecases": [
+    "Theo dõi vật phẩm cá nhân sử dụng mạng Find My của Apple",
+    "Xây dựng phụ kiện Bluetooth theo dõi tùy chỉnh",
+    "Tích hợp vị trí ngoại tuyến vào ứng dụng macOS/iOS"
+  ],
+  "ideas": [
+    "Kết hợp với tự động hóa nhà thông minh để phát hiện có mặt",
+    "Tạo dịch vụ tìm vật thất lạc cho thú cưng",
+    "Phát triển ứng dụng theo dõi đa nền tảng dựa trên khung này"
+  ],
+  "stars": 14720,
+  "starsToday": 245,
+  "language": "Swift",
+  "topics": [
+    "apple",
+    "offline-finding",
+    "bluetooth",
+    "microbit",
+    "location-tracker",
+    "macos",
+    "find-my",
+    "airtag",
+    "reverse-engineering"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-19T11:20:01.514Z"
+}

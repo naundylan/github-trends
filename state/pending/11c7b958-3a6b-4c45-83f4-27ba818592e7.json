@@ -1,0 +1,37 @@
+{
+  "id": "11c7b958-3a6b-4c45-83f4-27ba818592e7",
+  "repo": "AienTech/dossier",
+  "url": "https://github.com/AienTech/dossier",
+  "category": "AI/LLM",
+  "summary": "Ứng dụng self-hosted sử dụng LLM để tự động tạo hồ sơ xin việc, résumé và thư xin việc tùy chỉnh từ hồ sơ người dùng.",
+  "usecases": [
+    "Tự động tạo résumé tùy theo mô tả công việc.",
+    "Nhà tuyển dụng sử dụng để đánh giá kỹ năng viết của ứng viên.",
+    "Quản lý hồ sơ ứng tuyển và tạo thư xin việc nhanh chóng."
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng tìm việc như LinkedIn để tự động điền thông tin.",
+    "Cho phép người dùng chọn phong cách viết (chuyên nghiệp, sáng tạo, ngắn gọn).",
+    "Phát triển tính năng đa ngôn ngữ để tạo résumé cho thị trường quốc tế."
+  ],
+  "stars": 6140,
+  "starsToday": 125,
+  "language": "TypeScript",
+  "topics": [
+    "caprover",
+    "cover-letter",
+    "docker",
+    "job-application-tracker",
+    "job-search",
+    "llm",
+    "local-llm",
+    "nextjs",
+    "ollama",
+    "postgresql",
+    "resume",
+    "self-hosted",
+    "typescript"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-19T11:20:01.514Z"
+}
