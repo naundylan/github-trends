@@ -1,0 +1,27 @@
+{
+  "id": "4a6d1be5-2255-4b98-b798-a51f112d5361",
+  "repo": "google-gemini/gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "category": "AI/LLM",
+  "summary": "Gemini-skills cung cấp các kỹ năng và ví dụ sử dụng API Gemini SDK cho tương tác với model và agent.",
+  "usecases": [
+    "Học và thực hành cách gọi API Gemini trong các dự án Python.",
+    "Tạo các agent tự động hóa tác vụ sử dụng khả năng của Gemini API.",
+    "Xây dựng ứng dụng chatbot hoặc trợ lý AI tích hợp Gemini."
+  ],
+  "ideas": [
+    "Phát triển một công cụ tự động review code sử dụng Gemini skills.",
+    "Kết hợp với dữ liệu nội bộ để tạo ra một assistant AI cá nhân.",
+    "Sử dụng để tạo ra các skill function cho các AI agent trong các quy trình làm việc phức tạp."
+  ],
+  "stars": 6927,
+  "starsToday": 464,
+  "language": "Python",
+  "topics": [
+    "gemini",
+    "gemini-api",
+    "skills"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-19T16:26:46.437Z"
+}

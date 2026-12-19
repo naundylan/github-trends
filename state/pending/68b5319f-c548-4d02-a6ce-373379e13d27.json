@@ -1,0 +1,41 @@
+{
+  "id": "68b5319f-c548-4d02-a6ce-373379e13d27",
+  "repo": "HuskerMinion/techo5",
+  "url": "https://github.com/HuskerMinion/techo5",
+  "category": "Embedded/IoT",
+  "summary": "Firmware mở cho Echo Show 5/1/2 thế hệ thay thế Android bằng Alpine Linux, loại bỏ Alexa và cung cấp voice satellite cục bộ cho Home Assistant với màn hình chạm, wake word trên thiết bị và cập nhật OTA A/B.",
+  "usecases": [
+    "Sử dụng làm voice assistant cục bộ cho gia đình mà không gửi dữ liệu lên đám mây.",
+    "Tích hợp với Home Assistant làm trung tâm điều khiển các thiết bị IoT thông minh.",
+    "Phát triển và tùy chỉnh firmware cho các thiết bị hiển thị cũ, nâng cấp hệ điều hành và tính năng."
+  ],
+  "ideas": [
+    "Kết hợp mô hình LLM cục bộ để tạo trợ lý giỏi ngữ cảnh hoàn toàn offline.",
+    "Mở rộng hỗ trợ cho các thiết bị ARM khác như Raspberry Pi hoặc Jetson Nano.",
+    "Thiết kế giao diện touch tùy chỉnh cho các kịch tự động hóa Home Assistant mà không cần ứng dụng di động."
+  ],
+  "stars": 1262,
+  "starsToday": 42,
+  "language": "Go",
+  "topics": [
+    "cronos",
+    "echo-show",
+    "esphome",
+    "home-assistant",
+    "mt8163",
+    "voice-assistant",
+    "alexa-alternative",
+    "alpine-linux",
+    "echo-show-5",
+    "firmware",
+    "linux",
+    "local-first",
+    "microwakeword",
+    "ota-updates",
+    "privacy",
+    "wake-word",
+    "checkers"
+  ],
+  "notePath": "notes/Embedded-IoT.md",
+  "createdAt": "2026-12-19T16:26:46.437Z"
+}

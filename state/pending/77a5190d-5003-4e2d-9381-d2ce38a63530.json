@@ -1,0 +1,31 @@
+{
+  "id": "77a5190d-5003-4e2d-9381-d2ce38a63530",
+  "repo": "krishnassh/gophertube",
+  "url": "https://github.com/krishnassh/gophertube",
+  "category": "CLI Tool",
+  "summary": "Ứng dụng terminal hiện đại để tìm kiếm và xem video YouTube bằng mpv và chafa, cung cấp giao diện dòng lệnh phong cách hiện đại.",
+  "usecases": [
+    "Watch YouTube videos directly in the terminal without a web browser",
+    "Search and play YouTube playlists on text-only systems",
+    "Customize video playback and keyboard shortcuts using mpv integration"
+  ],
+  "ideas": [
+    "Integrate with other streaming services to create a terminal-based media hub",
+    "Add voice control support for the TUI",
+    "Develop plugins for direct video downloading and format conversion from the terminal"
+  ],
+  "stars": 1015,
+  "starsToday": 117,
+  "language": "Go",
+  "topics": [
+    "golang",
+    "terminal-based",
+    "terminal-ui",
+    "youtube-dl",
+    "go",
+    "youtube",
+    "chafa"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-19T16:26:46.437Z"
+}

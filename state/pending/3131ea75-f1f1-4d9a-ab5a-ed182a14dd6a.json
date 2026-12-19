@@ -1,0 +1,43 @@
+{
+  "id": "3131ea75-f1f1-4d9a-ab5a-ed182a14dd6a",
+  "repo": "cube-js/cube",
+  "url": "https://github.com/cube-js/cube",
+  "category": "Data Engineering/ETL",
+  "summary": "Cube Core là semantic layer mã nguồn mở cho AI, BI và analytics embedded, cho phép định nghĩa metrics và dimensions để truy vấn dữ liệu từ nhiều nguồn như PostgreSQL, MySQL, BigQuery.",
+  "usecases": [
+    "Provide a unified semantic layer for BI tools like Metabase or Superset to standardize enterprise metrics",
+    "Enable AI models to query databases through a consistent API for data-driven responses",
+    "Embed analytics capabilities into SaaS products with predefined metrics and dimensions"
+  ],
+  "ideas": [
+    "Integrate with LangChain to allow AI to automatically generate reports from natural language questions",
+    "Develop Cube plugins for natural language query translation across multiple languages",
+    "Use Cube as the central metrics layer for system monitoring and observability pipelines"
+  ],
+  "stars": 21594,
+  "starsToday": 113,
+  "language": "Rust",
+  "topics": [
+    "analytics",
+    "cube",
+    "postgresql",
+    "mysql",
+    "bigquery",
+    "sql",
+    "rust",
+    "headless-bi",
+    "semantic-layer",
+    "databricks",
+    "snowflake",
+    "business-intelligence",
+    "businessintelligence",
+    "embedded-analytics",
+    "bi",
+    "agentic-analytics",
+    "conversational-analytics",
+    "agents",
+    "ai"
+  ],
+  "notePath": "notes/Data-Engineering-ETL.md",
+  "createdAt": "2026-12-19T16:26:46.437Z"
+}

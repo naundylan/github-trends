@@ -1,0 +1,37 @@
+{
+  "id": "2aad16e0-572f-4f5d-885e-c52c91dfd155",
+  "repo": "openbq-org/OpenBB",
+  "url": "https://github.com/openbq-org/OpenBB",
+  "category": "Machine Learning",
+  "summary": "OpenBB là nền tảng dữ liệu mở nguồn dành cho nhà phân tích tài chính và các tác nhân AI, tích hợp phân tích thị trường, học máy và xử lý dữ liệu đa dạng.",
+  "usecases": [
+    "Phân tích cổ phiếu và biến động thị trường theo thời gian thực",
+    "Xây dựng và backtest chiến lược giao dịch tự động dựa trên dữ liệu tài chính",
+    "Tạo báo cáo tài chính tự động với các chỉ số mô phỏng bằng AI"
+  ],
+  "ideas": [
+    "Kết hợp dữ liệu biến đổi khí hậu với dữ liệu tài chính để dự đoán xu hướng xanh",
+    "Phát triển chatbot tư vấn đầu tư cá nhân chạy trên thiết bị di động",
+    "Tích hợp dữ liệu đa nguồn (crypto, cổ phiếu, tiền tệ) vào một dashboard duy nhất bằng AI agents"
+  ],
+  "stars": 76565,
+  "starsToday": 86,
+  "language": "Python",
+  "topics": [
+    "python",
+    "machine-learning",
+    "finance",
+    "stocks",
+    "quantitative-finance",
+    "economics",
+    "crypto",
+    "openbb",
+    "ai",
+    "derivatives",
+    "equity",
+    "fixed-income",
+    "options"
+  ],
+  "notePath": "notes/Machine-Learning.md",
+  "createdAt": "2026-12-19T16:26:46.437Z"
+}

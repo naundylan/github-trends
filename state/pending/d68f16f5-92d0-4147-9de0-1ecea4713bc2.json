@@ -1,0 +1,23 @@
+{
+  "id": "d68f16f5-92d0-4147-9de0-1ecea4713bc2",
+  "repo": "antirez/ds4",
+  "url": "https://github.com/antirez/ds4",
+  "category": "AI/LLM",
+  "summary": "DeepSeek 4 là engine inference local cho mô hình DeepSeek, tối ưu chạy trên Metal, CUDA và ROCm, cho phép triển khai AI lớn trên thiết bị cục bộ.",
+  "usecases": [
+    "Chạy mô hình ngôn ngữ trên máy tính cá nhân để bảo vệ dữ liệu nhạy cảm doanh nghiệp",
+    "Tích hợp vào ứng dụng chatbot nội bộ không cần kết nối internet",
+    "Nghiên cứu và tinh chỉnh mô hình DeepSeek trên hardware đồ họa tiêu dùng"
+  ],
+  "ideas": [
+    "Tạo hệ thống RAG cá nhân dùng cho tài liệu pháp lý hoặc y học offline",
+    "Deploy inference trên các thiết bị iOS/Mac qua Metal Performance Shaders",
+    "Sử dụng cho tạo nội dung đa ngôn ngữ trong các vùng có kết nối hạn chế"
+  ],
+  "stars": 24794,
+  "starsToday": 75,
+  "language": "C",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-19T16:26:46.437Z"
+}

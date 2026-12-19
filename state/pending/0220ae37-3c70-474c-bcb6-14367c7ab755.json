@@ -1,0 +1,29 @@
+{
+  "id": "0220ae37-3c70-474c-bcb6-14367c7ab755",
+  "repo": "helloyanis/age-verification-bypass",
+  "url": "https://github.com/helloyanis/age-verification-bypass",
+  "category": "Security/Pentest",
+  "summary": "Mở rộng Firefox (webextension) để绕过 xác thực tuổi tác trên các trang web, dùng cho kiểm thử hoặc vượt qua giới hạn tuổi.",
+  "usecases": [
+    "Kiểm tra độ an toàn cơ chế xác thực tuổi trên website",
+    "Vượt qua hạn chế truy cập dựa trên tuổi cho mục đích nghiên cứu",
+    "Phát triển và test webextension tương tự"
+  ],
+  "ideas": [
+    "Tạo công cụ tự động hóa test chính sách tuổi trên web",
+    "Phát triển extension bảo mật kiểm tra lỗ hổng xác thực",
+    "Sử dụng trong nghiên cứu thị hành số với giới hạn tuổi"
+  ],
+  "stars": 1790,
+  "starsToday": 121,
+  "language": "JavaScript",
+  "topics": [
+    "age-verification",
+    "bypasser",
+    "firefox-addon",
+    "webextension",
+    "ageverif"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-19T16:26:46.437Z"
+}

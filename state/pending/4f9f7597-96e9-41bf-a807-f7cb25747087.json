@@ -1,0 +1,30 @@
+{
+  "id": "4f9f7597-96e9-41bf-a807-f7cb25747087",
+  "repo": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "category": "Web Frontend",
+  "summary": "Cinetic cho phép tạo các phim giới thiệu và thiết kế chuyển động cinematic thuần từ code, sử dụng Remotion và TypeScript để tạo video trình diễn phát triển phần mềm.",
+  "usecases": [
+    "Tạo video giới thiệu dự án (launch videos) cho repositories hoặc sản phẩm.",
+    "Tự động hóa việc tạo clip demo cho các dự án open source.",
+    "Sinh motion design cho presentations hoặc bài viết kỹ thuật."
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để tự động tạo video mỗi khi có commit mới.",
+    "Sử dụng để tạo thumbnail động cho các bài viết blog kỹ thuật.",
+    "Tích hợp với các agent AI (như Claude) để tự động sinh script và video dựa trên code."
+  ],
+  "stars": 4887,
+  "starsToday": 1319,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "launch-video",
+    "motion-design",
+    "remotion"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-19T16:26:46.436Z"
+}

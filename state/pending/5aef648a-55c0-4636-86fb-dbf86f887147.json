@@ -1,0 +1,37 @@
+{
+  "id": "5aef648a-55c0-4636-86fb-dbf86f887147",
+  "repo": "CherryHQ/cherry-studio",
+  "url": "https://github.com/CherryHQ/cherry-studio",
+  "category": "AI/LLM",
+  "summary": "Khu vực làm việc AI tích hợp để quản lý mô hình, agent và nâng cao năng suất, hỗ trợ LLM, RAG, Ollama và khả năng sử dụng máy tính.",
+  "usecases": [
+    "Quản lý và triển khai nhiều LLM khác nhau (Ollama, OpenAI) trong một giao diện duy nhất.",
+    "Tạo agent tự động thực thi tác vụ với khả năng sử dụng máy tính và kết nối RAG.",
+    "Dùng làm workspace cho các nhà phát triển AI để test và so sánh kỹ năng agent."
+  ],
+  "ideas": [
+    "Tích hợp với cơ sở dữ liệu vector để cung cấp trải nghiệm RAG cá nhân trên dữ liệu riêng tư.",
+    "Phát triển plugin cho IDE phổ biến để truy cập trực tiếp từ môi trường lập trình.",
+    "Tạo marketplace skills cho agent, cho phép cộng tác giữa các agent khác nhau."
+  ],
+  "stars": 54567,
+  "starsToday": 39,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "agent-workspace",
+    "agentic-workspace",
+    "ai-models",
+    "ai-productivity",
+    "ai-workspace",
+    "agent-skills",
+    "llm",
+    "mcp-client",
+    "ollama",
+    "computer-use",
+    "mcp",
+    "rag"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-19T16:26:46.437Z"
+}
