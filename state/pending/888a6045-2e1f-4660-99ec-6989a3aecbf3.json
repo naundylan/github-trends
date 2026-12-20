@@ -1,0 +1,42 @@
+{
+  "id": "888a6045-2e1f-4660-99ec-6989a3aecbf3",
+  "repo": "shadijhade/glint",
+  "url": "https://github.com/shadijhade/glint",
+  "category": "Desktop App",
+  "summary": "Glint là file explorer native cho Windows, nhanh và nhẹ, cung cấp tính năng xem dung lượng thư mục, tìm kiếm tức thời, bản Time Machine cho thư mục và bản đồ phân tán dung lượng ổ cứng.",
+  "usecases": [
+    "Quản lý và duyệt thư mục nhanh trên các ổ cứng lớn.",
+    "Tìm kiếm file và phân tích dung lượng đĩa cứng một cách trực quan.",
+    "Thay thế Explorer mặc định để tăng năng suất làm việc trên Windows."
+  ],
+  "ideas": [
+    "Tích hợp với cloud storage để quản lý file cục bộ và đám mây cùng lúc.",
+    "Phát triển plugin để hiển thị thông tin dự án hoặc code repository trực tiếp trong explorer.",
+    "Sử dụng làm nền tảng cho các công cụ bảo mật phân tích phân tán file trên hệ thống."
+  ],
+  "stars": 348,
+  "starsToday": 73,
+  "language": "Rust",
+  "topics": [
+    "disk-usage",
+    "dual-pane",
+    "fd",
+    "file-explorer",
+    "file-manager",
+    "ntfs",
+    "ripgrep",
+    "rust",
+    "search",
+    "treemap",
+    "windows",
+    "windows-11",
+    "desktop-app",
+    "file-search",
+    "gpui",
+    "mft",
+    "windows-10",
+    "time-machine"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}

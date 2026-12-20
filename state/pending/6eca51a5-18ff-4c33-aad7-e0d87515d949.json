@@ -1,0 +1,39 @@
+{
+  "id": "6eca51a5-18ff-4c33-aad7-e0d87515d949",
+  "repo": "westpoint-io/mimik",
+  "url": "https://github.com/westpoint-io/mimik",
+  "category": "Documentation/Learning Resource",
+  "summary": "Mimik là một extension web và ứng dụng desktop giúp biến mỗi cú click thành hướng dẫn từng bước kèm ảnh chụp màn hình được chú thích.",
+  "usecases": [
+    "Giúp người dùng học cách sử dụng ứng dụng mới thông qua hướng dẫn chi tiết từng bước.",
+    "Tạo tài liệu hướng dẫn nội bộ cho đội ngũ phát triển.",
+    "Chia sẻ quy trình làm việc qua các trang web hoặc máy tính."
+  ],
+  "ideas": [
+    "Tích hợp AI để tự động sinh hướng dẫn dựa trên hành vi người dùng.",
+    "Mở rộng sang các nền tảng mobile với một lần phát triển."
+  ],
+  "stars": 2772,
+  "starsToday": 99,
+  "language": "TypeScript",
+  "topics": [
+    "browser-extension",
+    "chrome-extension",
+    "documentation",
+    "firefox-extension",
+    "local-first",
+    "manifest-v3",
+    "privacy-first",
+    "productivity",
+    "react",
+    "screenshot",
+    "step-by-step-guide",
+    "tutorial",
+    "typescript",
+    "workflow",
+    "wxt",
+    "guide-generator"
+  ],
+  "notePath": "notes/Documentation-Learning-Resource.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}

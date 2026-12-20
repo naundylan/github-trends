@@ -1,0 +1,28 @@
+{
+  "id": "a144364d-2cfe-4c90-828b-38aeef4f44c8",
+  "repo": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "category": "Computer Vision",
+  "summary": "GNM là hệ sinh thái mở nguồn cho mô hình con người parametric và stack nhận thức, cung cấp công cụ tạo và tùy chỉnh con người số cho nghiên cứu AI và 3D.",
+  "usecases": [
+    "Train AI models trên dữ liệu mặt người và tư thế 3D",
+    "Phát triển ứng dụng avatar động cho VR/AR",
+    "Nghiên cứu nhận dạng và tái tạo khuôn mặt trong computer vision"
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tạo nhân vật nói chuyện tự nhiên dựa trên GNM",
+    "Sử dụng trong VR/AR để tạo avatars cá nhân hóa từ cơ thể thật",
+    "Phát triển pipeline tự động tạo dữ liệu train cho mô hình phân đoạn người"
+  ],
+  "stars": 3780,
+  "starsToday": 1241,
+  "language": "Python",
+  "topics": [
+    "3dmm",
+    "gnm",
+    "parametric-model",
+    "digital-human"
+  ],
+  "notePath": "notes/Computer-Vision.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}

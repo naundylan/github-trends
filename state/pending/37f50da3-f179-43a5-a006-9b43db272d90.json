@@ -1,0 +1,32 @@
+{
+  "id": "37f50da3-f179-43a5-a006-9b43db272d90",
+  "repo": "openhackai/OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "category": "Security/Pentest",
+  "summary": "OpenHack là harness pentest mã nguồn mở tích hợp agent AI và LLM để tự động hóa các cuộc tấn công và đánh giá an ninh mạng.",
+  "usecases": [
+    "Tự động hóa quét lỗ hổng SAST và dynamic analysis",
+    "Test khả năng chống lại các cuộc tấn công dựa trên AI trong môi trường CI/CD",
+    "Tích hợp vào quy trình phát triển để kiểm tra an ninh liên tục"
+  ],
+  "ideas": [
+    "Tạo red team AI tự chủ để tìm vecto tấn công mới",
+    "Kết hợp với threat intelligence feeds để dự đoán và phòng ngừa tấn công",
+    "Phát triển plugin IDE để cảnh báo real-time về lỗ hổng tiềm năng"
+  ],
+  "stars": 2583,
+  "starsToday": 512,
+  "language": "TypeScript",
+  "topics": [
+    "agents",
+    "llm",
+    "ai",
+    "sast",
+    "security",
+    "cybersecurity",
+    "hacking",
+    "pentest"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}

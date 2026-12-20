@@ -1,0 +1,23 @@
+{
+  "id": "945157ba-a15c-4bd6-96a8-d379384533e3",
+  "repo": "kalil0321/reverse-api-engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "category": "Developer Tool",
+  "summary": "Reverse engineer any website into a typed API client, tương thích với Claude Code, Codex, Cursor và OpenCode.",
+  "usecases": [
+    "Tự động tạo client API từ website có cấu trúc để tích hợp với các công cụ AI viết code.",
+    "Giúp developer nhanh chóng thu thập endpoints và định nghĩa kiểu dữ liệu cho ứng dụng mới.",
+    "Tích hợp trong workflow development với Cursor/Codex để tự động hóa tương tác với APIs chưa được document."
+  ],
+  "ideas": [
+    "Kết hợp với các framework crawling để tạo API client tự động cho các website cũ không có document.",
+    "Phát triển plugin cho IDE để generate API client trên fly khi hover endpoint.",
+    "Sử dụng để tạo mock API server từ hành vi website thực tế."
+  ],
+  "stars": 6318,
+  "starsToday": 256,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}

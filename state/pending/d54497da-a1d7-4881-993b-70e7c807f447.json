@@ -1,0 +1,30 @@
+{
+  "id": "d54497da-a1d7-4881-993b-70e7c807f447",
+  "repo": "SnailSploit/Claude-Red",
+  "url": "https://github.com/SnailSploit/Claude-Red",
+  "category": "Security/Pentest",
+  "summary": "Thư viện kỹ năng an ninh mạng được curate cho hệ thống Claude skills, cung cấp phương pháp chuyên môn cho các mặt tấn công từ SQLi đến exploit development và EDR evasion.",
+  "usecases": [
+    "Train Claude thực hiện tấn công SQL injection có cấu trúc cho mục đích test bảo mật.",
+    "Tự động hóa quy trình phát hiện và khai thác lỗ hổng với phương pháp EDR evasion.",
+    "Sử dụng làm library kỹ năng cho red team operations và phát triển exploit."
+  ],
+  "ideas": [
+    "Mở rộng library để cover các kỹ năng bảo mật đen box cho các mô hình LLM khác ngoài Claude.",
+    "Tạo automated red team pipeline nơi Claude thực thi skills theo thứ tự để test toàn bộ surface attack.",
+    "Kết hợp với threat intelligence feeds để tự động cập nhật skills mới cho các CVE mới."
+  ],
+  "stars": 12805,
+  "starsToday": 191,
+  "language": "Python",
+  "topics": [
+    "claude-ai",
+    "claude-skills",
+    "redteam",
+    "redteam-tools",
+    "skills",
+    "claude-pt"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}

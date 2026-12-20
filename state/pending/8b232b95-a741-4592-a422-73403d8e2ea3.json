@@ -1,0 +1,24 @@
+{
+  "id": "8b232b95-a741-4592-a422-73403d8e2ea3",
+  "repo": "google-gemini/gemini-api-cli",
+  "url": "https://github.com/google-gemini/gemini-api-cli",
+  "category": "CLI Tool",
+  "summary": "Một CLI thử nghiệm (experimental) bằng ngôn ngữ Go để tương tác với Gemini API.",
+  "usecases": [
+    "Viết script tự động gọi API Gemini để thu thập dữ liệu.",
+    "Kiểm tra phản hồi của API Gemini trực tiếp qua terminal mà không cần môi trường web."
+  ],
+  "ideas": [
+    "Thêm hỗ trợ cho các endpoint mới của Gemini trong tương lai.",
+    "Biến thành công cụ web-based với giao diện đồ họa."
+  ],
+  "stars": 5504,
+  "starsToday": 129,
+  "language": "Go",
+  "topics": [
+    "gemini",
+    "gemini-api"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}

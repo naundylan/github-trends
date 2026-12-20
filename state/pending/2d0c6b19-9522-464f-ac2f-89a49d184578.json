@@ -1,0 +1,44 @@
+{
+  "id": "2d0c6b19-9522-464f-ac2f-89a49d184578",
+  "repo": "thedotmack/claude-mem",
+  "url": "https://github.com/thedotmack/claude-mem",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ thống lưu trữ ngữ cảnh liên tục cho AI agents, nén và tiêu thụ thông minh để inject context vào các session sau, tương thích với nhiều nền tảng agent.",
+  "usecases": [
+    "Giữ lại ngữ cảnh làm việc giữa các session cho coding agents, tránh mất thông tin.",
+    "Tích hợp với Claude Code hoặc các agent khác để cải thiện chất lượng và liên tục của tự động hóa.",
+    "Dùng cho các dự án dài hạn cần ghi nhớ trạng thái tác nhân qua thời gian."
+  ],
+  "ideas": [
+    "Kết hợp với vector database để tìm kiếm ngữ cảnh tương tự across nhiều project.",
+    "Triển khai assistant cá nhân có memory dài hạn cho lập trình viên.",
+    "Sử dụng trong các workflow nghiên cứu hoặc phân tích dữ liệu cần ghi nhớ lịch sử."
+  ],
+  "stars": 123551,
+  "starsToday": 146,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "ai-memory",
+    "anthropic",
+    "artificial-intelligence",
+    "claude",
+    "claude-agent-sdk",
+    "claude-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "long-term-memory",
+    "mem0",
+    "openmemory",
+    "supermemory",
+    "chromadb",
+    "sqlite",
+    "embeddings",
+    "memory-engine",
+    "rag"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}

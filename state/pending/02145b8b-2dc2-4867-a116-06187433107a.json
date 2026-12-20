@@ -1,0 +1,36 @@
+{
+  "id": "02145b8b-2dc2-4867-a116-06187433107a",
+  "repo": "1jehuang/jcode",
+  "url": "https://github.com/1jehuang/jcode",
+  "category": "AI Agent/Automation",
+  "summary": "Một harness cao hiệu năng viết bằng Rust cho các workflow phát triển đa tác nhân, hỗ trợ tự động hóa coding với CLI/TUI.",
+  "usecases": [
+    "Tự động hóa các tác vụ viết code lặp lại trong workflows phát triển phần mềm.",
+    "Hỗ trợ nhiều agent AI đồng thời làm việc trên cùng một codebase.",
+    "Tích hợp với CLI/TUI để kiểm soát và giám sát trực tiếp trong terminal."
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để tự động review pull requests.",
+    "Sử dụng làm nền tảng cho IDE plugin tự động hoàn thành và refactor.",
+    "Triển khai multi-agent coordination cho phát triển game hoặc ứng dụng phức tạp."
+  ],
+  "stars": 22925,
+  "starsToday": 180,
+  "language": "Rust",
+  "topics": [
+    "ai",
+    "claude",
+    "cli",
+    "coding-agent",
+    "llm",
+    "mcp",
+    "openai",
+    "rust",
+    "terminal",
+    "tui",
+    "ai-agent",
+    "ai-coding-agent"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-20T16:46:02.579Z"
+}
