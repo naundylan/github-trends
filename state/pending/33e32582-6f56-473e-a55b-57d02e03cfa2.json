@@ -1,0 +1,42 @@
+{
+  "id": "33e32582-6f56-473e-a55b-57d02e03cfa2",
+  "repo": "hoppscotch/hoppscotch",
+  "url": "https://github.com/hoppscotch/hoppscotch",
+  "category": "Developer Tool",
+  "summary": "Hoppscotch là ecosystem mã nguồn mở cho phát triển API, cung cấp client API, testing và môi trường làm việc offline/on-prem/cloud, là thay thế hiện đại cho Postman và Insomnia trên Web, Desktop và CLI.",
+  "usecases": [
+    "Phát triển và test API REST/GraphQL trong chuỗi phát triển phần mềm",
+    "Sử dụng làm công cụ API client cho teams làm việc offline hoặc trên mạng nội bộ (on-prem)",
+    "Tích hợp vào pipeline CI/CD để tự động test API"
+  ],
+  "ideas": [
+    "Kết hợp AI để tự động sinh test cases từ định nghĩa API",
+    "Phát triển plugin IDE để truy cập Hoppscotch trực tiếp từ code editor",
+    "Xây dựng dashboard theo dõi hiệu suất API real-time sử dụng WebSocket"
+  ],
+  "stars": 81176,
+  "starsToday": 11,
+  "language": "TypeScript",
+  "topics": [
+    "api",
+    "api-client",
+    "api-rest",
+    "pwa",
+    "api-testing",
+    "vue",
+    "vuejs",
+    "tools",
+    "testing-tools",
+    "testing",
+    "graphql",
+    "websocket",
+    "developer-tools",
+    "spa",
+    "http-client",
+    "rest-api",
+    "rest",
+    "http"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-20T09:13:36.433Z"
+}

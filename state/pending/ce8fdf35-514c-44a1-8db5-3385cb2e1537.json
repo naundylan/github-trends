@@ -1,0 +1,44 @@
+{
+  "id": "ce8fdf35-514c-44a1-8db5-3385cb2e1537",
+  "repo": "meshery/meshery",
+  "url": "https://github.com/meshery/meshery",
+  "category": "Infrastructure as Code",
+  "summary": "Meshery là nền tảng quản lý đám mây nguồn mở cho Kubernetes, cung cấp giao diện trực quan và khả năng GitOps để tự động hóa và visualiza hạ tầng container.",
+  "usecases": [
+    "Quản lý và visualizar tài nguyên Kubernetes thông qua giao diện đồ họa",
+    "Triển khai GitOps với pipeline tự động hóa cho đa cluster",
+    "Giám sát và điều phối hạ tầng cloud-native trong môi trường doanh nghiệp"
+  ],
+  "ideas": [
+    "Kết hợp AI để tự động đề xuất cấu hình Kubernetes theo best practices",
+    "Sử dụng làm nền tảng Internal Developer Platform (IDP) nội bộ công ty",
+    "Tích hợp visualization với AR để trực quan hóa topology cluster trong không gian 3D"
+  ],
+  "stars": 12567,
+  "starsToday": 16,
+  "language": "Go",
+  "topics": [
+    "meshery",
+    "management-plane",
+    "hacktoberfest",
+    "kubernetes",
+    "gsoc",
+    "control-plane",
+    "cloud-native",
+    "golang",
+    "cncf",
+    "reactjs",
+    "gitops",
+    "infrastructure-as-code",
+    "visualization",
+    "kubernetes-operator",
+    "opa",
+    "internal-developer-platform",
+    "platform-engineering",
+    "webassembly",
+    "kanvas",
+    "support-official"
+  ],
+  "notePath": "notes/Infrastructure-as-Code.md",
+  "createdAt": "2026-12-20T09:13:36.433Z"
+}

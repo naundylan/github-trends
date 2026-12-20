@@ -1,0 +1,35 @@
+{
+  "id": "b8f0024c-71dd-42cc-a4c2-0c1247f2de7f",
+  "repo": "cynicalight/NeoRead",
+  "url": "https://github.com/cynicalight/NeoRead",
+  "category": "Desktop App",
+  "summary": "NeoRead là ứng dụng đọc EPUB & PDF local-first cho sách và bài báo, hỗ trợ layout-aware translation, OCR cục bộ, chú thích và AI đọc nguồn-grounded.",
+  "usecases": [
+    "Đọc và chú thích sách học tập với tìm kiếm nội dung trong tài liệu",
+    "Sử dụng OCR cục bộ để chuyển đổi tài liệu in thành văn bản tìm kiếm",
+    "Dùng AI đọc nguồn-grounded để giải thích hoặc tóm tắt các bài báo phức tạp"
+  ],
+  "ideas": [
+    "Đồng bộ thư viện sách giữa nhiều thiết bị thông qua cloud storage với local caching",
+    "Phát triển plugin cho nhà xuất bản thêm tính năng tương tác và quiz vào sách điện tử",
+    "Sử dụng AI cục bộ để cung cấp dịch thuật song ngữ ngược dòng khi đọc sách nước ngoài"
+  ],
+  "stars": 1024,
+  "starsToday": 16,
+  "language": "TypeScript",
+  "topics": [
+    "academic",
+    "codex",
+    "ebook-reader",
+    "electron",
+    "epub",
+    "epub-reader",
+    "local-first",
+    "pdf-reader",
+    "reader",
+    "reading",
+    "typescript"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-20T09:13:36.433Z"
+}

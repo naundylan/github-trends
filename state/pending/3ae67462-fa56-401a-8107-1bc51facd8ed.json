@@ -1,0 +1,32 @@
+{
+  "id": "3ae67462-fa56-401a-8107-1bc51facd8ed",
+  "repo": "go-vikunja/vikunja",
+  "url": "https://github.com/go-vikunja/vikunja",
+  "category": "Productivity/Personal Tool",
+  "summary": "Ứng dụng quản lý nhiệm vụ và dự án mã nguồn mở, cho phép tự-host với giao diện web và ứng dụng di động, xây dựng bằng Go và Vue.js.",
+  "usecases": [
+    "Quản lý công việc và dự án cho các đội ngũ phát triển phần mềm",
+    "Theo dõi tiến độ nhiệm vụ với các danh sách, nhãn và tiến độ tùy chỉnh",
+    "Tích hợp API để tự động hóa quy trình làm việc giữa các công cụ"
+  ],
+  "ideas": [
+    "Tích hợp calendar để hiển thị lịch và deadlines trực quan",
+    "Thêm tính năng AI đề xuất ưu tiên nhiệm vụ dựa trên lịch sử hoàn thành",
+    "Phát triển plugin cho phép ghi âm ghi chú nhanh cho từng tác vụ"
+  ],
+  "stars": 6406,
+  "starsToday": 13,
+  "language": "Go",
+  "topics": [
+    "golang",
+    "todo",
+    "todolist",
+    "api",
+    "todoapp",
+    "self-hosted",
+    "project-management",
+    "vuejs"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-20T09:13:36.433Z"
+}

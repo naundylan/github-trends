@@ -1,0 +1,23 @@
+{
+  "id": "cf0aa9c9-a87f-415a-ad69-3bbfee8ed261",
+  "repo": "tobi/qmd",
+  "url": "https://github.com/tobi/qmd",
+  "category": "CLI Tool",
+  "summary": "CLI tìm kiếm nội bộ cho tài liệu, knowledge base và meeting notes, áp dụng các phương pháp SOTA hiện tại toàn bộ local.",
+  "usecases": [
+    "Tìm kiếm nhanh trong repository docs và codebase cục bộ mà không cần kết nối internet.",
+    "Quản lý và tìm kiếm các meeting notes và knowledge base cá nhân/local cho các team.",
+    "Thay thế các công cụ tìm kiếm đám mây với giải pháp all-local cho nội bộ doanh nghiệp."
+  ],
+  "ideas": [
+    "Tích hợp vào IDE/local dev workflow để search codebase docs nhanh chóng.",
+    "Xây dựng plugin cho VS Code để index và search knowledge base cục bộ.",
+    "Sử dụng làm backend search cho các ứng dụng desktop offline-first."
+  ],
+  "stars": 32153,
+  "starsToday": 21,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-20T09:13:36.433Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "e34831fc-70af-441e-96a0-441801b99f46",
+  "repo": "chu0119/Pojun",
+  "url": "https://github.com/chu0119/Pojun",
+  "category": "AI Agent/Automation",
+  "summary": "Pojun là platform tự động hóa an ninh mạng dựa trên AI, cho chạy nhiều agent LLM độc lập để kiểm thử xâm nhập, thu thập thông tin lỗ hổng, vận hành C2 và theo dõi toàn bộ bằng chứng, xuất phát từ dự án vô địch Baidu Attack & Defense Contest.",
+  "usecases": [
+    "Tự động hóa đánh giá bảo mật và các cuộc tấn công xâm nhập cho doanh nghiệp",
+    "Quản lý thông tin lỗ hổng (vulnerability intelligence) với các agent AI tự động",
+    "Hỗ trợ đội đỏ (red team) thực hiện tác vụ post-exploitation và C2 một cách tự động"
+  ],
+  "ideas": [
+    "Kết hợp threat intelligence feeds để agent tự động cập nhật vecto tấn công mới",
+    "Xây dựng giao diện trực quan theo dõi lộ trình tấn công (attack chain) thời gian thực",
+    "Sử dụng agent AI để tạo báo cáo tự động sau khi kiểm thử xâm nhập"
+  ],
+  "stars": 918,
+  "starsToday": 11,
+  "language": "Go",
+  "topics": [
+    "ai-agent",
+    "autonomous-agents",
+    "docker",
+    "llm",
+    "penetration-testing",
+    "pentest",
+    "security",
+    "autonomous-pentest",
+    "c2",
+    "cybersecurity",
+    "go",
+    "nextjs",
+    "offensive-security",
+    "post-exploitation",
+    "red-team",
+    "vulnerability-assessment",
+    "pojun"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-20T09:13:36.433Z"
+}

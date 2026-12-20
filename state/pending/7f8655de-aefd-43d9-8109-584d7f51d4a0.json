@@ -1,0 +1,41 @@
+{
+  "id": "7f8655de-aefd-43d9-8109-584d7f51d4a0",
+  "repo": "HiveForensics-AI/knolo-core",
+  "url": "https://github.com/HiveForensics-AI/knolo-core",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ khung mã nguồn mở cho các tác nhân AI chia sẻ kiến thức qua Knowledge Image xác định provenance, hoạt động local-first không cần vector DB.",
+  "usecases": [
+    "Các tác nhân AI chia sẻ và tái sử dụng kiến thức xác minh được nguồn gốc trong hệ đa tác nhân.",
+    "Triển khai RAG local-first mà không phụ thuộc vector database.",
+    "Lưu trữ và truyền giao Knowledge Image có thể kiểm chứng provenance trong môi trường MCP."
+  ],
+  "ideas": [
+    "Kết hợp với AutoGen hay LangChain để cung cấp khả năng chia sẻ kiến thức xác minh cho các agent.",
+    "Sử dụng làm nền tảng cho các hệ thống AI edge-local không cần cloud inference.",
+    "Phát triển visualizer cho Knowledge Image provenance graph."
+  ],
+  "stars": 568,
+  "starsToday": 21,
+  "language": "JavaScript",
+  "topics": [
+    "deterministic-search",
+    "knolo",
+    "agent-skills",
+    "ai-agents",
+    "knowledge-bases",
+    "knowledge-sharing",
+    "llm",
+    "local-first-ai",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "provenance",
+    "rag",
+    "retrieval-engineering",
+    "verifiable-ai",
+    "gemini-cli-extension"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-20T09:13:36.433Z"
+}

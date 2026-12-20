@@ -1,0 +1,31 @@
+{
+  "id": "bbe9f6f4-6902-40f6-aa5c-80fdd1db825f",
+  "repo": "huggingface/tokenizers",
+  "url": "https://github.com/huggingface/tokenizers",
+  "category": "NLP",
+  "summary": "Thư viện tokenizer tốc độ cao được tối ưu hóa cho nghiên cứu và sản xuất, hỗ trợ các mô hình NLP như BERT, GPT với tốc độ và hiệu suất vượt trội.",
+  "usecases": [
+    "Tiền xử lý dữ liệu cho huấn luyện và đánh giá các mô hình ngôn ngữ",
+    "Triển khai tokenization trong pipeline sản xuất AI với độ trễ thấp",
+    "Hỗ trợ tokenization đa ngôn ngữ cho ứng dụng chatbot và dịch thuật"
+  ],
+  "ideas": [
+    "Tích hợp tokenizer với các mô hình on-device cho AI cục bộ",
+    "Phát triển tokenizer tùy chỉnh cho ngành y tế hoặc pháp lý với từ vựng chuyên ngành",
+    "Tối ưu hóa tokenization cho các ngôn ngữ ít nguồn dữ liệu dưới dạng Zero-shot"
+  ],
+  "stars": 11443,
+  "starsToday": 12,
+  "language": "Rust",
+  "topics": [
+    "nlp",
+    "natural-language-processing",
+    "natural-language-understanding",
+    "language-model",
+    "transformers",
+    "bert",
+    "gpt"
+  ],
+  "notePath": "notes/NLP.md",
+  "createdAt": "2026-12-20T09:13:36.433Z"
+}
