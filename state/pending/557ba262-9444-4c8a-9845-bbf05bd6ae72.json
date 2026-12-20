@@ -1,0 +1,32 @@
+{
+  "id": "557ba262-9444-4c8a-9845-bbf05bd6ae72",
+  "repo": "DayuanJiang/PecoFence",
+  "url": "https://github.com/DayuanJiang/PecoFence",
+  "category": "Desktop App",
+  "summary": "Phần mềm quản lý desktop miễn phí thay thế cho Stardock Fences, giúp sắp xếp icon, tạo khu vực glass, tab và tính năng Peek trên Windows 10/11. Viết bằng Rust, nhẹ, ít RAM và di động.",
+  "usecases": [
+    "Users organizing desktop icons with customizable glass panels and tabs without heavy software",
+    "Productivity-focused users managing multiple project folders on desktop with quick peek functionality",
+    "IT administrators deploying portable desktop organization across fleet of Windows machines without installation"
+  ],
+  "ideas": [
+    "Add macOS/Linux support via Wayland/X11 integration",
+    "Integrate AI-powered auto-organization of desktop icons based on usage patterns",
+    "Build a cloud sync feature for fence configurations across devices"
+  ],
+  "stars": 1644,
+  "starsToday": 36,
+  "language": "Rust",
+  "topics": [
+    "desktop",
+    "desktop-organizer",
+    "direct2d",
+    "fences",
+    "productivity",
+    "rust",
+    "windows",
+    "windows-11"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}

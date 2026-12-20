@@ -1,0 +1,44 @@
+{
+  "id": "1517b6af-71d3-4309-8ca6-817e6265406f",
+  "repo": "meshery/meshery",
+  "url": "https://github.com/meshery/meshery",
+  "category": "DevOps/CI-CD",
+  "summary": "Meshery là một nền tảng quản lý đám mây nguồn mở, giúp kiểm soát và trực quan hóa các ứng dụng Kubernetes và infrastructure-as-code thông qua giao diện GitOps.",
+  "usecases": [
+    "Quản lý và trực quan hóa cluster Kubernetes trong môi trường production.",
+    "Triển khai và duy trì workflow GitOps cho infrastructure-as-code.",
+    "Cung cấp plane điều khiển (control-plane) cho các platform developer nội bộ."
+  ],
+  "ideas": [
+    "Kết hợp với Terraform để tự động hóa provisioning infrastructure theo định nghĩa GitOps.",
+    "Phát triển plugin visualizer cho các Kubernetes custom resources (CRD) cụ thể.",
+    "Sử dụng WebAssembly (từ topics) để build dashboard nhẹ chạy trên browser client."
+  ],
+  "stars": 12588,
+  "starsToday": 20,
+  "language": "Go",
+  "topics": [
+    "meshery",
+    "management-plane",
+    "hacktoberfest",
+    "kubernetes",
+    "gsoc",
+    "control-plane",
+    "cloud-native",
+    "golang",
+    "cncf",
+    "reactjs",
+    "gitops",
+    "infrastructure-as-code",
+    "visualization",
+    "kubernetes-operator",
+    "opa",
+    "internal-developer-platform",
+    "platform-engineering",
+    "webassembly",
+    "kanvas",
+    "support-official"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}

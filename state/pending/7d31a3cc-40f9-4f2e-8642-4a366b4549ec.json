@@ -1,0 +1,38 @@
+{
+  "id": "7d31a3cc-40f9-4f2e-8642-4a366b4549ec",
+  "repo": "navidrome/navidrome",
+  "url": "https://github.com/navidrome/navidrome",
+  "category": "Backend Framework",
+  "summary": "Navidrome là personal streaming service self-hosted cho phép người dùng truy cập và quản lý thư viện nhạc của mình từ mọi thiết bị.",
+  "usecases": [
+    "Phát nhạc self-hosted từ bất kỳ thiết bị nào (web, mobile, desktop) bằng protocol Subsonic.",
+    "Đồng bộ và chia sẻ thư viện nhạc giữa nhiều người dùng trong gia đình.",
+    "Cài đặt trên Raspberry Pi hoặc server cá nhân để có dịch vụ streaming nhạc riêng."
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng podcast để phát streaming audio dài dạng.",
+    "Tạo mobile app client tùy chỉnh để trải nghiệm nghe nhạc cá nhân hóa.",
+    "Kết hợp với AI để tạo playlist tự động dựa trên thói quen nghe của user."
+  ],
+  "stars": 25441,
+  "starsToday": 20,
+  "language": "Go",
+  "topics": [
+    "music",
+    "subsonic-server",
+    "subsonic",
+    "music-server",
+    "airsonic",
+    "streaming-audio",
+    "streaming-api",
+    "madsonic",
+    "streamer",
+    "self-hosted",
+    "media-server",
+    "navidrome",
+    "raspberry-pi",
+    "opensubsonic"
+  ],
+  "notePath": "notes/Backend-Framework.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}

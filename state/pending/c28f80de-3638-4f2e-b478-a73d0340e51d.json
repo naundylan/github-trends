@@ -1,0 +1,23 @@
+{
+  "id": "c28f80de-3638-4f2e-b478-a73d0340e51d",
+  "repo": "betterleaks/betterleaks",
+  "url": "https://github.com/betterleaks/betterleaks",
+  "category": "Security/Pentest",
+  "summary": "Dự án dùng để tìm và quét các bí mật (API key, mật khẩu, token) bị rò rỉ trong mã nguồn và repository. Điểm nổi bật là khả năng quét nhanh và hỗ trợ nhiều định dạng.",
+  "usecases": [
+    "Dev teams scanning repositories for accidental credential leaks before public pushes",
+    "Security auditors checking open-source projects for exposed secrets",
+    "CI/CD pipelines integrating secret detection to prevent commits with credentials"
+  ],
+  "ideas": [
+    "Integrate with cloud storage to automatically revoke leaked keys",
+    "Build a web UI for non-technical users to visualize secret leak patterns",
+    "Combine with AI to classify secret types and suggest rotation policies"
+  ],
+  "stars": 3608,
+  "starsToday": 41,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}

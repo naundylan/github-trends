@@ -1,0 +1,41 @@
+{
+  "id": "d4bfc7b5-b1f0-4b9f-89cc-069f6dc32199",
+  "repo": "HiveForensics-AI/knolo-core",
+  "url": "https://github.com/HiveForensics-AI/knolo-core",
+  "category": "AI/LLM",
+  "summary": "Khung mã nguồn mở cho AI agent chia sẻ kiến thức, đóng gói Knowledge Image xác định được digest, chạy local-first không cần vector DB.",
+  "usecases": [
+    "AI agent chia sẻ kiến thức xác minh được giữa các hệ thống phân tán.",
+    "Pipeline RAG local mà không phụ thuộc vector database.",
+    "Theo dõi nguồn gốc và xác minh nội dung tạo bởi LLM."
+  ],
+  "ideas": [
+    "Hệ thống ký quỹ số cho kết quả nghiên cứu do AI tạo.",
+    "Bộ nhớ dài hạn cho nhiều agent thông qua Knowledge Image.",
+    "Kết hợp MCP để giao tiếp giữa các mô hình LLM độc lập."
+  ],
+  "stars": 740,
+  "starsToday": 326,
+  "language": "JavaScript",
+  "topics": [
+    "deterministic-search",
+    "knolo",
+    "agent-skills",
+    "ai-agents",
+    "knowledge-bases",
+    "knowledge-sharing",
+    "llm",
+    "local-first-ai",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "multi-agent-systems",
+    "provenance",
+    "rag",
+    "retrieval-engineering",
+    "verifiable-ai",
+    "gemini-cli-extension"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-20T21:02:13.832Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "00c068cc-0fb8-43bd-a130-4f35e33917cb",
+  "repo": "aston314/hongguo-tv-releases",
+  "url": "https://github.com/aston314/hongguo-tv-releases",
+  "category": "Desktop App",
+  "summary": "Cung cấp các bản cài đặt chính thức và thông tin phiên bản cho ứng dụng Hongguo short dramas trên các nền tảng Android TV, webOS, Mac, Windows và Linux.",
+  "usecases": [
+    "Cài đặt và sử dụng Hongguo short dramas trên Android TV cho trải nghiệm xem dài màn hình.",
+    "Chạy ứng dụng trên hệ điều hành Mac và Windows để truy cập nội dung short drama từ desktop.",
+    "Theo dõi và cài đặt các bản cập nhật phiên bản mới cho các nền tảng Linux và webOS."
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng media center (Plex/Jellyfin) để phát nội dung short drama tự động.",
+    "Phát triển tính năng đồng bộ hóa tiến độ xem giữa thiết bị mobile và TV.",
+    "Tạo script tự động cập nhật và quản lý phiên bản cho nhiều nền tảng cùng lúc."
+  ],
+  "stars": 2185,
+  "starsToday": 23,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}

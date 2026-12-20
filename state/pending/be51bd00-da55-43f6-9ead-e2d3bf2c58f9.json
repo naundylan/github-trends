@@ -1,0 +1,37 @@
+{
+  "id": "be51bd00-da55-43f6-9ead-e2d3bf2c58f9",
+  "repo": "AienTech/dossier",
+  "url": "https://github.com/AienTech/dossier",
+  "category": "Productivity/Personal Tool",
+  "summary": "Ứng dụng self-hosted xây dựng resume và cover letter tùy chỉnh từ profile, sử dụng Next.js và LLM cục bộ.",
+  "usecases": [
+    "Tự động tạo resume và cover letter cho từng ứng tuyển cụ thể.",
+    "Theo dõi và quản lý tiến độ ứng tuyển trong một dashboard riêng.",
+    "Lưu trữ an toàn profile và dữ liệu cá nhân trên server riêng."
+  ],
+  "ideas": [
+    "Kết hợp với API tuyển dụng để nộp đơn tự động theo yêu cầu.",
+    "Phân tích kỹ năng từ profile và đề xuất cải thiện nội dung.",
+    "Tính năng đa ngôn ngữ tự động dịch resume cho ứng tuyển quốc tế."
+  ],
+  "stars": 6221,
+  "starsToday": 48,
+  "language": "TypeScript",
+  "topics": [
+    "caprover",
+    "cover-letter",
+    "docker",
+    "job-application-tracker",
+    "job-search",
+    "llm",
+    "local-llm",
+    "nextjs",
+    "ollama",
+    "postgresql",
+    "resume",
+    "self-hosted",
+    "typescript"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}

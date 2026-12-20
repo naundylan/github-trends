@@ -1,0 +1,28 @@
+{
+  "id": "bb6358f8-0637-4e0e-9266-42d871ded50d",
+  "repo": "flowsint/flowsint",
+  "url": "https://github.com/flowsint/flowsint",
+  "category": "Security/Pentest",
+  "summary": "Nền tảng đồ họa cho các cuộc điều tra bảo mật, OSINT và recon, giúp analyst trực quan hóa và mở rộng các quy trình điều tra dựa trên đồ thị.",
+  "usecases": [
+    "Thu thập và phân tích OSINT với đồ thị tương tác cho các mối đe dọa bảo mật.",
+    "Tự động hóa quy trình recon và correlation dữ liệu từ nhiều nguồn.",
+    "Giúp analyst bảo mật trực quan hóa đường tấn công và mối quan hệ entity."
+  ],
+  "ideas": [
+    "Kết hợp LLM để tự động tóm tắt kết quả điều tra và đánh giá mức độ nguy hiểm.",
+    "Xuất đồ thị điều ra formats như Neo4j hoặc GraphML để phân tích sâu hơn.",
+    "Tạo dashboard real-time cho các sự kiện bảo mật từ nhiều nguồn dữ liệu liên động."
+  ],
+  "stars": 10416,
+  "starsToday": 17,
+  "language": "TypeScript",
+  "topics": [
+    "investigation",
+    "osint",
+    "recon",
+    "python"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}

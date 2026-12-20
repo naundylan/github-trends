@@ -1,0 +1,29 @@
+{
+  "id": "8975a247-564d-4998-88e1-ea85a8a02816",
+  "repo": "pytest-dev/pytest",
+  "url": "https://github.com/pytest-dev/pytest",
+  "category": "Testing/QA",
+  "summary": "Khung test framework cho Python, giúp viết test đơn giản nhưng mở rộng đủ khả năng hỗ trợ kiểm thử chức năng phức tạp.",
+  "usecases": [
+    "Viết và chạy unit test cho các dự án Python nhỏ và trung bình.",
+    "Thực hiện kiểm thử tích hợp (functional testing) cho ứng dụng web hoặc backend lớn.",
+    "Tích hợp vào CI/CD pipeline để chạy test tự động trên mỗi commit/pull request."
+  ],
+  "ideas": [
+    "Kết hợp với Playwright hoặc Selenium để thực hiện end-to-end testing cho ứng dụng web.",
+    "Phát triển plugin pytest tùy chỉnh để test các query hoặc giao diện database cụ thể.",
+    "Sử dụng pytest để benchmark performance các function critical trong sản phẩm."
+  ],
+  "stars": 14952,
+  "starsToday": 23,
+  "language": "Python",
+  "topics": [
+    "unit-testing",
+    "test",
+    "testing",
+    "python",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Testing-QA.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}

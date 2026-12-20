@@ -1,0 +1,36 @@
+{
+  "id": "aca17419-4fff-4f86-a074-dceb55a3451d",
+  "repo": "Silo-Server/silo-server",
+  "url": "https://github.com/Silo-Server/silo-server",
+  "category": "Backend Framework",
+  "summary": "Dự án server truyền média self-hosted dùng Go backend, React UI, Docker, hỗ trợ transcoding và API tương thích Jellyfin để phát nội lượng đa phương tiện.",
+  "usecases": [
+    "Phát trực tiếp luồng media trên mạng nội bộ với transcoding trên-the-fly.",
+    "Thay thế Jellyfin hoặc Plex với self-hosted option tùy chỉnh.",
+    "Tích hợp với client đa nền tảng thông qua API Jellyfin-compatible."
+  ],
+  "ideas": [
+    "Kết hợp với FFmpeg pipelines tự động để chuyển đổi định dạng dựa trên khả năng thiết bị client.",
+    "Phát triển plugin cho các client Plex/Jellyfin để hỗ trợ tính năng transcoding phân tán.",
+    "Triển khai chế độ multi-tenant cho nhiều user/nhóm với quyền truy cập riêng."
+  ],
+  "stars": 1477,
+  "starsToday": 19,
+  "language": "Go",
+  "topics": [
+    "silo",
+    "docker",
+    "ffmpeg",
+    "golang",
+    "jellyfin",
+    "media-server",
+    "postgresql",
+    "react",
+    "redis",
+    "self-hosted",
+    "streaming",
+    "transcoding"
+  ],
+  "notePath": "notes/Backend-Framework.md",
+  "createdAt": "2026-12-20T21:02:13.833Z"
+}
