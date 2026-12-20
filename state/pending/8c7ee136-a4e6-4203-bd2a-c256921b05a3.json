@@ -1,0 +1,28 @@
+{
+  "id": "8c7ee136-a4e6-4203-bd2a-c256921b05a3",
+  "repo": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "category": "AI/LLM",
+  "summary": "Hệ thống mã nguồn mở cho các mô hình con người parametric và stack perception, bắt đầu từ GNM Head, dùng cho nghiên cứu AI và đồ họa.",
+  "usecases": [
+    "Tạo dữ liệu huấn luyện cho pose estimation và nhận diện con người",
+    "Phát triển ứng dụng avatar và virtual try-on thời gian thực",
+    "Nghiên cứu mô hình hóa con người parametric cho computer vision"
+  ],
+  "ideas": [
+    "Kết hợp với LLM để sinh ra nhân vật 3D từ văn bản",
+    "Áp dụng trong VR/AR đại diện người dùng động",
+    "Tự động hóa pipeline đánh dấu dữ liệu training"
+  ],
+  "stars": 3043,
+  "starsToday": 351,
+  "language": "Python",
+  "topics": [
+    "3dmm",
+    "gnm",
+    "parametric-model",
+    "digital-human"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-20T03:03:02.806Z"
+}

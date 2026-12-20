@@ -1,0 +1,44 @@
+{
+  "id": "a545f373-2fbe-4a65-805c-ec95cd4b7704",
+  "repo": "CloakHQ/CloakBrowser",
+  "url": "https://github.com/CloakHQ/CloakBrowser",
+  "category": "Security/Pentest",
+  "summary": "Trình duyệt Chromium ẩn danh nguồn mở vượt qua bot detection, Cloudflare và reCAPTCHA, hoạt động như drop-in replacement cho Playwright/Selenium trong web scraping và tự động hóa an toàn.",
+  "usecases": [
+    "Web scraping dữ liệu từ các trang web có bảo vệ chống bot khắt khe.",
+    "Tự động hóa kiểm thử ứng dụng web mà không bị phát hiện bởi hệ thống fingerprint/bot.",
+    "Quản lý nhiều tác vụ tự động hoặc tài khoản cần tránh fingerprinting và phát hiện."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để thực hiện các tác vụ tự động phức tạp truy cập web an toàn.",
+    "Phát triển chế độ tùy chỉnh fingerprint cho các kịch bản scraping đặc biệt.",
+    "Sử dụng trong nghiên cứu bảo mật để test khả năng chống bot của các dịch vụ mới."
+  ],
+  "stars": 36206,
+  "starsToday": 136,
+  "language": "Python",
+  "topics": [
+    "anti-detect",
+    "bot-detection",
+    "browser-automation",
+    "chromium",
+    "cloudflare",
+    "fingerprint",
+    "playwright",
+    "recaptcha",
+    "stealth-browser",
+    "web-scraping",
+    "ai-agents",
+    "antidetect-browser",
+    "captcha-bypass",
+    "cloudflare-bypass",
+    "headless-browser",
+    "puppeteer",
+    "python",
+    "selenium",
+    "undetected",
+    "webscraping"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-20T03:03:02.806Z"
+}

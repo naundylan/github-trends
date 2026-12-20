@@ -1,0 +1,37 @@
+{
+  "id": "b92c5246-7bd3-4d3f-b174-57ee3a792039",
+  "repo": "AienTech/dossier",
+  "url": "https://github.com/AienTech/dossier",
+  "category": "AI/LLM",
+  "summary": "Ứng dụng tự host tìm việc và xây dựng CV, sử dụng LLM để tự động tạo hồ sơ và thư xin việc tùy chỉnh.",
+  "usecases": [
+    "Tự động tạo CV và thư xin việc tùy chỉnh cho từng ứng viên khi nộp đơn việc làm.",
+    "Quản lý theo dõi tiến độ ứng tuyển và lưu trữ hồ sơ ứng viên tại chính nhà máy.",
+    "Sử dụng LLM cục bộ (local-llm) để bảo vệ dữ liệu cá nhân trong khi vẫn tạo nội dung chất lượng."
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng tuyển dụng để nộp đơn trực tiếp từ ứng dụng.",
+    "Tạo tính năng phân tích kỹ năng từ CV để đề xuất các công việc phù hợp.",
+    "Phát triển chế độ offline-first cho ứng dụng, đồng bộ dữ liệu khi có kết nối."
+  ],
+  "stars": 6179,
+  "starsToday": 114,
+  "language": "TypeScript",
+  "topics": [
+    "caprover",
+    "cover-letter",
+    "docker",
+    "job-application-tracker",
+    "job-search",
+    "llm",
+    "local-llm",
+    "nextjs",
+    "ollama",
+    "postgresql",
+    "resume",
+    "self-hosted",
+    "typescript"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-20T03:03:02.806Z"
+}

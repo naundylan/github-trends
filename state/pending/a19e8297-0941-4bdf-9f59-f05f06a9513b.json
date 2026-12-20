@@ -1,0 +1,37 @@
+{
+  "id": "a19e8297-0941-4bdf-9f59-f05f06a9513b",
+  "repo": "CherryHQ/cherry-studio",
+  "url": "https://github.com/CherryHQ/cherry-studio",
+  "category": "AI/LLM",
+  "summary": "Cherry Studio là workspace AI tập trung để quản lý, tương tác và triển khai các mô hình LLM, agent và công cụ RAG để提升 năng suất làm việc.",
+  "usecases": [
+    "Quản lý và chuyển đổi giữa nhiều provider LLM (OpenAI, Ollama, Anthropic) trong cùng một giao diện chat.",
+    "Tạo và triển khai AI agent tự động cho tác vụ như tìm kiếm dữ liệu, xử lý văn bản hoặc viết code.",
+    "Sử dụng RAG để truy xuất thông tin từ tài liệu nội bộ và kết hợp với các mô hình ngôn ngữ."
+  ],
+  "ideas": [
+    "Tính năng đồng bộ hội thoại cross-device với lưu trữ local và bảo mật end-to-end.",
+    "Phát triển plugin cho phép agent sử dụng công cụ hệ thống (file explorer, web search) một cách an toàn và có thể kiểm soát.",
+    "Tạo mẫu workspace pré-configure cho các trường hợp sử dụng cụ thể như viết bài, phân tích dữ liệu hoặc hỗ trợ khách hàng."
+  ],
+  "stars": 54580,
+  "starsToday": 40,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "agent-workspace",
+    "agentic-workspace",
+    "ai-models",
+    "ai-productivity",
+    "ai-workspace",
+    "agent-skills",
+    "llm",
+    "mcp-client",
+    "ollama",
+    "computer-use",
+    "mcp",
+    "rag"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-20T03:03:02.806Z"
+}

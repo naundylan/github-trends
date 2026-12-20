@@ -1,0 +1,44 @@
+{
+  "id": "c68e3889-ee13-479d-9610-6884aa4e2193",
+  "repo": "eugenioenko/ttt",
+  "url": "https://github.com/eugenioenko/ttt",
+  "category": "CLI Tool",
+  "summary": "Trình soạn thảo văn bản terminal (TUI) nhẹ, cung cấp trải nghiệm GUI trong terminal với một bản duy nhất và không cần cấu hình.",
+  "usecases": [
+    "Soạn thảo code nhanh trực tiếp trên terminal thay vì mở IDE",
+    "Xem và sửa file log hoặc cấu hình hệ thống trên server từ xa",
+    "Dùng làm editor nhẹ cho các dự án cần thao tác nhanh trên terminal không có GUI"
+  ],
+  "ideas": [
+    "Tích hợp với SSH workflow để edit file trên server một cách mượt mà qua terminal",
+    "Phát triển plugin LSP (Language Server Protocol) cho TTT để hỗ trợ autocompletion",
+    "Sử dụng làm nền tảng cho các IDE terminal tùy chỉnh hoặc automation scripts"
+  ],
+  "stars": 1417,
+  "starsToday": 23,
+  "language": "Go",
+  "topics": [
+    "cli",
+    "code-editor",
+    "go",
+    "golang",
+    "lsp",
+    "terminal",
+    "terminal-emulator",
+    "text-editor",
+    "tui",
+    "vscode-alternative",
+    "developer-tools",
+    "git-integration",
+    "ide",
+    "syntax-highlighting",
+    "tcell",
+    "diff",
+    "editor",
+    "text",
+    "ttt",
+    "herdr-plugin"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-20T03:03:02.806Z"
+}

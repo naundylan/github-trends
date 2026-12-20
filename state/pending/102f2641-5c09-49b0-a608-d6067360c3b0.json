@@ -1,0 +1,23 @@
+{
+  "id": "102f2641-5c09-49b0-a608-d6067360c3b0",
+  "repo": "betterleaks/betterleaks",
+  "url": "https://github.com/betterleaks/betterleaks",
+  "category": "Security/Pentest",
+  "summary": "Betterleaks là công cụ mã nguồn mở quét và tìm các bí mật (secrets) bị rò rỉ trên repository và môi trường công khai, giúp phát hiện nguy cơ bảo mật sớm.",
+  "usecases": [
+    "Quét mã nguồn trên GitHub/Bitbucket để phát hiện API keys, mật khẩu và token rò rỉ.",
+    "Tích hợp vào pipeline CI/CD để tự động kiểm tra bảo mật trước khi deploy ứng dụng.",
+    "Giám sát repository công khai liên tục để cảnh báo dữ liệu nhạy cảm bị lộ."
+  ],
+  "ideas": [
+    "Kết hợp với hệ thống thông báo tự động (email/Slack) khi phát hiện secret mới xuất hiện.",
+    "Phát triển plugin cho IDE để cảnh báo real-time khi developer nhập hoặc lưu secret không an toàn.",
+    "Sử dụng để audit tuân thủ các chính sách bảo mật nội bộ và kiểm tra an toàn cho các dự án doanh nghiệp."
+  ],
+  "stars": 3591,
+  "starsToday": 95,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-20T03:03:02.806Z"
+}

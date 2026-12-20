@@ -1,0 +1,40 @@
+{
+  "id": "6c93509c-37c5-4ebc-9977-47b823b9b8fe",
+  "repo": "westpoint-io/mimik",
+  "url": "https://github.com/westpoint-io/mimik",
+  "category": "Productivity/Personal Tool",
+  "summary": "Mở rộng trình duyệt và ứng dụngdesktop将 chuỗi tương tác thành các hướng dẫn bước một với ảnh chụp màn hình đã chú thích, giúp tự động hóa tạo tài liệu và hướng dẫn.",
+  "usecases": [
+    "Tự động tạo hướng dẫn sử dụng sản phẩm cho bộ phận hỗ trợ khách hàng.",
+    "Giảm công sức ghi lại quy trình làm việc cho đội ngũ phát triển phần mềm.",
+    "Giảng dạy các thao tác mới cho nhân viên thông qua các bước trực quan và ảnh chụp."
+  ],
+  "ideas": [
+    "Kết hợp AI tạo mô tả tự động cho từng bước hướng dẫn.",
+    "Đồng bộ hướng dẫn giữa web và mobile để tiếp tục học tập trên thiết bị khác.",
+    "Xuất hướng dẫn thành tài liệu PDF hoặc Word để chia sẻ nội bộ."
+  ],
+  "stars": 2720,
+  "starsToday": 176,
+  "language": "TypeScript",
+  "topics": [
+    "browser-extension",
+    "chrome-extension",
+    "documentation",
+    "firefox-extension",
+    "local-first",
+    "manifest-v3",
+    "privacy-first",
+    "productivity",
+    "react",
+    "screenshot",
+    "step-by-step-guide",
+    "tutorial",
+    "typescript",
+    "workflow",
+    "wxt",
+    "guide-generator"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-20T03:03:02.806Z"
+}

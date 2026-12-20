@@ -1,0 +1,44 @@
+{
+  "id": "9c8305a6-5046-4561-820c-5bb8766a4401",
+  "repo": "FortoGraphy/prism-download-manager",
+  "url": "https://github.com/FortoGraphy/prism-download-manager",
+  "category": "Desktop App",
+  "summary": "Tải xuống mã nguồn mở miễn phí cho Windows, macOS, Linux với nhiều kết nối song song, hỗ trợ video, MP3, torrent và resume khôi phục.",
+  "usecases": [
+    "Thay thế IDM thương mại trên nhiều nền tảng",
+    "Tải video và nhạc hàng loạt từ YouTube và web",
+    "Tải torrent với khả năng resume khi mạng gián đoạn"
+  ],
+  "ideas": [
+    "Tích hợp AI tối ưu tốc độ và lựa chọn kết nối",
+    "Phát triển plugin trình duyệt bắt đầu tải trực tiếp",
+    "Thêm quản lý và phân loại tải xuống theo loại nội dung"
+  ],
+  "stars": 5898,
+  "starsToday": 199,
+  "language": "Rust",
+  "topics": [
+    "bittorrent",
+    "browser-extension",
+    "cross-platform",
+    "download-manager",
+    "downloader",
+    "idm-alternative",
+    "open-source",
+    "rust",
+    "tauri",
+    "youtube-downloader",
+    "download-accelerator",
+    "huggingface",
+    "internet-download-manager",
+    "linux",
+    "macos",
+    "tauri-app",
+    "torrent-client",
+    "video-downloader",
+    "windows",
+    "yt-dlp"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-20T03:03:02.806Z"
+}
