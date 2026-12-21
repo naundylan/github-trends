@@ -1,0 +1,29 @@
+{
+  "id": "85059f73-c71d-4e3f-80d5-a72658e57453",
+  "repo": "deepseek-ai/3FS",
+  "url": "https://github.com/deepseek-ai/3FS",
+  "category": "AI/LLM",
+  "summary": "Hệ thống file phân tán cao hiệu suất giải quyết thách thức training và inference workloads của AI.",
+  "usecases": [
+    "Cung cấp lưu trữ dữ liệu tốc độ cao cho quá trình training mô hình AI quy mô lớn",
+    "Tối ưu hóa throughput truy cập dữ liệu cho inference service thực thời",
+    "Hỗ trợ phân phối dataset và checkpoint giữa các node training phân tán"
+  ],
+  "ideas": [
+    "Tích hợp với PyTorch/XLA để giảm overhead I/O qua file system chuyên dụng",
+    "Xây dựng lưu trữ cache KV (key-value) cho inference system dựa trên 3FS",
+    "Sử dụng erasure coding của 3FS để xây dựng lưu trữ AI chi phí hiệu quả trên cloud"
+  ],
+  "stars": 11533,
+  "starsToday": 482,
+  "language": "C++",
+  "topics": [
+    "distributed-file-system",
+    "kvcache",
+    "rdma",
+    "ai-infra",
+    "erasure-coding"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-21T20:45:03.836Z"
+}

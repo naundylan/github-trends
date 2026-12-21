@@ -1,0 +1,43 @@
+{
+  "id": "3e58cec8-02e0-4af5-8fb2-1da50d0d287c",
+  "repo": "wilsonfreitas/awesome-quant",
+  "url": "https://github.com/wilsonfreitas/awesome-quant",
+  "category": "Awesome List/Curated Resource",
+  "summary": "awesome-quant là danh sách nguồn mở được curate phong phú các thư viện, gói và tài liệu cho lĩnh vực tài chính lượng, bao gồm dữ liệu tài chính, công cụ giao thuật và bot giao dịch.",
+  "usecases": [
+    "Nghiên cứu và phát triển các chiến thuật giao dịch tự động dựa trên dữ liệu cổ phiếu và phân tích kỹ thuật.",
+    "Tìm kiếm và tích hợp API tài chính (như Yahoo Finance, Google Finance) vào các dự án phân tích dữ liệu số liệu.",
+    "Học tập và tham khảo các thư viện mã nguồn mở cho mô hình định lượng và robot giao dịch."
+  ],
+  "ideas": [
+    "Xây dựng nền tảng giao dịch tự động (trading platform) bằng cách kết hợp các thư viện từ danh sách với API broker.",
+    "Tạo dashboard trực quan hóa dữ liệu thị trường tài chính theo thời gian thực sử dụng các công cụ visualization từ danh sách."
+  ],
+  "stars": 31598,
+  "starsToday": 165,
+  "language": "Python",
+  "topics": [
+    "finance",
+    "financial-data",
+    "stock-data",
+    "awesome",
+    "awesome-list",
+    "quantitative-finance",
+    "quant",
+    "quantitative-trading",
+    "yahoo-finance",
+    "finance-api",
+    "google-finance",
+    "trading-strategies",
+    "financial-instruments",
+    "trading-algorithms",
+    "algotrading",
+    "algorithmic-trading-engine",
+    "algorithmic-trading-library",
+    "technical-analysis",
+    "trading-bot",
+    "arbitrage-bot"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-21T20:45:03.836Z"
+}

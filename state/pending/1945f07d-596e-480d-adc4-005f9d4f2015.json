@@ -1,0 +1,43 @@
+{
+  "id": "1945f07d-596e-480d-adc4-005f9d4f2015",
+  "repo": "InukaAsith/TwinDesk",
+  "url": "https://github.com/InukaAsith/TwinDesk",
+  "category": "Desktop App",
+  "summary": "TwinDesk là ứng dụng mã nguồn mở cho phép điều khiển đồng bộ màn hình, tệp tin, clipboard, tin nhắn và thông báo giữa các thiết bị Mac, Windows, Linux, Android và iOS mà không cần tài khoản hay mạng chia sẻ.",
+  "usecases": [
+    "Kiểm soát máy tính desktop và laptop từ một bàn phím/mouse duy nhất cùng với điện thoại di động.",
+    "Chia sẻ tệp tin, lịch sử clipboard và nội dung copy-paste giữa máy tính và điện thoại thực thời.",
+    "Nhận và trả lời tin nhắn/SMS từ máy tính khi đang sử dụng điện thoại."
+  ],
+  "ideas": [
+    "Kết hợp với các công cụ AI để tự động hóa tác vụ giữa thiết bị (ví dụ: chuyển văn bản từ điện thoại sang máy để xử lý bằng LLM).",
+    "Phát triển module chia sẻ mạng LAN riêng cho các đội nhóm làm việc cùng một không gian làm việc ảo."
+  ],
+  "stars": 7400,
+  "starsToday": 318,
+  "language": "JavaScript",
+  "topics": [
+    "linux",
+    "macbook",
+    "macos",
+    "mouse-sharing",
+    "productivity",
+    "screen-sharing",
+    "windows",
+    "android",
+    "connect",
+    "electron",
+    "kvm",
+    "synergy-alternative",
+    "kde-connect-alternative",
+    "phone-link-alternative",
+    "apple-ecosystem",
+    "intel-unison-alternative",
+    "ios",
+    "ios-windows",
+    "sidecar-alternative",
+    "file-sharing"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-21T20:45:03.836Z"
+}

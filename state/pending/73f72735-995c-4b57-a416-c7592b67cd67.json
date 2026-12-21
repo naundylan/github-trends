@@ -1,0 +1,23 @@
+{
+  "id": "73f72735-995c-4b57-a416-c7592b67cd67",
+  "repo": "MengTo/Skills",
+  "url": "https://github.com/MengTo/Skills",
+  "category": "AI Agent/Automation",
+  "summary": "Cung cấp kỹ năng và công cụ cho thiết kế và xây dựng sử dụng các agent AI (Codex, Claude, Cursor) để tự động hóa phát triển ứng dụng và game.",
+  "usecases": [
+    "Tự động hóa viết code và refactor dựa trên prompt thiết kế",
+    "Tạo prototype nhanh cho các ý tưởng app/game từ giao diện Figma",
+    "Hỗ trợ đào tạo team cách sử dụng AI coding agents hiệu quả"
+  ],
+  "ideas": [
+    "Tích hợp agent AI với workflow design-to-code để tạo sản phẩm từ sketch đến app",
+    "Phát triển personal AI assistant tùy chỉnh theo phong cách developer",
+    "Tạo marketplace các skill package cho các agent AI khác nhau"
+  ],
+  "stars": 12228,
+  "starsToday": 550,
+  "language": "HTML",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-21T20:45:03.836Z"
+}

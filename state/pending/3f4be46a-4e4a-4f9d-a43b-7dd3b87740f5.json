@@ -1,0 +1,23 @@
+{
+  "id": "3f4be46a-4e4a-4f9d-a43b-7dd3b87740f5",
+  "repo": "NVIDIA/NOCA",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "category": "AI Agent/Automation",
+  "summary": "NVIDIA NOCA là một computer-use agent và CLI cho các quy trình desktop, trình duyệt và terminal trên máy격离离, tự động hóa tương tác hệ điều hành và ứng dụng.",
+  "usecases": [
+    "Tự động hóa các tác vụ lặp đi lặp lại trên desktop như quản lý file và nhập liệu",
+    "Tự động kiểm thử và điều khiển trình duyệt cho các tương tác web",
+    "Tích hợp với terminal để tự động hóa các lệnh hệ thống và workflows DevOps"
+  ],
+  "ideas": [
+    "Tạo personal assistant có thể điều khiển toàn bộ môi trường làm việc thông qua lệnh ngôn ngữ tự nhiên",
+    "Tự động hóa hệ thống nhà thông minh bằng cách điều khiển desktop và ứng dụng",
+    "Sử dụng làm nền tảng cho các công cụ tự động test UI/UX trên nhiều nền tảng"
+  ],
+  "stars": 5954,
+  "starsToday": 3053,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-21T20:45:03.836Z"
+}

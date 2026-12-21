@@ -1,0 +1,28 @@
+{
+  "id": "42933651-906c-425a-b48b-2436ad1f1c80",
+  "repo": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "category": "Computer Vision",
+  "summary": "GNM cung cấp hệ sinh thái mã nguồn mở về mô hình con người parametric và perception stacks, bắt đầu từ GNM Head, để tạo ra và tùy chỉnh các mô hình con người 3D.",
+  "usecases": [
+    "Tạo avatar động thực tế cho trò chơi, VR/AR và thương mại điện tử",
+    "Phân tích tư thế và biểu cảm cho ứng dụng y tế hoặc giáo dục",
+    "Hỗ trợ tự động hóa motion capture cho sản xuất animation"
+  ],
+  "ideas": [
+    "Kết hợp với voice synthesis để tạo ra nhân vật nói chuyện tự động và tương tác",
+    "Dùng trong phục hồi chuyển động (motion capture) cho phim và sản xuất nội dung",
+    "Xây dựng hệ thống theo dõi tư thế thời thực cho các lớp tập thể dục trực tuyến và gaming"
+  ],
+  "stars": 6369,
+  "starsToday": 1826,
+  "language": "Python",
+  "topics": [
+    "3dmm",
+    "gnm",
+    "parametric-model",
+    "digital-human"
+  ],
+  "notePath": "notes/Computer-Vision.md",
+  "createdAt": "2026-12-21T20:45:03.836Z"
+}

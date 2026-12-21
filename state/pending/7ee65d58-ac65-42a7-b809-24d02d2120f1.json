@@ -1,0 +1,32 @@
+{
+  "id": "7ee65d58-ac65-42a7-b809-24d02d2120f1",
+  "repo": "openhackai/OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "category": "Security/Pentest",
+  "summary": "OpenHack là bộ công cụ mã nguồn mở #1 để tạo và quản lý các agent tấn công tự động cho kiểm thử xâm nhập và đánh giá bảo mật LLM.",
+  "usecases": [
+    "Tự động hóa pentest cho ứng dụng LLM và hệ thống AI.",
+    "Mô phỏng các cuộc tấn công thực tế để phát hiện lỗ hổng trong pipeline AI.",
+    "Tích hợp vào workflow DevSecOps để kiểm tra bảo mật liên tục."
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để scan bảo mật tự động tại mỗi commit.",
+    "Phát triển plugin bảo vệ tự động cho các framework AI phổ biến.",
+    "Sử dụng dữ liệu tấn công tạo ra để train model phát hiện xâm nhập."
+  ],
+  "stars": 3920,
+  "starsToday": 1189,
+  "language": "TypeScript",
+  "topics": [
+    "agents",
+    "llm",
+    "ai",
+    "sast",
+    "security",
+    "cybersecurity",
+    "hacking",
+    "pentest"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-21T20:45:03.836Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "fe8ca6dc-1d9e-4319-b2ee-ba485f20786c",
+  "repo": "NVIDIA/garak",
+  "url": "https://github.com/NVIDIA/garak",
+  "category": "Security/Pentest",
+  "summary": "Garak là công cụ scanner mã nguồn mở đánh giá và tìm lỗ hổng bảo mật trong các mô hình LLM.",
+  "usecases": [
+    "Đánh giá tính an toàn của model LLM trước khi triển khai sản xuất.",
+    "Tự động tìm và báo cáo các điểm yếu như prompt injection hoặc rò rỉ dữ liệu.",
+    "Sử dụng trong nghiên cứu để phân tích mối liên hệ giữa cấu trúc model và lỗ hổng bảo mật."
+  ],
+  "ideas": [
+    "Tích hợp garak vào pipeline test tự động cho kiểm tra bảo mật định kỳ.",
+    "Phát triển báo cáo tùy chỉnh cho doanh nghiệp về mức độ an toàn model của họ.",
+    "Sử dụng kết quả scan để train thêm model bảo vệ hoặc filter nội dung."
+  ],
+  "stars": 11752,
+  "starsToday": 647,
+  "language": "Python",
+  "topics": [
+    "ai",
+    "llm-evaluation",
+    "llm-security",
+    "security-scanners",
+    "vulnerability-assessment"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-21T20:45:03.836Z"
+}
