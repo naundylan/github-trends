@@ -1,0 +1,33 @@
+{
+  "id": "0c76ad1c-5118-4390-8ada-299836ecfabf",
+  "repo": "zzet/gortex",
+  "url": "https://github.com/zzet/gortex",
+  "category": "Developer Tool",
+  "summary": "Goreth là daemon cục bộ nhanh chóng tạo đồ thị code graph, hỗ trợ 258 ngôn ngữ và phục vụ cho nhiều AI coding agents cùng lúc, cung cấp nguồn code chính xác, người gọi và blast radius với ít token hơn nhiều so với grep + read.",
+  "usecases": [
+    "AI coding agents truy cập codebase lớn nhanh chóng và chính xác mà không cần gửi code lên đám mây.",
+    "Quản lý context window cho nhiều worktree và repo cùng lúc trong môi trường local-first.",
+    "Phân tích blast radius và call graph cho công việc refactoring hoặc debugging."
+  ],
+  "ideas": [
+    "Kết hợp local LLM để tạo IDE cá nhân hiểu toàn bộ codebase mà không cần mạng.",
+    "Sử dụng làm nền tảng cho công cụ code review tự động phân tích tác động của thay đổi.",
+    "Triển khai trong môi trường air-gapped cho các công ty an ninh cao."
+  ],
+  "stars": 2998,
+  "starsToday": 13,
+  "language": "Go",
+  "topics": [
+    "ai-tools",
+    "code-assistant",
+    "graphrag",
+    "knowledge-graph",
+    "context-window",
+    "context-window-optimization",
+    "local-first",
+    "code-analysis",
+    "codegraph"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}

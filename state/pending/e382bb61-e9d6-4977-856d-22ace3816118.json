@@ -1,0 +1,26 @@
+{
+  "id": "e382bb61-e9d6-4977-856d-22ace3816118",
+  "repo": "erigontech/erigon",
+  "url": "https://github.com/erigontech/erigon",
+  "category": "Blockchain/Web3",
+  "summary": "Triển khai Ethereum trên biên hiệu suất, cung cấp client node Ethereum tối ưu tốc độ và tài nguyên.",
+  "usecases": [
+    "Chạy node Ethereum chính thức với hiệu suất cao và chi phí thấp",
+    "Phân tích và theo dõi giao dịch blockchain cho ứng dụng doanh nghiệp",
+    "Hỗ trợ phát triển layer-2 và giải pháp tối ưu consensus"
+  ],
+  "ideas": [
+    "Sử dụng làm nền tảng explorer blockchain cá nhân hoặc dịch vụ indexing",
+    "Kết hợp với rollup/sharding để tăng throughput cho mạng lưới",
+    "Phát triển API truy vấn dữ liệu blockchain với latency thấp"
+  ],
+  "stars": 3633,
+  "starsToday": 3,
+  "language": "Go",
+  "topics": [
+    "ethereum",
+    "blockchain"
+  ],
+  "notePath": "notes/Blockchain-Web3.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}

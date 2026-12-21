@@ -1,0 +1,30 @@
+{
+  "id": "44a7d4e4-cbea-4b5d-b591-77032a28b77f",
+  "repo": "Azure/azure-dev",
+  "url": "https://github.com/Azure/azure-dev",
+  "category": "Developer Tool",
+  "summary": "Azure/dev là CLI dành cho nhà phát triển để build và deploy ứng dụng AI trên Azure, bao gồm các giai đoạn code, build, deploy, monitor",
+  "usecases": [
+    "Tự động hóa pipeline CI/CD cho các ứng dụng AI trên Azure",
+    "Quản lý tài nguyên Azure và deploy model qua các lệnh CLI đơn giản",
+    "Tích hợp với Azure DevOps để tạo workflow end-to-end từ code đến monitor"
+  ],
+  "ideas": [
+    "Tự động hóa fine-tuning và deploy model AI qua CLI",
+    "Phát triển extension IDE để deploy resources Azure trực tiếp từ code",
+    "Tạo script sinh mã boilerplate cho các giai đoạn build và deploy AI"
+  ],
+  "stars": 581,
+  "starsToday": 0,
+  "language": "Go",
+  "topics": [
+    "azure",
+    "microsoft",
+    "deployments",
+    "agents",
+    "ai",
+    "cli"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}

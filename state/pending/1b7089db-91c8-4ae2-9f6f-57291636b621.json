@@ -1,0 +1,42 @@
+{
+  "id": "1b7089db-91c8-4ae2-9f6f-57291636b621",
+  "repo": "milvus-io/milvus",
+  "url": "https://github.com/milvus-io/milvus",
+  "category": "Database",
+  "summary": "Milvus là một cơ sở dữ liệu vector cao hiệu suất, dựa trên đám mây, được xây dựng cho tìm kiếm ANN vector khả năng mở rộng, phù hợp cho ứng dụng AI và tìm kiếm tương đồng.",
+  "usecases": [
+    "Tìm kiếm hình ảnh/video dựa trên nội dung (content-based image retrieval).",
+    "Hỗ trợ Retrieval-Augmented Generation (RAG) cho các mô hình LLM.",
+    "Phân loại hoặc nhóm dữ liệu vector trong ứng dụng nhận dạng diện biometric."
+  ],
+  "ideas": [
+    "Xây dựng hệ thống đề xuất bài viết/ sản phẩm dựa trên vector embedding của nội dung.",
+    "Tích hợp vào pipeline xử lý speech-to-text để tìm kiếm đoạn audio/video bằng nội dung.",
+    "Phát triển một 'knowledge base' cá nhân có thể tìm kiếm bằng ngôn ngữ tự nhiên thông qua vector similarity."
+  ],
+  "stars": 46920,
+  "starsToday": 7,
+  "language": "Go",
+  "topics": [
+    "anns",
+    "nearest-neighbor-search",
+    "faiss",
+    "vector-search",
+    "image-search",
+    "hnsw",
+    "vector-database",
+    "embedding-database",
+    "embedding-store",
+    "vector-store",
+    "vector-similarity",
+    "embedding-similarity",
+    "distributed",
+    "golang",
+    "llm",
+    "cloud-native",
+    "diskann",
+    "rag"
+  ],
+  "notePath": "notes/Database.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}

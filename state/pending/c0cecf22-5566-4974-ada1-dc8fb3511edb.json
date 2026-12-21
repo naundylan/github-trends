@@ -1,0 +1,30 @@
+{
+  "id": "c0cecf22-5566-4974-ada1-dc8fb3511edb",
+  "repo": "adobe/react-spectrum",
+  "url": "https://github.com/adobe/react-spectrum",
+  "category": "UI/Component Library",
+  "summary": "React Spectrum là bộ thư viện và công cụ từ Adobe giúp xây dựng trải nghiệm người dùng thích ứng, tiếp cận được và mạnh mẽ, tương thích với design systems hiện đại.",
+  "usecases": [
+    "Phát triển ứng dụng web doanh nghiệp tuân thủ chuẩn WAI-ARIA và tiếp cận được.",
+    "Xây dựng design system nhất quán across web và mobile platforms.",
+    "Tạo giao diện cho các ứng dụng HMI/IoT cần thích ứng theo thiết bị và préférence người dùng."
+  ],
+  "ideas": [
+    "Kết hợp Figma API để đồng bộ component library tự động giữa thiết kế và code.",
+    "Sử dụng trong các dự án trực quan hóa dữ liệu thời thực cần giao diện responsive và accessible.",
+    "Phát triển bộ theme động tự động dựa trên préférence người dùng và điều kiện môi trường."
+  ],
+  "stars": 16164,
+  "starsToday": 11,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "accessibility",
+    "design-systems",
+    "react-components",
+    "wai-aria",
+    "ui-components"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}

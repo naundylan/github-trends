@@ -1,0 +1,41 @@
+{
+  "id": "c22f25e6-3537-4ca4-9466-90d77c39509b",
+  "repo": "NoFxAiOS/nofx",
+  "url": "https://github.com/NoFxAiOS/nofx",
+  "category": "AI Agent/Automation",
+  "summary": "Trợ lý terminal giao dịch AI hỗ trợ giao dịch tự động cho chứng khoán, vật tư, ngoại tệ và mã hóa tiền tệ.",
+  "usecases": [
+    "Tự động thực thi giao dịch dựa trên sinal AI cho nhiều thị trường tài chính",
+    "Phân tích arbitrage và theo dõi hiệu suất đa sàn giao dịch",
+    "Quản lý portfolio đa lớp với AI hỗ trợ cho forex, cổ phiếu và crypto"
+  ],
+  "ideas": [
+    "Kết hợp dữ liệu thị trường thực thời để tạo bot giao dịch tự học",
+    "Phát triển dashboard trực quan theo dõi hiệu suất AI",
+    "Tích hợp với protocol DeFi để thực thi giao dịch tự động an toàn"
+  ],
+  "stars": 13457,
+  "starsToday": 6,
+  "language": "Go",
+  "topics": [
+    "ai-trading",
+    "agentictrading",
+    "ai",
+    "trading",
+    "arbitrage",
+    "binance",
+    "bitcoin",
+    "exchange",
+    "hyperliquid",
+    "perp-dex",
+    "forex",
+    "metals",
+    "stocks",
+    "x402",
+    "x402-agent",
+    "commodities",
+    "us-stocks"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}

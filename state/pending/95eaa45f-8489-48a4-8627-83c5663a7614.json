@@ -1,0 +1,23 @@
+{
+  "id": "95eaa45f-8489-48a4-8627-83c5663a7614",
+  "repo": "mistralai/mistral-vibe",
+  "url": "https://github.com/mistralai/mistral-vibe",
+  "category": "AI Agent/Automation",
+  "summary": "Mistral Vibe là agent CLI nhẹ giúp viết code và tự động hóa tác vụ phát triển thông qua lệnh dòng lệnh.",
+  "usecases": [
+    "Tự động sinh code boilerplate cho dự án mới",
+    "Giúp review và sửa lỗi code thông qua lệnh CLI",
+    "Tạo script tự động cho quy trình CI/CD đơn giản"
+  ],
+  "ideas": [
+    "Kết hợp với các model LLM khác để hỗ trợ debug phức tạp",
+    "Sử dụng làm công cụ học tập cho lập trình mới bắt đầu",
+    "Tự động hóa viết test cases cho dự án hiện có"
+  ],
+  "stars": 5691,
+  "starsToday": 10,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}

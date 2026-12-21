@@ -1,0 +1,29 @@
+{
+  "id": "e8e96e49-f6af-4f14-8f0d-a3c4e68ff451",
+  "repo": "Azure/AgentBaker",
+  "url": "https://github.com/Azure/AgentBaker",
+  "category": "Infrastructure as Code",
+  "summary": "Agent Baker là thư viện cung cấp khả năng provisioning node agent Kubernetes portable và centralized, hỗ trợ nhiều OS image với k8s binaries tối ưu",
+  "usecases": [
+    "Tự động hóa provisioning node agent K8s trên nhiều môi trường OS khác nhau",
+    "Tích hợp vào các script IaC để deploy cluster K8s trên đám mây",
+    "Sử dụng VHD và cloud-init để tùy chỉnh image OS cho workload K8s"
+  ],
+  "ideas": [
+    "Kết hợp với Terraform Provider để quản lý lifecycle node agent",
+    "Phát triển plugin monitor trạng thái agent cho VS Code",
+    "Tạo script tự động sinh image OS tối ưu dựa trên yêu cầu workload"
+  ],
+  "stars": 165,
+  "starsToday": 0,
+  "language": "Go",
+  "topics": [
+    "k8s",
+    "agent",
+    "vhd",
+    "os",
+    "cloud-init"
+  ],
+  "notePath": "notes/Infrastructure-as-Code.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}

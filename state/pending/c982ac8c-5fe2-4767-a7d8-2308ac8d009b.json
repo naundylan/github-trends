@@ -1,0 +1,30 @@
+{
+  "id": "c982ac8c-5fe2-4767-a7d8-2308ac8d009b",
+  "repo": "cockroachdb/cockroach",
+  "url": "https://github.com/cockroachdb/cockroach",
+  "category": "Database",
+  "summary": "CockroachDB là một cơ sở dữ liệu SQL phânributed đám mây, được thiết kế cho khả năng sẵn sàng cao, mở rộng mượt mà và kiểm soát vị trí dữ liệu.",
+  "usecases": [
+    "Lưu trữ dữ liệu tài chính cần tính toàn vẹn và khả năng phục hồi sau sự cố.",
+    "Phân tán ứng dụng toàn cầu với dữ liệu địa lý phân tán.",
+    "Thay thế cơ sở dữ liệu truyền thống cần khả năng mở rộng horizontal mà không có điểm đơn lẻ."
+  ],
+  "ideas": [
+    "Kết hợp với các công cụ edge computing để triển khai dữ liệu gần người dùng theo khu vực.",
+    "Xây dựng hệ thống ticketing hoặc bán phân tán có yêu cầu cao về consistency.",
+    "Sử dụng làm backend cho các ứng dụng multi-tenant cần isolation dữ liệu tại cấp tenant."
+  ],
+  "stars": 32693,
+  "starsToday": 9,
+  "language": "Go",
+  "topics": [
+    "go",
+    "database",
+    "sql",
+    "distributed-database",
+    "cockroachdb",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Database.md",
+  "createdAt": "2026-12-21T10:00:09.740Z"
+}
