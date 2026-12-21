@@ -1,0 +1,30 @@
+{
+  "id": "ad627fc7-f845-4ffb-ae66-aaaf8dfd967b",
+  "repo": "livekit/agents",
+  "url": "https://github.com/livekit/agents",
+  "category": "AI Agent/Automation",
+  "summary": "Livekit Agents là một framework nguồn mở cho phép phát triển nhanh các AI agent giọng nói và video thời gian thực, tích hợp OpenAI cho các ứng dụng trò chuyện và tự động hóa tương tác.",
+  "usecases": [
+    "Xây dựng trợ lý gọi điện tự động cho khách hàng (voice AI)",
+    "Tạo các ứng dụng trò chuyện video real-time với khả năng nhận diện và phản hồi giọng nói",
+    "Tích hợp vào hệ thống hỗ trợ kỹ thuật để tự động giải quyết vấn đề phổ biến"
+  ],
+  "ideas": [
+    "Kết hợp với các mô hình đa phương thức (multimodal) để AI hiểu và tương tác với giao diện ứng dụng cùng lúc",
+    "Phát triển các AI agent cho các tình huống y tế tư vấn từ xa qua voice+video",
+    "Tạo hệ thống tự động hóa quy trình (workflow automation) bằng voice commands trong môi trường làm việc"
+  ],
+  "stars": 15892,
+  "starsToday": 81,
+  "language": "Python",
+  "topics": [
+    "ai",
+    "real-time",
+    "voice",
+    "video",
+    "agents",
+    "openai"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-21T00:14:03.629Z"
+}

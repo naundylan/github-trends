@@ -1,0 +1,31 @@
+{
+  "id": "e3dc8220-c898-468c-baf2-e57fb12a2358",
+  "repo": "twbs/bootstrap",
+  "url": "https://github.com/twbs/bootstrap",
+  "category": "Web Framework",
+  "summary": "Bootstrap là framework CSS/JavaScript phổ biến nhất giúp phát triển nhanh chóng các trang web responsive và mobile-first.",
+  "usecases": [
+    "Xây dựng giao diện web corporate hoặc landing page nhanh chóng.",
+    "Phát triển ứng dụng web nội bộ (admin dashboard) với consistency.",
+    "Tối ưu hóa tốc độ phát triển cho dự án nhỏ/medium với grid system và components sẵn có."
+  ],
+  "ideas": [
+    "Tích hợp Bootstrap với TailwindCSS để hybrid styling trong cùng một project.",
+    "Tạo theme WordPress/customizer dựa trên Bootstrap components.",
+    "Phát triển component library riêng cho công ty dựa trên Bootstrap markup."
+  ],
+  "stars": 175218,
+  "starsToday": 13,
+  "language": "JavaScript",
+  "topics": [
+    "css",
+    "bootstrap",
+    "javascript",
+    "html",
+    "scss",
+    "css-framework",
+    "sass"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-21T00:14:03.629Z"
+}

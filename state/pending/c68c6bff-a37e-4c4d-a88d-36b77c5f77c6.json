@@ -1,0 +1,44 @@
+{
+  "id": "c68c6bff-a37e-4c4d-a88d-36b77c5f77c6",
+  "repo": "qier222/YesPlayMusic",
+  "url": "https://github.com/qier222/YesPlayMusic",
+  "category": "Desktop App",
+  "summary": "YesPlayMusic là ứng dụng phát nhạcdesktop mã nguồn mở cho macOS, Windows, Linux với hỗ trợ plugin và nhiều nguồn nhạc.",
+  "usecases": [
+    "Phát nhạc local và streaming từ các dịch vụ như Navidrome, Plex, Jellyfin.",
+    "Sử dụng plugin để mở rộng tính năng như lyrics, scrobbling, EQ.",
+    "Làm việc offline trên desktop với giao diện nhẹ và hỗ trợ nhiều định dạng."
+  ],
+  "ideas": [
+    "Tích hợp AI để tạo playlist tự động dựa trên cảm xúc người dùng.",
+    "Phát triển plugin đồng bộ lyrics từ Genius/API cho karaoke tại nhà.",
+    "Tạo phiên bản mobile nhờ mã nguồn Go cross-platform."
+  ],
+  "stars": 34123,
+  "starsToday": 19,
+  "language": "Go",
+  "topics": [
+    "music",
+    "javascript",
+    "music-player",
+    "player",
+    "windows",
+    "mac",
+    "macos",
+    "linux",
+    "desktop-app",
+    "emby",
+    "flutter",
+    "jellyfin",
+    "navidrome",
+    "plex",
+    "subsonic",
+    "mcp",
+    "yesplaymusic-plugin",
+    "lyrics",
+    "self-hosted",
+    "streaming"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-21T00:14:03.629Z"
+}

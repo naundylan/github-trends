@@ -1,0 +1,40 @@
+{
+  "id": "1f64cb50-7dc1-4c1b-a582-ebc3834a35d5",
+  "repo": "westpoint-io/mimik",
+  "url": "https://github.com/westpoint-io/mimik",
+  "category": "Productivity/Personal Tool",
+  "summary": "Mimik là một trình mở rộng trình duyệt và ứng dụng desktop giúp người dùng tự động tạo các hướng dẫn bước-by-bước kèm hình chụp màn hình, phù hợp cho việc onboarding, hỗ trợ kỹ thuật và ghi lại quy trình làm việc.",
+  "usecases": [
+    "Tự động tạo tài liệu hướng dẫn cho nhân viên mới (onboarding)",
+    "Ghi lại và chia sẻ quy trình làm việc phức tạp dưới dạng video hướng dẫn",
+    "Hỗ trợ tự học sản phẩm phần mềm với các bước tương tác được chú thích"
+  ],
+  "ideas": [
+    "Kết hợp với AI để tự động tạo nội dung giải thích dựa trên các màn hình capture",
+    "Phát triển chế độ offline hoàn toàn cho các môi trường an toàn (local-first)",
+    "Tạo marketplace các hướng dẫn hướng dẫn được tạo bởi cộng đồng"
+  ],
+  "stars": 2796,
+  "starsToday": 98,
+  "language": "TypeScript",
+  "topics": [
+    "browser-extension",
+    "chrome-extension",
+    "documentation",
+    "firefox-extension",
+    "local-first",
+    "manifest-v3",
+    "privacy-first",
+    "productivity",
+    "react",
+    "screenshot",
+    "step-by-step-guide",
+    "tutorial",
+    "typescript",
+    "workflow",
+    "wxt",
+    "guide-generator"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-21T00:14:03.629Z"
+}

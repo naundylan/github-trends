@@ -1,0 +1,28 @@
+{
+  "id": "bde65606-5435-4651-aeec-d69e74a30228",
+  "repo": "ZigZagBoi1/V14.00-v14.23-Research",
+  "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+  "category": "Security/Pentest",
+  "summary": "Nghiên cứu jailbreak PS5 phiên bản 14.00-14.23. Cung cấp khả năng đọc/ghi kernel R/W hoàn chỉnh để tùy chỉnh và xây dựng tool personal trên console.",
+  "usecases": [
+    "Thực hiện jailbreak PS5 trên các phiên bản firmware 14.00-14.23 bằng khả năng kernel R/W.",
+    "Phát triển homebrew và custom firmware tùy chỉnh cho PS5 dựa trên khả năng đọc/ghi memory kernel.",
+    "Tích hợp vào các tool bảo mật và reverse engineering để phân tích hành vi kernel trên console."
+  ],
+  "ideas": [
+    "Mở rộng kernel R/W để hỗ trợ modding game PS5 tùy chỉnh, custom assets và gameplay thay đổi.",
+    "Kết hợp với các framework reverse engineering khác để tạo suite toàn diện cho bảo mật và khai thác console.",
+    "Phát triển dashboard giám sát real-time cho trạng thái kernel, sử dụng memory và hoạt động hệ thống trên PS5."
+  ],
+  "stars": 928,
+  "starsToday": 42,
+  "language": "Assembly",
+  "topics": [
+    "ps5",
+    "ps5-homebrew",
+    "ps5-jailbreak",
+    "ps5-tools"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-21T00:14:03.629Z"
+}

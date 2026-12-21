@@ -1,0 +1,32 @@
+{
+  "id": "9098bfbf-4148-4922-81eb-e570aaa54cee",
+  "repo": "openhackai/OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "category": "Security/Pentest",
+  "summary": "Kệ pentest mã nguồn mở tích hợp AI agents để quét bảo mật và đánh giá lỗ hổng.",
+  "usecases": [
+    "Automated SAST and vulnerability scanning with AI assistance",
+    "LLM-powered security analysis and exploit suggestion",
+    "CI/CD integration for continuous pentesting"
+  ],
+  "ideas": [
+    "Security analyst chatbot for CVE lookup and remediation",
+    "Self-healing security bot for auto-fixing findings",
+    "Cloud-native pentest agent for multi-environment assessments"
+  ],
+  "stars": 2926,
+  "starsToday": 511,
+  "language": "TypeScript",
+  "topics": [
+    "agents",
+    "llm",
+    "ai",
+    "sast",
+    "security",
+    "cybersecurity",
+    "hacking",
+    "pentest"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-21T00:14:03.629Z"
+}

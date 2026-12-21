@@ -1,0 +1,28 @@
+{
+  "id": "df3be21f-6e04-4b90-a072-f75bfd3c93b3",
+  "repo": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "category": "AI/LLM",
+  "summary": "Hệ sinh thái mã nguồn mở cho mô hình con người parametric và ngăn xếp perception, bắt đầu từ GNM Head.",
+  "usecases": [
+    "Generating realistic 3D human avatars for virtual try-on",
+    "Research in parametric face/body modeling and animation",
+    "Integrating perception stacks for human-aware robotics and AR"
+  ],
+  "ideas": [
+    "Combining with text-to-3D pipelines for instant avatar creation",
+    "Using in virtual fashion design and e-commerce virtual try-on",
+    "Integrating with game engines for procedural character generation"
+  ],
+  "stars": 4193,
+  "starsToday": 1240,
+  "language": "Python",
+  "topics": [
+    "3dmm",
+    "gnm",
+    "parametric-model",
+    "digital-human"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-21T00:14:03.628Z"
+}
