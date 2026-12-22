@@ -1,0 +1,33 @@
+{
+  "id": "ce6e7f06-9624-40e4-8eb4-e14452d58e9d",
+  "repo": "Pouzor/homelable",
+  "url": "https://github.com/Pouzor/homelable",
+  "category": "Developer Tool",
+  "summary": "Homelable là một công cụ trực quan hóa hạ tầng homelab, tạo bản đồ mạng tương tác với giám sát trạng thái live để theo dõi và quản lý các dịch vụ self-hosted.",
+  "usecases": [
+    "Giám sát và trực quan hóa toàn bộ mạng lưới thiết bị self-hosted trong homelab.",
+    "Theo dõi trạng thái live của các dịch vụ, container hoặc máy ảo.",
+    "Đềbug và phân tích lưu lượng mạng hoặc kết nối giữa các dịch vụ."
+  ],
+  "ideas": [
+    "Tích hợp với Prometheus/Grafana để hiển thị metrics trực tiếp trên bản đồ mạng.",
+    "Phát triển plugin cho các hệ thống Proxmox hoặc Home Assistant.",
+    "Sử dụng để giáo dục hoặc tài liệu về kiến trúc mạng nội bộ."
+  ],
+  "stars": 6013,
+  "starsToday": 27,
+  "language": "TypeScript",
+  "topics": [
+    "diagram",
+    "network",
+    "proxmox-ve",
+    "self-hosted",
+    "homelab",
+    "homelab-infrastructure-observability",
+    "zigbee",
+    "zwave",
+    "zwave-js"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}

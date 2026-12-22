@@ -1,0 +1,37 @@
+{
+  "id": "ca352285-5bd7-4149-b0b4-ecdaa758d8d8",
+  "repo": "zeroclaw-labs/zeroclaw",
+  "url": "https://github.com/zeroclaw-labs/zeroclaw",
+  "category": "AI Agent/Automation",
+  "summary": "Nền tảng cơ sở hạ tầng AI personal assistant nhẹ, tự chủ và đa nền tảng, viết bằng Rust, cho phép triển khai trên bất kỳ hệ điều hành nào và thay thế các thành phần linh hoạt.",
+  "usecases": [
+    "Tạo ra một trợ lý cá nhân tự chủ có thể quản lý lịch, email và tác vụ trên desktop",
+    "Triển khai trên thiết bị IoT hoặc server cá nhân để xử lý luồng làm việc nội bộ",
+    "Tích hợp với các LLM để thực hiện các tác vụ phức tạp thông qua lệnh ngôn ngữ tự nhiên"
+  ],
+  "ideas": [
+    "Phát triển plugin cho phép assistant tương tác với các dịch vụ bên ngoài thông qua API",
+    "Tạo hệ thống đa-agent nơi các assistant chuyên biệt giao tiếp với nhau",
+    "Xây dựng giao diện voice-controlled cho assistant trên thiết bị di động"
+  ],
+  "stars": 33880,
+  "starsToday": 25,
+  "language": "Rust",
+  "topics": [
+    "agent",
+    "agentic",
+    "ai",
+    "openclaw",
+    "infra",
+    "ml",
+    "os",
+    "zeroclaw",
+    "ai-assistant",
+    "hermes-agent",
+    "llm",
+    "rust",
+    "self-hosted"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}

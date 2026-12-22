@@ -1,0 +1,37 @@
+{
+  "id": "be2fc107-6a6a-4ae3-a8e7-478ee72370f8",
+  "repo": "invoke-ai/InvokeAI",
+  "url": "https://github.com/invoke-ai/InvokeAI",
+  "category": "AI/LLM",
+  "summary": "InvokeAI là động cơ sáng tạo AI cho hình ảnh và video dựa trên Stable Diffusion, cung cấp giao diện chuyên nghiệp và pipeline cho txt2img, img2img, inpainting và outpainting.",
+  "usecases": [
+    "Generating concept art and illustrations for game development and publishing.",
+    "Creating marketing visuals and product mockups using AI-generated imagery.",
+    "Enabling offline, privacy-focused AI art creation for sensitive commercial projects."
+  ],
+  "ideas": [
+    "Building a no-code web interface on top of InvokeAI for non-technical creators to generate art via API.",
+    "Combining with LLM text generation to auto-create illustrated stories or comics.",
+    "Developing a mobile app for remote model downloading, prompt management, and generation monitoring."
+  ],
+  "stars": 29452,
+  "starsToday": 16,
+  "language": "TypeScript",
+  "topics": [
+    "ai-art",
+    "artificial-intelligence",
+    "generative-art",
+    "image-generation",
+    "img2img",
+    "inpainting",
+    "latent-diffusion",
+    "linux",
+    "macos",
+    "outpainting",
+    "txt2img",
+    "windows",
+    "stable-diffusion"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}

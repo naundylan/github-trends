@@ -1,0 +1,23 @@
+{
+  "id": "ab9f16c4-8ec0-4721-b1c9-99dda7c0e1ff",
+  "repo": "Zie619/n8n-workflows",
+  "url": "https://github.com/Zie619/n8n-workflows",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Repository chứa bộ sưu tập toàn diện các workflow n8n, được tổng hợp từ chính nền tảng n8n và cộng đồng, giúp người dùng dễ dàng tìm và triển khai các quy trình tự động hóa.",
+  "usecases": [
+    "Tự động hóa các tác vụ lặp đi lặp lại giữa các ứng dụng web và dịch vụ",
+    "Tích hợp và phối hợp các API bên thứ ba theo quy trình định nghĩa",
+    "Hỗ trợ nhanh chóng prototyping và triển khai các luồng làm việc cho dự án"
+  ],
+  "ideas": [
+    "Tự động tạo documentation từ các workflow n8n",
+    "Xây dựng giao diện quản lý cá nhân để lưu trữ và versioning workflows",
+    "Kết hợp với AI agents để tạo ra các quy trình tự điều chỉnh dựa trên đầu vào dữ liệu"
+  ],
+  "stars": 57677,
+  "starsToday": 26,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}

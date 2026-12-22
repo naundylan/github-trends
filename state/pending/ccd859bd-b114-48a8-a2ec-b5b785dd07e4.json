@@ -1,0 +1,27 @@
+{
+  "id": "ccd859bd-b114-48a8-a2ec-b5b785dd07e4",
+  "repo": "benbjohnson/litestream",
+  "url": "https://github.com/benbjohnson/litestream",
+  "category": "Database",
+  "summary": "Cung cấp bản sao luồng (streaming replication) và phục hồi theo thời gian (point-in-time recovery) cho cơ sở dữ liệu SQLite. Dữ liệu được đồng bộ lên cloud storage như S3 để đảm bảo an toàn và khôi phục nhanh.",
+  "usecases": [
+    "Continuous backup of SQLite databases to cloud storage for disaster recovery.",
+    "Point-in-time recovery without application downtime.",
+    "Enabling high availability for SQLite-powered desktop and mobile applications."
+  ],
+  "ideas": [
+    "Integrate Litestream with edge computing for distributed SQLite synchronization across regions.",
+    "Develop a managed Litestream service to simplify cloud deployment for SQLite SaaS applications.",
+    "Combine with Wasm SQLite to create embedded databases with automatic cloud replication."
+  ],
+  "stars": 14838,
+  "starsToday": 7,
+  "language": "Go",
+  "topics": [
+    "sqlite",
+    "replication",
+    "s3"
+  ],
+  "notePath": "notes/Database.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b3cd610c-7f41-4229-98cc-26c83f8b58a6",
+  "repo": "4gray/iptvnator",
+  "url": "https://github.com/4gray/iptvnator",
+  "category": "Desktop App",
+  "summary": "Ứng dụng phát IPTV đa nền tảng với hỗ trợ luồng m3u/m3u8, danh sách yêu thích, hướng dẫn TV và kho phim/tivi lại.",
+  "usecases": [
+    "Xem trực tiếp các kênh TV qua luồng IPTV (m3u/m3u8) trên desktop.",
+    "Quản lý kênh yêu thích và truy cập lại nội dung đã xem (catch-up/TV archive).",
+    "Sử dụng trên các hệ điều hành Linux/macOS làm giải pháp phát video đa nền tảng."
+  ],
+  "ideas": [
+    "Thêm hỗ trợ phát qua Chromecast hoặc Smart TV để xem trên màn hình lớn.",
+    "Tích hợp nhận diện giọng đọm hoặc lệnh điều khiển bằng giọng nói cho việc đổi kênh.",
+    "Xây dựng plugin cho các trình duyệt để phát trực tiếp m3u8 từ web vào ứng dụng."
+  ],
+  "stars": 8157,
+  "starsToday": 11,
+  "language": "TypeScript",
+  "topics": [
+    "iptv",
+    "pwa",
+    "chromeos",
+    "tv",
+    "m3u",
+    "m3u8",
+    "iptv-player",
+    "electron",
+    "linux",
+    "player",
+    "snap",
+    "macos",
+    "player-video",
+    "video",
+    "iptv-player-application",
+    "iptv-m3u",
+    "playlist",
+    "epg",
+    "fair-source",
+    "xtream-codes"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dfb00d07-6af1-4b2e-9b72-dcb886e32f47",
+  "repo": "anomalyco/rune",
+  "url": "https://github.com/anomalyco/rune",
+  "category": "UI/Component Library",
+  "summary": "Rune là một framework UI native viết bằng Rust, cung cấp các công cụ để xây dựng giao diện người dùng với hiệu suất cao và khả năng tùy chỉnh.",
+  "usecases": [
+    "Xây dựng ứng dụng desktop native với giao diện hiện đại.",
+    "Tạo widget hoặc giao diện cho các hệ thống monitoring.",
+    "Phát triển toolchain UI cho các dự án Rust khác."
+  ],
+  "ideas": [
+    "Kết hợp với Tauri để tạo ứng dụng desktop cross-platform.",
+    "Sử dụng làm foundation cho IDE extensions hoặc tooling viết bằng Rust.",
+    "Phát triển theme system động cho các ứng dụng self-hosted."
+  ],
+  "stars": 13808,
+  "starsToday": 221,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}

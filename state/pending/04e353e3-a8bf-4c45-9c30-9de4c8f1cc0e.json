@@ -1,0 +1,33 @@
+{
+  "id": "04e353e3-a8bf-4c45-9c30-9de4c8f1cc0e",
+  "repo": "remoteintech/remote-jobs",
+  "url": "https://github.com/remoteintech/remote-jobs",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Nguồn thư mục nguồn mở do cộng đồng duy trì, liệt kê các công ty công nghệ thân thiện với làm việc từ xa.",
+  "usecases": [
+    "Tìm kiếm công việc remote tại các công ty tech uy tín.",
+    "Theo dõi và cập nhật danh sách công việc từ xa mới nhất.",
+    "Đóng góp hoặc xuất bản công ty remote-friendly vào directory."
+  ],
+  "ideas": [
+    "Tích hợp bộ lọc theo vị trí, kỹ năng hoặc loại công ty để cải thiện trải nghiệm tìm việc.",
+    "Tạo bot Telegram/Discord gửi thông báo khi có công việc remote mới được thêm.",
+    "Kết hợp với công cụ theo dõi ứng tuyển để quản lý quy trình ứng tuyển từ một nơi."
+  ],
+  "stars": 41443,
+  "starsToday": 11,
+  "language": "JavaScript",
+  "topics": [
+    "remote",
+    "jobsearch",
+    "jobs-search",
+    "remote-work",
+    "remote-job",
+    "jobseeker",
+    "hacktoberfest",
+    "distributed-companies",
+    "remote-companies"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}

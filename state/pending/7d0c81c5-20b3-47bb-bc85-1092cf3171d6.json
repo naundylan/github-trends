@@ -1,0 +1,44 @@
+{
+  "id": "7d0c81c5-20b3-47bb-bc85-1092cf3171d6",
+  "repo": "jo-duchan/tapflow",
+  "url": "https://github.com/jo-duchan/tapflow",
+  "category": "Mobile (iOS/Android)",
+  "summary": "Tapflow là nền tảng self-hosted stream mô phỏng iOS và Android, cho phép toàn đội kiểm thử và QA mà không phụ thuộc dịch vụ đám mây.",
+  "usecases": [
+    "Integrating streaming emulator sessions into CI/CD pipelines for automated mobile testing.",
+    "Allowing remote team members to view and debug live iOS/Android app interactions in real-time.",
+    "Serving as a cost-effective internal alternative to cloud-based testing platforms like BrowserStack."
+  ],
+  "ideas": [
+    "Integrating with Fastlane and Flutter automation for screenshot capture and UI validation from streamed sessions.",
+    "Adding real-time remote control inputs (touch/keyboard) to streamed simulators for interactive remote debugging.",
+    "Supporting multi-device matrix testing by streaming multiple emulator instances simultaneously on a single host."
+  ],
+  "stars": 2596,
+  "starsToday": 12,
+  "language": "TypeScript",
+  "topics": [
+    "appetize-alternative",
+    "android",
+    "ios",
+    "react-native",
+    "android-emulator",
+    "app-testing",
+    "developer-tools",
+    "emulator",
+    "flutter",
+    "ios-simulator",
+    "mcp",
+    "mobile-qa",
+    "mobile-testing",
+    "open-source",
+    "qa-tools",
+    "self-hosted",
+    "simulator",
+    "testing",
+    "browserstack-alternative",
+    "good-first-issue"
+  ],
+  "notePath": "notes/Mobile-iOS-Android.md",
+  "createdAt": "2026-12-22T09:47:48.125Z"
+}
