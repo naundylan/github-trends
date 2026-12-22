@@ -1,0 +1,39 @@
+{
+  "id": "ea39efc4-a127-4914-bb04-ca39f24042c1",
+  "repo": "l0ng-ai/openidea",
+  "url": "https://github.com/l0ng-ai/openidea",
+  "category": "Desktop App",
+  "summary": "Một IDE mã nguồn mở viết bằng Rust, mô phỏng giao diện IntelliJ IDEA, cung cấp trình chỉnh sửa code, insight, debugger, Git, terminal và các client cơ sở dữ liệu/HTTP cho 60+ ngôn ngữ, chạy cross-platform với hiệu suất native.",
+  "usecases": [
+    "Developing software in multiple programming languages with a consistent IDE experience.",
+    "Running debugging and profiling tasks locally without heavy resource usage.",
+    "Customizing workflows via LSP and Tauri plugin architecture for specific language needs."
+  ],
+  "ideas": [
+    "Integrating AI code completion via LSP connectors for Rust-based extensions.",
+    "Building themed keymap presets for VS Code users migrating to OpenIdea.",
+    "Creating a portable version on USB for developers working on restricted machines."
+  ],
+  "stars": 16384,
+  "starsToday": 227,
+  "language": "TypeScript",
+  "topics": [
+    "code-editor",
+    "cross-platform",
+    "dap",
+    "database-client",
+    "debugger",
+    "desktop-app",
+    "developer-tools",
+    "git",
+    "http-client",
+    "ide",
+    "intellij",
+    "lsp",
+    "rust",
+    "tauri",
+    "terminal"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

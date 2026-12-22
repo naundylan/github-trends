@@ -1,0 +1,23 @@
+{
+  "id": "7e096c7b-7513-4579-b173-cd5d865f2173",
+  "repo": "MDX-Tom/gpt-instruct",
+  "url": "https://github.com/MDX-Tom/gpt-instruct",
+  "category": "Security/Pentest",
+  "summary": "Bộ tập lệnh và prompt jailbreak cho GPT/Codex, dùng để thử nghiệm và khám phá giới hạn hành vi của các mô hình ngôn ngữ series GPT.",
+  "usecases": [
+    "Thử nghiệm khả năng chống lại prompt injection trong ứng dụng AI sản xuất",
+    "Phát triển công cụ an ninh cho hệ thống giao tiếp tự động và chatbot",
+    "Nghiên cứu hành vi mô hình dưới các đầu vào độc hại hoặc thử thách giới hạn"
+  ],
+  "ideas": [
+    "Tạo bộ đánh giá an ninh AI tiêu chuẩn hóa để đo lường độ bền vững của mô hình LLM",
+    "Kết hợp với hệ thống giám sát để phát hiện tấn công prompt injection trong thời gian thực",
+    "Phát triển plugin bảo vệ cho các ứng dụng LLM dựa trên các pattern prompt được tìm thấy"
+  ],
+  "stars": 13051,
+  "starsToday": 126,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

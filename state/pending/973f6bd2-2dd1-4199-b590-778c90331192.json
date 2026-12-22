@@ -1,0 +1,23 @@
+{
+  "id": "973f6bd2-2dd1-4199-b590-778c90331192",
+  "repo": "colbymchenry/codegraph",
+  "url": "https://github.com/colbymchenry/codegraph",
+  "category": "Developer Tool",
+  "summary": "Một knowledge graph được tiền-index cho mã nguồn, đồng bộ tự động trên thay đổi code, giúp giảm token và số lượng gọi tool cho các agent AI như Claude Code, Codex, và các trình trợ lý phát triển, toàn bộ hoạt động cục bộ.",
+  "usecases": [
+    "Tăng tốc độ phản hồi cho AI code completion trong IDE cục bộ.",
+    "Giảm chi phí token và latency khi dùng các AI coding agent để refactor hoặc tạo code lớn.",
+    "Cho phép truy vấn mã nguồn nhanh chóng mà không cần quét lại toàn bộ repository."
+  ],
+  "ideas": [
+    "Kết hợp với local LLM để cung cấp tư vấn code dựa trên knowledge graph cá nhân.",
+    "Sử dụng làm nền tảng cho IDE cục bộ thông minh tự-self-hosted.",
+    "Tích hợp vào quy trình CI/CD để tự động tạo tài liệu code và diagram."
+  ],
+  "stars": 80846,
+  "starsToday": 200,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

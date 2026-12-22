@@ -1,0 +1,23 @@
+{
+  "id": "ef44f996-f184-4057-87d0-77ed3188da5a",
+  "repo": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "category": "AI Agent/Automation",
+  "summary": "Pi là một bộ công cụ cho agent AI, cung cấp API LLM thống nhất, vòng lặp agent, TUI và CLI coding agent để tự động hóa quy trình phát triển.",
+  "usecases": [
+    "Tự động hóa viết code và review dựa trên prompt tự nhiên.",
+    "Tạo agent CLI có giao diện TUI quản lý tác vụ phức tạp.",
+    "Tích hợp vào pipeline CI/CD để tự động hóa test và deployment."
+  ],
+  "ideas": [
+    "Phát triển IDE plugin sử dụng Pi làm agent code nội bộ.",
+    "Kết hợp với hệ thống ticket để tự động xử lý issue kỹ thuật.",
+    "Sử dụng cho multi-agent coordination trong các dự án lớn."
+  ],
+  "stars": 128447,
+  "starsToday": 310,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

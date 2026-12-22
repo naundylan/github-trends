@@ -1,0 +1,42 @@
+{
+  "id": "9650c947-24c9-4688-b1dc-4dee4c034ea2",
+  "repo": "hacksider/Deep-Live-Cam",
+  "url": "https://github.com/hacksider/Deep-Live-Cam",
+  "category": "AI/LLM",
+  "summary": "Dự án thực hiện swap mặt real-time và deepfake video chỉ với một ảnh đầu vào, cho phép thay đổi mặt trên webcam tức thời bằng GANs.",
+  "usecases": [
+    "Thay đổi mặt trực tiếp trong các cuộc gọi video",
+    "Tạo nội dung giải trí deepfake cho video",
+    "Nghiên cứu và phát triển phương pháp phát hiện deepfake"
+  ],
+  "ideas": [
+    "Kết hợp với avatar ảo để tùy chỉnh diện mạo",
+    "Nhập làm vào hệ thống giám sát an ninh để phát hiện deepfake",
+    "Phát triển plugin cho các phần mềm dựng phim tự động"
+  ],
+  "stars": 100509,
+  "starsToday": 412,
+  "language": "Python",
+  "topics": [
+    "ai-face",
+    "deepfake",
+    "video-deepfake",
+    "deepfake-webcam",
+    "fake-webcam",
+    "realtime-deepfake",
+    "realtime-face-changer",
+    "faceswap",
+    "webcam",
+    "ai-deep-fake",
+    "ai-webcam",
+    "ai",
+    "artificial-intelligence",
+    "webcamera",
+    "deep-fake",
+    "real-time-deepfake",
+    "gan",
+    "realtime"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

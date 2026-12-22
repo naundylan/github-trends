@@ -1,0 +1,44 @@
+{
+  "id": "93a88a88-077e-4d1f-b2a6-c70bcc6eda28",
+  "repo": "mvanhorn/last30days-skill",
+  "url": "https://github.com/mvanhorn/last30days-skill",
+  "category": "AI Agent/Automation",
+  "summary": "Kỹ năng agent AI tìm kiếm xã hội, thu thập và phân tích nội dung từ Reddit, X, YouTube, TikTok, Hacker News và Polymarket để cung cấp thông tin về chủ đề bất kỳ trong 30 ngày qua.",
+  "usecases": [
+    "Nghiên cứu xu hướng và thông tin mới nhất về một chủ đề",
+    "Thu thập dữ liệu OSINT cho báo cáo an ninh hoặc marketplace",
+    "Tự động hóa tìm kiếm kiến thức cho giai đoạn phát triển sản phẩm"
+  ],
+  "ideas": [
+    "Kết hợp với biểu đồ thời gian thực để trực quan hóa xu hướng",
+    "Phát triển bot trả lời tự động dựa trên kết quả tìm kiếm",
+    "Sử dụng để phân tích cảm xúc cộng đồng về một sản phẩm hoặc sự kiện"
+  ],
+  "stars": 86728,
+  "starsToday": 336,
+  "language": "Python",
+  "topics": [
+    "reddit",
+    "twitter",
+    "youtube",
+    "instagram",
+    "tiktok",
+    "agent-skills",
+    "artificial-intelligence",
+    "llms",
+    "osint",
+    "python3",
+    "automation",
+    "codex",
+    "ai-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-code-skills",
+    "claude-skills",
+    "cursor",
+    "mcp-server",
+    "openclaw"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

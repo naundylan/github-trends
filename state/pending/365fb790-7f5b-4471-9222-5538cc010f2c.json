@@ -1,0 +1,36 @@
+{
+  "id": "365fb790-7f5b-4471-9222-5538cc010f2c",
+  "repo": "mrdoob/three.js",
+  "url": "https://github.com/mrdoob/three.js",
+  "category": "Web Frontend",
+  "summary": "Thư viện JavaScript mạnh mẽ cho đồ họa 3D trên web, cho phép tạo ra trải nghiệm VR/AR, visualisasi tương tác và game trực tiếp trong trình duyệt bằng WebGL, WebGPU.",
+  "usecases": [
+    "Xây dựng các visualisasi dữ liệu 3D tương tác cho web (ví dụ: sản phẩm, mô phỏng).",
+    "Phát triển trải nghiệm VR/AR trực tiếp trên web mà không cần plugin.",
+    "Tạo các game 2D/3D hoặc các trải nghiệm đồ họa cao cấp trong trình duyệt."
+  ],
+  "ideas": [
+    "Phát triển showroom sản phẩm 3D tương tác cho thương mại điện tử.",
+    "Tạo các bản đồ địa lý hoặc kiến trúc 3D trực quan trên web.",
+    "Kết hợp với WebXR để trải nghiệm augmented reality trên thiết bị di động qua browser."
+  ],
+  "stars": 122094,
+  "starsToday": 167,
+  "language": "JavaScript",
+  "topics": [
+    "javascript",
+    "3d",
+    "virtual-reality",
+    "augmented-reality",
+    "webgl",
+    "webgl2",
+    "webgpu",
+    "webxr",
+    "webaudio",
+    "canvas",
+    "svg",
+    "html5"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

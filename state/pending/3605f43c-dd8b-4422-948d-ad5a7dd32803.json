@@ -1,0 +1,44 @@
+{
+  "id": "3605f43c-dd8b-4422-948d-ad5a7dd32803",
+  "repo": "usestrix/strix",
+  "url": "https://github.com/usestrix/strix",
+  "category": "Security/Pentest",
+  "summary": "Công cụ mã nguồn mở sử dụng AI để kiểm tra và tìm lỗ hổng bảo mật ứng dụng, hỗ trợ tự động hóa penetration testing, CTF và ethical hacking.",
+  "usecases": [
+    "Automatically identifying security vulnerabilities in web applications during development.",
+    "Generating penetration testing reports for CTF competitions or bug bounty programs.",
+    "Assisting security teams in LLM-specific security testing and vulnerability mitigation."
+  ],
+  "ideas": [
+    "Combining with CI/CD pipelines to scan code for security issues on every commit.",
+    "Developing custom AI agents for specific industry verticals (e.g., fintech, healthcare) security auditing.",
+    "Creating a visual dashboard for tracking vulnerability remediation progress over time."
+  ],
+  "stars": 81694,
+  "starsToday": 206,
+  "language": "Python",
+  "topics": [
+    "agents",
+    "artificial-intelligence",
+    "cybersecurity",
+    "penetration-testing",
+    "ai-penetration-testing",
+    "ai-pentesting",
+    "ai-security",
+    "bug-bounty",
+    "ctf-tools",
+    "cybersecurity-tools",
+    "ethical-hacking",
+    "llm-security",
+    "offensive-security",
+    "pentesting-tools",
+    "red-teaming",
+    "security-automation",
+    "security",
+    "code-quality",
+    "ai-hacking",
+    "hacking"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

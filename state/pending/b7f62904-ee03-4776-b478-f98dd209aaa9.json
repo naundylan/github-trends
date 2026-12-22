@@ -1,0 +1,41 @@
+{
+  "id": "b7f62904-ee03-4776-b478-f98dd209aaa9",
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Thư viện kỹ năng AI cho phép tự động hóa nghiên cứu khoa học, cung cấp 177 kỹ năng đã kiểm chứng và hơn 100 cơ sở dữ liệu khoa học để hỗ trợ phán đoán sinh học, hóa học và khai thác thuốc.",
+  "usecases": [
+    "Tự động hóa nghiên cứu thuốc và phác đồ lâm sàng trong y học",
+    "Hỗ trợ phân tích dữ liệu genômics và materials science cho các công ty công nghệ",
+    "Tích hợp với agent code như Claude Code để thực hiện các tác vụ khoa học lặp lại"
+  ],
+  "ideas": [
+    "Tạo ra một 'người nhà khoa học AI' cá nhân có thể quản lý toàn bộ chu trình nghiên cứu từ giả thuyết đến nghiệm thu",
+    "Kết hợp với thị giác máy tính để phân tích mẫu sinh học từ hình ảnh và sinh ra báo cáo tự động",
+    "Phát triển nền tảng phân phối kỹ năng AI cho nhiều agent cùng làm việc trên các bài toán khoa học phức tạp và phân tán"
+  ],
+  "stars": 61373,
+  "starsToday": 154,
+  "language": "Python",
+  "topics": [
+    "ai-scientist",
+    "bioinformatics",
+    "chemoinformatics",
+    "claude",
+    "claude-skills",
+    "claudecode",
+    "clinical-research",
+    "computational-biology",
+    "data-analysis",
+    "drug-discovery",
+    "genomics",
+    "materials-science",
+    "metabolomics",
+    "proteomics",
+    "scientific-computing",
+    "scientific-visualization",
+    "agent-skills"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}

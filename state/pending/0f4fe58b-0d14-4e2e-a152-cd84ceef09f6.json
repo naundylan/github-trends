@@ -1,0 +1,28 @@
+{
+  "id": "0f4fe58b-0d14-4e2e-a152-cd84ceef09f6",
+  "repo": "wheresryan22/anatomy",
+  "url": "https://github.com/wheresryan22/anatomy",
+  "category": "Data Visualization",
+  "summary": "Anatomy là skill agent tạo bản vẽ isometric chi tiết và tương tác cho máy móc và hệ thống thực tế, sinh SVG tinh tế kèm WebGL shader.",
+  "usecases": [
+    "Minh họa kỹ thuật cho hệ thống cơ khí và công nghiệp.",
+    "Nội dung giáo dục tương tác về cấu trúc máy móc phức tạp.",
+    "Hiển thị dữ liệu hệ thống với hiệu ứng 3D trên web."
+  ],
+  "ideas": [
+    "Phát triển plugin cho CAD xuất ra SVG isometric có shader WebGL.",
+    "Kết hợp với dữ liệu GIS để trực quan hóa hạ tầng.",
+    "Storytelling dữ liệu cho báo cáo tài chính hoặc môi trường."
+  ],
+  "stars": 32605,
+  "starsToday": 299,
+  "language": "JavaScript",
+  "topics": [
+    "agent-skill",
+    "open-source",
+    "svg",
+    "vizualization"
+  ],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2026-12-22T18:38:14.041Z"
+}
