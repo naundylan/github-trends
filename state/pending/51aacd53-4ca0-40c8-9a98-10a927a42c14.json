@@ -1,0 +1,27 @@
+{
+  "id": "51aacd53-4ca0-40c8-9a98-10a927a42c14",
+  "repo": "SillyTavern/SillyTavern",
+  "url": "https://github.com/SillyTavern/SillyTavern",
+  "category": "AI Agent/Automation",
+  "summary": "Giao diện web mạnh mẽ để tương tác với các mô hình LLM, hỗ trợ nhiều nhân vật, hội thoại đa luồng và tùy chỉnh sâu cho người dùng nâng cao.",
+  "usecases": [
+    "Tạo chatbot nhân vật cho viết truyện, roleplay hoặc giải trí.",
+    "Thử nghiệm và so sánh nhiều mô hình LLM cục bộ hoặc qua API trong cùng một giao diện.",
+    "Phát triển ứng dụng AI agent với memory, tools và prompt engineering phức tạp."
+  ],
+  "ideas": [
+    "Kết hợp với RAG để xây dựng trợ lý cá nhân có truy cập tài liệu riêng.",
+    "Tích hợp text-to-speech và avatar động để tạo trải nghiệm hội thoại đa phương thức.",
+    "Xây dựng marketplace chia sẻ preset nhân vật và prompt template cho cộng đồng."
+  ],
+  "stars": 37026,
+  "starsToday": 55,
+  "language": "JavaScript",
+  "topics": [
+    "ai",
+    "chat",
+    "llm"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-22T02:34:30.073Z"
+}

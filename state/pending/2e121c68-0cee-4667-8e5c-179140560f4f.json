@@ -1,0 +1,28 @@
+{
+  "id": "2e121c68-0cee-4667-8e5c-179140560f4f",
+  "repo": "JimLiu/baoyu-skills",
+  "url": "https://github.com/JimLiu/baoyu-skills",
+  "category": "AI Agent/Automation",
+  "summary": "一个TypeScript项目，提供一系列AI代理技能集，兼容Claude、Codex和OpenClaw等主流大模型平台，用于扩展AI代理的功能。",
+  "usecases": [
+    "将Claude或Codex的能力集成到自建AI代理中，实现代码生成、文件操作或网络请求等自动化任务",
+    "作为开发者快速为新AI代理添加特定技能（如数据分析、网页抓取）的模块化插件系统",
+    "在本地工作流中使用OpenClaw技能自动化重复性办公任务，如报告生成或数据整理"
+  ],
+  "ideas": [
+    "创建一个统一的技能市场，让开发者发布和共享自定义AI代理技能",
+    "结合本地知识库，开发能够自动化文档写作和代码审查的代理工作流",
+    "设计多代理协作系统，其中每个代理拥有不同的技能集（Claude用于创意、Codex用于编程、OpenClaw用于自动化）"
+  ],
+  "stars": 28613,
+  "starsToday": 43,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "claude-skills",
+    "codex-skills",
+    "openclaw-skills"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-22T02:34:30.073Z"
+}

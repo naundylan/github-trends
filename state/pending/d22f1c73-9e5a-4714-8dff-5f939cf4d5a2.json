@@ -1,0 +1,32 @@
+{
+  "id": "d22f1c73-9e5a-4714-8dff-5f939cf4d5a2",
+  "repo": "microsoft/agent-governance-toolkit",
+  "url": "https://github.com/microsoft/agent-governance-toolkit",
+  "category": "AI Agent/Automation",
+  "summary": "AI Agent Governance Toolkit là bộ công cụ cho phép kiểm soát chính sách, thực'identité zero-trust, sandboxing thực thi và độ tin cậy cho AI agent tự động, bao quát 10/10 OWASP Agentic Top 10.",
+  "usecases": [
+    "Triển khai và quản lý AI agent trong doanh nghiệp với các chính sách tuân thủ an ninh được enforce tự động",
+    "Tạo môi trường sandbox an toàn để AI agent thực thi tác vụ mà không gây rủi ro cho hệ thống gốc",
+    "Giám sát và kiểm soát hành vi AI agent để đảm bảo tuân thủ zero-trust và bảo mật"
+  ],
+  "ideas": [],
+  "stars": 6823,
+  "starsToday": 123,
+  "language": "Python",
+  "topics": [
+    "agent-framework",
+    "ai-agents",
+    "ai-safety",
+    "compliance",
+    "governance",
+    "microsoft",
+    "owasp",
+    "policy-engine",
+    "python",
+    "security",
+    "trust",
+    "zero-trust"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-22T02:34:30.073Z"
+}

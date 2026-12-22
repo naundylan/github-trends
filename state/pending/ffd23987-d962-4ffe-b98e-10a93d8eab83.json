@@ -1,0 +1,28 @@
+{
+  "id": "ffd23987-d962-4ffe-b98e-10a93d8eab83",
+  "repo": "syncthing/syncthing",
+  "url": "https://github.com/syncthing/syncthing",
+  "category": "Developer Tool",
+  "summary": "Công cụ đồng bộ hóa tệp tin peer-to-peer mã nguồn mở, hoạt động liên tục mà không cần máy chủ trung tâm, hỗ trợ đa nền tảng.",
+  "usecases": [
+    "Đồng bộ hóa mã nguồn, tài liệu giữa nhiều máy tính phát triển mà không qua cloud.",
+    "Sao lưu tự động ảnh, video từ điện thoại lên máy chủ nhà hoặc NAS.",
+    "Chia sẻ thư mục dự án lớn với đội ngũ phân tán qua mạng LAN hoặc internet."
+  ],
+  "ideas": [
+    "Kết hợp với script tự động hóa để triển khai mã nguồn lên server staging khi thư mục thay đổi.",
+    "Xây dựng dashboard giám sát trạng thái đồng bộ, băng thông và lịch sử xung đột cho team DevOps.",
+    "Tích hợp vào quy trình CI/CD như một bước artifact sync giữa các runner phân tán."
+  ],
+  "stars": 91973,
+  "starsToday": 51,
+  "language": "Go",
+  "topics": [
+    "synchronization",
+    "go",
+    "peer-to-peer",
+    "p2p"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-22T02:34:30.073Z"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "602734a5-4e57-43ca-ab72-e70ef06606a8",
+  "repo": "qixing-jk/all-api-hub",
+  "url": "https://github.com/qixing-jk/all-api-hub",
+  "category": "Developer Tool",
+  "summary": "Công cụ quản lý tài khoản API tập trung cho New-API/Sub2API, cung cấp bảng điều khiển余额/用量, tự động check-in, tạo key một click, so sánh giá và kiểm tra sức khỏe kênh.",
+  "usecases": [
+    "Quản lý nhiều tài khoản API AI (OpenAI, Claude, Gemini) từ một giao diện duy nhất",
+    "Tự động hóa check-in hàng ngày và theo dõi mức sử dụng/chi phí real-time"
+  ],
+  "ideas": [
+    "Tích hợp cảnh báo khi quota sắp hết hoặc kênh bị lỗi qua Telegram/Discord",
+    "Xây dựng marketplace so sánh giá các provider API tự động từ dữ liệu thu thập"
+  ],
+  "stars": 5361,
+  "starsToday": 90,
+  "language": "TypeScript",
+  "topics": [
+    "chatgpt",
+    "new-api",
+    "one-api",
+    "openai",
+    "voapi",
+    "chatgpt-api",
+    "cc-switch",
+    "claude",
+    "claude-code",
+    "cherrystudio",
+    "cliproxyapi",
+    "codex",
+    "sub2api",
+    "ai",
+    "newapi",
+    "openrouter"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-22T02:34:30.073Z"
+}
