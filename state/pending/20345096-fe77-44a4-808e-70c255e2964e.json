@@ -1,0 +1,30 @@
+{
+  "id": "20345096-fe77-44a4-808e-70c255e2964e",
+  "repo": "NVIDIA/TensorRT-LLM",
+  "url": "https://github.com/NVIDIA/TensorRT-LLM",
+  "category": "AI/LLM",
+  "summary": "TensorRT-LLM là thư viện tối ưu hóa inference Large Language Models trên GPU NVIDIA, cung cấp API Python và C++ để triển khai và phục vụ LLM hiệu quả.",
+  "usecases": [
+    "Triển khai inference LLM throughput cao cho ứng dụng chatbot",
+    "Phục vụ model AI trong sản xuất với độ trễ thấp",
+    "Tối ưu hóa và triển khai custom LLM cho doanh nghiệp"
+  ],
+  "ideas": [
+    "Xây dựng AI trợ lý nội bộ với kiến thức chuyên môn tùy chỉnh",
+    "Kết hợp với pipeline video real-time cho captioning",
+    "Tạo hệ thống nén model để triển khai trên edge devices"
+  ],
+  "stars": 15346,
+  "starsToday": 14,
+  "language": "Python",
+  "topics": [
+    "blackwell",
+    "cuda",
+    "moe",
+    "pytorch",
+    "llm-serving",
+    "rubin"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-23T09:29:06.682Z"
+}

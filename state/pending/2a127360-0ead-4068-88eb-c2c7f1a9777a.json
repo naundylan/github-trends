@@ -1,0 +1,23 @@
+{
+  "id": "2a127360-0ead-4068-88eb-c2c7f1a9777a",
+  "repo": "chatfire-AI/huobao-drama",
+  "url": "https://github.com/chatfire-AI/huobao-drama",
+  "category": "AI/LLM",
+  "summary": "Huobao Drama là nền tảng tạo short drama tự động dựa trên AI, có thể từ một câu tạo ra kịch bản và video hoàn chỉnh.",
+  "usecases": [
+    "Tự động tạo nội dung short drama cho TikTok, Instagram Reels và các nền tảng mạng xã hội.",
+    "Giúp biên kịch và sản xuất video tiết kiệm chi phí cho studio nhỏ.",
+    "Sử dụng cho nội dung thương hiệu nhanh và cá nhân."
+  ],
+  "ideas": [
+    "Kết hợp với voice synthesis để tạo video short drama có lời kể tự động.",
+    "Mở API để nhà sáng tạo nhập prompt và nhận video hoàn chỉnh trong vài phút.",
+    "Áp dụng trong giáo dục để tạo câu chuyện học tập tùy chỉnh theo từng học sinh."
+  ],
+  "stars": 18613,
+  "starsToday": 21,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-23T09:29:06.682Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "11342468-0a27-4a44-b19f-860befd8f18f",
+  "repo": "NVIDIA/hyperflare-inference",
+  "url": "https://github.com/NVIDIA/hyperflare-inference",
+  "category": "AI/LLM",
+  "summary": "HyperFlare là engine inference viết bằng Rust từ NVIDIA, cung cấp hiệu năng cao và khả năng triển khai AI cho các ứng dụng sản xuất.",
+  "usecases": [
+    "Deploy large language models in production with low latency.",
+    "Run inference on GPUs or edge devices using Rust's performance and safety.",
+    "Integrate AI capabilities into existing Rust-based pipelines."
+  ],
+  "ideas": [
+    "Combine with real-time video processing for on-device AI applications.",
+    "Use as a backend for AI-powered developer tools and IDE extensions.",
+    "Optimize for custom hardware accelerators via Rust bindings and plugins."
+  ],
+  "stars": 1080,
+  "starsToday": 16,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-23T09:29:06.682Z"
+}

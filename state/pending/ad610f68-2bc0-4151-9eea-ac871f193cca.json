@@ -1,0 +1,44 @@
+{
+  "id": "ad610f68-2bc0-4151-9eea-ac871f193cca",
+  "repo": "readest/readest",
+  "url": "https://github.com/readest/readest",
+  "category": "Desktop App",
+  "summary": "Readest là ứng dụng đọc sách điện tử đa nền tplatform hiện đại, cung cấp giao diện trực quan và các tính năng mạnh mẽ cho người đọc.",
+  "usecases": [
+    "Đọc và quản lý các định dạng sách EPUB, PDF, Mobi trên desktop và thiết bị di động.",
+    "Synchronize tiến độ đọc và thư viện sách giữa nhiều thiết bị.",
+    "Sử dụng TTS để nghe sách đọc tự động."
+  ],
+  "ideas": [
+    "Kết hợp AI để tóm tắt tự động nội dung sách và tạo chú thích.",
+    "Phát triển plugin kết nối với kho sách cá nhân qua Calibre API.",
+    "Thêm chế độ đọc không gián đoạn với điều khiển cử chỉ cho người khiếm thị."
+  ],
+  "stars": 27649,
+  "starsToday": 49,
+  "language": "TypeScript",
+  "topics": [
+    "ebook",
+    "ebook-reader",
+    "epub",
+    "foliate",
+    "nextjs",
+    "reader",
+    "tauri",
+    "tts",
+    "cross-platform",
+    "sync",
+    "koreader",
+    "pdf",
+    "opds",
+    "webdav",
+    "calibre",
+    "koreader-plugin",
+    "kindle",
+    "mobi",
+    "crosspoint-plugin",
+    "calibre-plugin"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-23T09:29:06.682Z"
+}

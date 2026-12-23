@@ -1,0 +1,29 @@
+{
+  "id": "a25ab15a-9bb7-4931-a3ab-135528bd2f29",
+  "repo": "storytold/effectcraft",
+  "url": "https://github.com/storytold/effectcraft",
+  "category": "Desktop App",
+  "summary": "EffectCraft là công cụ compositing và tạo hiệu ứng chuyển cảnh mã nguồn mở, viết bằng Rust để tối ưu hiệu suất trong đồ họa chuyển động.",
+  "usecases": [
+    "Tạo hiệu ứng chuyển cảnh cho phim ngắn và video sản xuất.",
+    "Compositing nhiều lớp hình ảnh và đồ họa trong dự án motion graphics.",
+    "Develop custom plugins hoặc pipeline cho studio đồ họa."
+  ],
+  "ideas": [
+    "Tích hợp engine vật lý để tạo hiệu ứng động tự động dựa trên dữ liệu đầu vào.",
+    "Kết hợp AI để tự động tạo keyframe hoặc chuyển cảnh dựa trên mô tả văn bản.",
+    "Phát triển plugin cho phép interchange dữ liệu với các software đồ họa như Blender."
+  ],
+  "stars": 10111,
+  "starsToday": 44,
+  "language": "Rust",
+  "topics": [
+    "art",
+    "compositing",
+    "compositing-software",
+    "motion-graphics",
+    "rust"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-23T09:29:06.682Z"
+}

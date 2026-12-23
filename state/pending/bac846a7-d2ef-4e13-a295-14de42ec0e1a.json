@@ -1,0 +1,44 @@
+{
+  "id": "bac846a7-d2ef-4e13-a295-14de42ec0e1a",
+  "repo": "aoci-spec/aoci-code",
+  "url": "https://github.com/aoci-spec/aoci-code",
+  "category": "Developer Tool",
+  "summary": "aoci-code là server MCP local-first và CLI bằng Go, tạo bản đồ phiên bản Git liên tục của codebase và schema database, cung cấp context dài hạn và code intelligence cho các coding agents.",
+  "usecases": [
+    "Enable Claude Code, Codex, or Cursor to maintain context across large, evolving codebases.",
+    "Serve as a knowledge base for automated code review and refactoring agents.",
+    "Provide versioned code context for CI/CD pipelines needing to understand schema changes."
+  ],
+  "ideas": [
+    "Integrate with private LLM deployments for enterprise code assistance and chat.",
+    "Build a 'code memory' system that learns from developer interactions over time.",
+    "Combine with ticketing systems to auto-generate PR descriptions from code changes."
+  ],
+  "stars": 3400,
+  "starsToday": 15,
+  "language": "Go",
+  "topics": [
+    "ai-coding",
+    "claude-code",
+    "code-intelligence",
+    "codex",
+    "coding-agent",
+    "context-engineering",
+    "cursor",
+    "golang",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "opencode",
+    "agent-memory",
+    "agents-md",
+    "database-schema",
+    "local-first",
+    "ai-context",
+    "code-indexing",
+    "repo-map"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-23T09:29:06.682Z"
+}

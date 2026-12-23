@@ -1,0 +1,29 @@
+{
+  "id": "380192ff-b915-4c72-ac8c-bd30200d2867",
+  "repo": "vitejs/vite",
+  "url": "https://github.com/vitejs/vite",
+  "category": "Build Tool/Bundler",
+  "summary": "Vite là công cụ build frontend nhanh hiện đại, cung cấp server phát triển và hot module replacement (HMR) để tăng tốc quy trình tạo ứng dụng.",
+  "usecases": [
+    "Phát triển nhanh ứng dụng frontend với refresh tức thời.",
+    "Build và bundle cho production với output tối ưu.",
+    "Tích hợp với các framework frontend như Vue, React, Svelte."
+  ],
+  "ideas": [
+    "Kết hợp Vite với micro-frontend architecture để tối ưu hiệu suất.",
+    "Sử dụng Vite làm base cho plugin developer tool tùy chỉnh.",
+    "Tận dụng SSR capabilities của Vite cho ứng dụng full-stack hiện đại."
+  ],
+  "stars": 84895,
+  "starsToday": 42,
+  "language": "TypeScript",
+  "topics": [
+    "vite",
+    "hmr",
+    "frontend",
+    "build-tool",
+    "dev-server"
+  ],
+  "notePath": "notes/Build-Tool-Bundler.md",
+  "createdAt": "2026-12-23T09:29:06.682Z"
+}
