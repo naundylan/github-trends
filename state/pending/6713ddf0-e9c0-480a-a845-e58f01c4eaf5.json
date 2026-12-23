@@ -1,0 +1,32 @@
+{
+  "id": "6713ddf0-e9c0-480a-a845-e58f01c4eaf5",
+  "repo": "armanlife/arman-vpn-client",
+  "url": "https://github.com/armanlife/arman-vpn-client",
+  "category": "Other",
+  "summary": "Ứng dụng VPN không chính thức cho Firefox, hỗ trợ Android, Windows, macOS và Linux, kết nối với tài khoản Mozilla.",
+  "usecases": [
+    "Bypass geo-restricted content on public Wi-Fi networks.",
+    "Secure internet traffic when using untrusted networks.",
+    "Maintain consistent VPN state across multiple devices via Mozilla account."
+  ],
+  "ideas": [
+    "Integrate WireGuard protocol support for better performance.",
+    "Add built-in ad and tracker blocking.",
+    "Develop a browser extension for seamless VPN toggling within Firefox."
+  ],
+  "stars": 1725,
+  "starsToday": 25,
+  "language": "Go",
+  "topics": [
+    "android-vpn",
+    "free-to-use",
+    "vpn-client",
+    "fastly",
+    "firefox-vpn",
+    "unofficial",
+    "masque",
+    "vpn"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

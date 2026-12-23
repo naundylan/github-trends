@@ -1,0 +1,32 @@
+{
+  "id": "163d5489-82a6-4881-94fa-9cba466ae2d1",
+  "repo": "sirkirby/unifi-mcp",
+  "url": "https://github.com/sirkirby/unifi-mcp",
+  "category": "Networking",
+  "summary": "Cung cấp MCP servers và Graph API để tương tác với bộ ứng dụng UniFi, tự động hóa Network, Protect, Access.",
+  "usecases": [
+    "Quản lý và giám sát thiết bị mạng UniFi thông qua API hoặc voice command.",
+    "Tích hợp hệ thống nhà thông minh để tự động hóa cảnh báo bảo mật hoặc điều khiển truy cập.",
+    "Phát triển ứng dụng bên thứ ba theo dõi sức khỏe mạng và tài sản bảo vệ thực thời."
+  ],
+  "ideas": [
+    "Kết hợp với Home Assistant để tạo các routine tự động dựa trên events UniFi.",
+    "Xây dựng dashboard cá nhân hiển thị trạng thái mạng, camera, và truy cập qua API thống nhất.",
+    "Sử dụng agentic-ai để tự động phân tích log bảo mật UniFi và đề xuất action."
+  ],
+  "stars": 1476,
+  "starsToday": 34,
+  "language": "Python",
+  "topics": [
+    "mcp-server",
+    "unifi",
+    "home-automation",
+    "unifi-network",
+    "unifi-access",
+    "unifi-controller",
+    "unifi-protect",
+    "agentic-ai"
+  ],
+  "notePath": "notes/Networking.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "34739a5b-ad2b-4ddc-aaed-a35a7323796a",
+  "repo": "sansan0/TrendRadar",
+  "url": "https://github.com/sansan0/TrendRadar",
+  "category": "AI/LLM",
+  "summary": "Trình theo dõi xu hướng công chúng và tin tức đa nền tảng bằng AI, tổng hợp RSS, tìm kiếm web và cảnh báo thông minh, hỗ trợ đẩy tin qua nhiều kênh như Telegram, Slack, Email v.v.",
+  "usecases": [
+    "Theo dõi xu hướng thị trường và tin tức nóng thời gian thực cho doanh nghiệp",
+    "Giám sát ý kiến công chúng trên nhiều nền tảng truyền thông cùng phân tích cảm xúc",
+    "Tự động báo cáo hàng ngày/tuần về các chủ đề quan trọng đến thiết bị di động hoặc kênh liên lạc"
+  ],
+  "ideas": [
+    "Kết hợp với voice assistant để đọc và phân tích các báo cáo xu hướng",
+    "Triển khai dashboard cá nhân hóa cho từng người dùng với các keyword filter độc lập",
+    "Tích hợp với hệ thống CRM để liên kết xu hướng với dữ liệu khách hàng"
+  ],
+  "stars": 64713,
+  "starsToday": 54,
+  "language": "TypeScript",
+  "topics": [
+    "data-analysis",
+    "python",
+    "trending-topics",
+    "news",
+    "hot-news",
+    "docker",
+    "ntfy",
+    "mail",
+    "mcp",
+    "mcp-server",
+    "wechat",
+    "bark",
+    "rss",
+    "ai",
+    "llm",
+    "web-search",
+    "dingding",
+    "email",
+    "feishu",
+    "deepseek"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

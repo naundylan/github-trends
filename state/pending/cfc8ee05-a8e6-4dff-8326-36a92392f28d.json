@@ -1,0 +1,23 @@
+{
+  "id": "cfc8ee05-a8e6-4dff-8326-36a92392f28d",
+  "repo": "brijr/gui",
+  "url": "https://github.com/brijr/gui",
+  "category": "UI/Component Library",
+  "summary": "Thiết kế giao diện thực tế với AI agent, tạo component UI reusable ngay lập tức.",
+  "usecases": [
+    "Thiết kế nhanh giao diện web/app bằng lệnh hoặc tin nhắn với AI agent.",
+    "Tạo component reusable cho React/Vue dựa trên mô tả thiết kế.",
+    "Cho phép lập trình viên không cần vẽ thủ công, chỉ cần mô tả layout và nhận code/component."
+  ],
+  "ideas": [
+    "Kết hợp với Figma API để chuyển đổi thiết kế thành code component tự động.",
+    "Sử dụng để generate UI cho các dự án IoT hoặc dashboard với AI agent điều khiển.",
+    "Tạo một marketplace component nơi người dùng chia sẻ prompt design để nhận component sẵn."
+  ],
+  "stars": 825,
+  "starsToday": 43,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

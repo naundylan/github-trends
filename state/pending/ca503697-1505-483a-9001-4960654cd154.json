@@ -1,0 +1,42 @@
+{
+  "id": "ca503697-1505-483a-9001-4960654cd154",
+  "repo": "shadijhade/glint",
+  "url": "https://github.com/shadijhade/glint",
+  "category": "Desktop App",
+  "summary": "Trình quản lý tệp native cho Windows với tính toán kích thước thư mục tức thời, giao diện đôi phân, tab và bản đồ sử dụng đĩa, cũng như tính năng Time Machine cho thư mục, xây dựng bằng Rust và GPUI.",
+  "usecases": [
+    "Duyệt và quản lý nhanh các cấu trúc thư mục lớn với xem trước kích thước tức thời.",
+    "Quản lý file đôi phân và so sánh với giao diện tab.",
+    "Duyệt lịch sử thư mục như bản Time Machine và visualize sử dụng đĩa."
+  ],
+  "ideas": [
+    "Tích hợp lưu trữ đám mây (Google Drive, S3) cùng các ổ cục bộ NTFS.",
+    "Thêm tìm kiếm AI dựa trên embedding để khám phá file theo nội dung.",
+    "Xây dựng phiên bản hỗ trợ WebGPU cho Linux/macOS."
+  ],
+  "stars": 583,
+  "starsToday": 52,
+  "language": "Rust",
+  "topics": [
+    "disk-usage",
+    "dual-pane",
+    "fd",
+    "file-explorer",
+    "file-manager",
+    "ntfs",
+    "ripgrep",
+    "rust",
+    "search",
+    "treemap",
+    "windows",
+    "windows-11",
+    "desktop-app",
+    "file-search",
+    "gpui",
+    "mft",
+    "windows-10",
+    "time-machine"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

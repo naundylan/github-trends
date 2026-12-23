@@ -1,0 +1,32 @@
+{
+  "id": "ee557378-b5b0-4126-9338-4bcdf474414e",
+  "repo": "Jakubantalik/transitions.dev",
+  "url": "https://github.com/Jakubantalik/transitions.dev",
+  "category": "UI/Component Library",
+  "summary": "Thư viện giao diện chuyển động chứa 43+ chuyển động được thiết kế tinh tế, giúp tạo hiệu ứng mượt mà cho sản phẩm web và ứng dụng.",
+  "usecases": [
+    "Thêm hiệu ứng chuyển động mượt mà cho trang landing page",
+    "Tạo giao diện tương tác cho component button hoặc modal",
+    "Tối ưu hóa trải nghiệm người dùng thông qua chuyển động có ý nghĩa"
+  ],
+  "ideas": [
+    "Kết hợp với CSS variables để tạo chuyển động động theo chủ đề",
+    "Phát triển plugin cho Figma/Sketch để designers có thể preview transitions trực tiếp",
+    "Sử dụng trong các framework frontend như React/Vue để xây dựng animation library nhất quán"
+  ],
+  "stars": 7831,
+  "starsToday": 495,
+  "language": "HTML",
+  "topics": [
+    "design",
+    "motion",
+    "product",
+    "ui-design",
+    "ux",
+    "ux-design",
+    "skill",
+    "motionskill"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "f9f1c84d-451d-4a7b-81f4-8babca7b522f",
+  "repo": "QwenLM/Qwen3-TTS",
+  "url": "https://github.com/QwenLM/Qwen3-TTS",
+  "category": "AI/LLM",
+  "summary": "Chuỗi mô hình TTS mã nguồn mở từ Alibaba, hỗ trợ sinh giọng nói ổn định, biểu cảm và streaming, cùng khả năng clone giọng nói tự do.",
+  "usecases": [
+    "Synthesize natural speech for voice assistants and chatbots",
+    "Generate custom voices for content creation and media production",
+    "Enable real-time streaming TTS for interactive applications"
+  ],
+  "ideas": [
+    "Tích hợp vào ứng dụng giáo dục để tạo đọc sách nói đa ngôn ngữ",
+    "Phát triển hệ thống clone giọng nói cá nhân với bảo mật dữ liệu",
+    "Sử dụng cho các thiết bị IoT có khả năng nói chuyện với người dùng"
+  ],
+  "stars": 15423,
+  "starsToday": 57,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

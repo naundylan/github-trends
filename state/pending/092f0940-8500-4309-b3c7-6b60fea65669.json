@@ -1,0 +1,44 @@
+{
+  "id": "092f0940-8500-4309-b3c7-6b60fea65669",
+  "repo": "ZSeven-W/op-studio",
+  "url": "https://github.com/ZSeven-W/op-studio",
+  "category": "Developer Tool",
+  "summary": "Trình chỉnh sửa AI-native mã nguồn mở cho thiết kế vector, tạo prototype và các cảnh 3D có thể chỉnh sửa, được xây dựng với Rust và Jian, hỗ trợ xuất GLB và tích hợp server MCP.",
+  "usecases": [
+    "Thiết kế vector và tạo prototype tương thích cho đồ họa và sản phẩm số",
+    "Phát triển và chỉnh sửa scène 3D cho game hoặc ứng dụng AR/VR",
+    "Tích hợp AI vào quy trình sáng tạo để tự động hóa tác vụ thiết kế"
+  ],
+  "ideas": [
+    "Kết hợp với mô hình tạo hình AI để sinh tự động asset vector hoặc cảnh 3D ban đầu",
+    "Phát triển plugin cho các trình thiết kế phổ biến để trao đổi dữ liệu giữa OP Studio và tool khác",
+    "Tạo môi trường làm việc chung cho nhiều người chỉnh sửa cùng một scène 3D theo thời gian thực"
+  ],
+  "stars": 7908,
+  "starsToday": 52,
+  "language": "Rust",
+  "topics": [
+    "agent",
+    "ai",
+    "fimga",
+    "pencil",
+    "ui",
+    "openpencil",
+    "claude",
+    "codex",
+    "mcp",
+    "opencode",
+    "agent-team",
+    "claude-code",
+    "react",
+    "vibecoding",
+    "vibedesign",
+    "flutter",
+    "react-native",
+    "rust",
+    "skill",
+    "dsh-plugin"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "6630de48-adaf-4c92-bf89-391dbf5ef3a5",
+  "repo": "wezterm/wezterm",
+  "url": "https://github.com/wezterm/wezterm",
+  "category": "Desktop App",
+  "summary": "Terminal emulator gia tốc GPU đa nền tplatform viết bằng Rust, cung cấp nhiều tính năng nâng cao và hiệu suất cao.",
+  "usecases": [
+    "Developers using a highly customizable terminal for daily coding workflows.",
+    "System administrators managing remote servers with tab multiplexing.",
+    "Power users requiring fast, GPU-accelerated terminal I/O for demanding tasks."
+  ],
+  "ideas": [
+    "Integrate AI-powered command autocomplete and suggestions.",
+    "Add WebGPU-based visual terminal effects or themes.",
+    "Support for built-in GPU monitoring and resource tracking."
+  ],
+  "stars": 30056,
+  "starsToday": 22,
+  "language": "Rust",
+  "topics": [
+    "terminal-emulators",
+    "rust",
+    "terminal",
+    "terminal-emulator",
+    "serial-port",
+    "serial"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}

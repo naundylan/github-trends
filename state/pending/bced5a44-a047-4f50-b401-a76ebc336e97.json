@@ -1,0 +1,44 @@
+{
+  "id": "bced5a44-a047-4f50-b401-a76ebc336e97",
+  "repo": "lcy362/agnes-video-generator",
+  "url": "https://github.com/lcy362/agnes-video-generator",
+  "category": "AI/LLM",
+  "summary": "Trình tạo video AI mã nguồn mở và tự-host, tạo clip 4-12s 720P từ văn bản hoặc ảnh kèm lời đọc tự động và phụ đề, loại bỏ phí đăng ký và watermark.",
+  "usecases": [
+    "Tạo clip ngắn cho nội dung mạng xã hội từ các yêu cầu văn bản.",
+    "Tạo các câu chuyện nhiều shot tự động cho bài thuyết trình hoặc tiếp quảng cáo.",
+    "Tạo video tự-host cho cá nhân hoặc tổ chức chú trọng quyền riêng tư."
+  ],
+  "ideas": [
+    "Kết hợp với clone giọng nói thời thực cho lời dẫn tự động cá nhân hóa.",
+    "Tích hợp với cơ sở kiến thức để tự động tạo video tóm tắt các bài viết hoặc tài liệu.",
+    "Thêm tạo phụ đề đa ngôn ngữ và quy trình dịch cho video."
+  ],
+  "stars": 1355,
+  "starsToday": 44,
+  "language": "Python",
+  "topics": [
+    "agnes",
+    "ai-video-generator",
+    "image-to-video",
+    "text-to-video",
+    "video-generator",
+    "free-ai-software",
+    "free-ai-video",
+    "ai-video-maker",
+    "free-video-generator",
+    "open-source-video",
+    "self-hosted",
+    "text-to-video-api",
+    "agnes-video",
+    "shortvideo",
+    "free-ai-video-generator",
+    "no-watermark",
+    "open-source-ai-video",
+    "text-to-video-ai",
+    "agnes-video-2-5-flash",
+    "free-short-video"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-23T18:35:43.029Z"
+}
