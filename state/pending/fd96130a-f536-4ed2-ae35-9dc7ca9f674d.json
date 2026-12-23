@@ -1,0 +1,23 @@
+{
+  "id": "fd96130a-f536-4ed2-ae35-9dc7ca9f674d",
+  "repo": "QwenLM/Qwen3-TTS",
+  "url": "https://github.com/QwenLM/Qwen3-TTS",
+  "category": "AI/LLM",
+  "summary": "Qwen3-TTS là bộ mô hình TTS mã nguồn mở từ đội ngũ Qwen tại Alibaba, hỗ trợ sinh giọng ổn định, biểu cảm và streaming, thiết kế giọng tự do và clone giọng sống động.",
+  "usecases": [
+    "Triển khai trợ lý thoại trong ứng dụng di động với giọng đọc tự nhiên.",
+    "Tạo nội dung nghe cho sách nói, podcast hoặc video ngắn.",
+    "Hỗ trợ thiết kế giọng riêng cho avatar ảo hoặc trò chơi."
+  ],
+  "ideas": [
+    "Kết hợp với mô hình hình ảnh để tạo nhân vật nói có biểu cảm động.",
+    "Sử dụng trong hệ thống hướng dẫn hoặc định vị địa lý đa ngôn ngữ.",
+    "Phát triển giao diện web self-hosted sinh văn bản thành lời nói trực tiếp."
+  ],
+  "stars": 15382,
+  "starsToday": 72,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-23T01:00:08.788Z"
+}

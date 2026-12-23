@@ -1,0 +1,23 @@
+{
+  "id": "610a66cf-d034-4772-80f3-10f73f93c638",
+  "repo": "brijr/gui",
+  "url": "https://github.com/brijr/gui",
+  "category": "Developer Tool",
+  "summary": "Công cụ cho phép thiết kế giao diện thực tế sử dụng AI agents của riêng bạn, giúp tạo dựng giao diện người dùng thông qua trí tuệ nhân tạo.",
+  "usecases": [
+    "Thiết kế giao diện UI/UX nhanh chóng bằng các lệnh ngôn ngữ tự nhiên",
+    "Tạo prototyping giao diện cho ứng dụng web/mobile với AI agents",
+    "Tích hợp khả năng tạo giao diện vào quy trình development hiện có"
+  ],
+  "ideas": [
+    "Sử dụng output để tạo mã React/Vue tự động cho các component UI",
+    "Kết hợp với Figma API để tự động hóa thiết kế giao diện",
+    "Phát triển công cụ riêng cho designers không cần viết code, chỉ cần mô tả ý tưởng cho AI"
+  ],
+  "stars": 799,
+  "starsToday": 59,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-23T01:00:08.788Z"
+}

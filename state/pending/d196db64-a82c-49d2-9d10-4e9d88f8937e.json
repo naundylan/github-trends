@@ -1,0 +1,41 @@
+{
+  "id": "d196db64-a82c-49d2-9d10-4e9d88f8937e",
+  "repo": "shadijhade/glint",
+  "url": "https://github.com/shadijhade/glint",
+  "category": "Desktop App",
+  "summary": "Trình quản lý tệp gốc cho Windows viết bằng Rust trên GPUI, cung cấp duyệt thư mục mili giây, tìm kiếm ngay lập tức trên mọi ổ và bản đồ sử dụng ổ đĩa.",
+  "usecases": [
+    "Duyệt và quản lý tệp nhanh trên Windows mà không bị lag",
+    "Phân tích dung lượng thư mục và trực quan hóa sử dụng ổ đĩa qua treemap",
+    "Tìm kiếm nội dung tệp ngay lập tức bằng ripgrep và fd trên toàn ổ"
+  ],
+  "ideas": [
+    "Kết hợp với lưu trữ đám mây để đồng bộ hóa lịch sử thay đổi thư mục (Time Machine)",
+    "Tích hợp AI để phân loại tự động tệp và gợi ý hành động quản lý"
+  ],
+  "stars": 544,
+  "starsToday": 65,
+  "language": "Rust",
+  "topics": [
+    "disk-usage",
+    "dual-pane",
+    "fd",
+    "file-explorer",
+    "file-manager",
+    "ntfs",
+    "ripgrep",
+    "rust",
+    "search",
+    "treemap",
+    "windows",
+    "windows-11",
+    "desktop-app",
+    "file-search",
+    "gpui",
+    "mft",
+    "windows-10",
+    "time-machine"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-23T01:00:08.788Z"
+}

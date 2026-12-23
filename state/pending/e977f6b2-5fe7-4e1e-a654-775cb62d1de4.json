@@ -1,0 +1,44 @@
+{
+  "id": "e977f6b2-5fe7-4e1e-a654-775cb62d1de4",
+  "repo": "ZSeven-W/op-studio",
+  "url": "https://github.com/ZSeven-W/op-studio",
+  "category": "AI/LLM",
+  "summary": "OP Studio là một trình soạn thảo thiết kế vector và scena 3D nguồn mở dựa trên AI, cho phép tạo đồ họa, prototype và scena 3D có thể chỉnh sửa, được xây dựng bằng Rust và Jian với máy chủ MCP tích hợp và xuất GLB.",
+  "usecases": [
+    "Thiết kế vector và tạo prototype giao diện với hỗ trợ AI để tăng tốc quy trình sáng tạo.",
+    "Tạo và chỉnh sửa scena 3D có thể xuất định dạng GLB cho các dự án in 3D hoặc game.",
+    "Sử dụng AI agent để tự động hóa tác vụ thiết kế và tạo nội dung trực quan."
+  ],
+  "ideas": [
+    "Kết hợp với các mô hình ngôn ngữ để tạo tự động đồ họa vector từ lệnh văn bản.",
+    "Phát triển plugin cho phép xuất trực tiếp sang các engine game như Unity hoặc Unreal.",
+    "Sử dụng để tạo nội dung giáo dục tương tác về thiết kế và 3D cho sinh viên."
+  ],
+  "stars": 7863,
+  "starsToday": 57,
+  "language": "Rust",
+  "topics": [
+    "agent",
+    "ai",
+    "fimga",
+    "pencil",
+    "ui",
+    "openpencil",
+    "claude",
+    "codex",
+    "mcp",
+    "opencode",
+    "agent-team",
+    "claude-code",
+    "react",
+    "vibecoding",
+    "vibedesign",
+    "flutter",
+    "react-native",
+    "rust",
+    "skill",
+    "dsh-plugin"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-23T01:00:08.788Z"
+}

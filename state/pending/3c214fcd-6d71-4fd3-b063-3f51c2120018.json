@@ -1,0 +1,43 @@
+{
+  "id": "3c214fcd-6d71-4fd3-b063-3f51c2120018",
+  "repo": "sansan0/TrendRadar",
+  "url": "https://github.com/sansan0/TrendRadar",
+  "category": "AI Agent/Automation",
+  "summary": "Công cụ theo dõi xu hướng dư luận công nghệ AI tổng hợp nhiều nền tảng, RSS và tìm kiếm web, hỗ trợ phân tích cảm xúc và gửi thông báo thông qua nhiều kênh nhắn tin.",
+  "usecases": [
+    "Giám sát nhãn hiệu và xu hướng thị trường trên mạng xã hội và tin tức",
+    "Thu thập và tóm tắt báo cáo dư luận hàng ngày gửi qua Slack, Telegram hoặc Email",
+    "Phát hiện sớm khủng hoảng dư luận thông qua cảnh báo từ khóa và phân tích cảm xúc"
+  ],
+  "ideas": [
+    "Kết hợp với MCP để cho phép AI assistant tự động truy xuất xu hướng và trả lời câu hỏi về thị trường",
+    "Xây dựng bảng điều khiển trực quan hóa xu hướng theo thời gian thực cho các doanh nghiệp"
+  ],
+  "stars": 64660,
+  "starsToday": 63,
+  "language": "TypeScript",
+  "topics": [
+    "data-analysis",
+    "python",
+    "trending-topics",
+    "news",
+    "hot-news",
+    "docker",
+    "ntfy",
+    "mail",
+    "mcp",
+    "mcp-server",
+    "wechat",
+    "bark",
+    "rss",
+    "ai",
+    "llm",
+    "web-search",
+    "dingding",
+    "email",
+    "feishu",
+    "deepseek"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-23T01:00:08.788Z"
+}

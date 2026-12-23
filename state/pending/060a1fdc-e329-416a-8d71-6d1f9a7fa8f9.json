@@ -1,0 +1,30 @@
+{
+  "id": "060a1fdc-e329-416a-8d71-6d1f9a7fa8f9",
+  "repo": "wezterm/wezterm",
+  "url": "https://github.com/wezterm/wezterm",
+  "category": "Desktop App",
+  "summary": "WezTerm là terminal emulator đa nền tplatform và multiplexer được tăng tốc bởi GPU, viết bằng Rust, cung cấp giao diện terminal nhanh và phong phú tính năng.",
+  "usecases": [
+    "Sử dụng làm terminal chính cho các nhà phát triển cần quản lý nhiều session và kết nối serial.",
+    "Tối ưu hóa công việc dòng lệnh trên macOS, Windows, Linux với giao diện mượt mà và hỗ trợ màu sắc phong phú.",
+    "Tích hợp vào quy trình CI/CD hoặc tự động hóa hệ thống cần terminal đa nền tảng."
+  ],
+  "ideas": [
+    "Tích hợp các lệnh tùy chỉnh và script để tự động hóa quản lý server thông qua terminal.",
+    "Phát triển theme và plugin tùy chỉnh cho trải nghiệm terminal cá nhân hóa.",
+    "Sử dụng trong môi trường IoT để điều khiển thiết bị qua giao diện terminal nhẹ."
+  ],
+  "stars": 30042,
+  "starsToday": 55,
+  "language": "Rust",
+  "topics": [
+    "terminal-emulators",
+    "rust",
+    "terminal",
+    "terminal-emulator",
+    "serial-port",
+    "serial"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-23T01:00:08.788Z"
+}

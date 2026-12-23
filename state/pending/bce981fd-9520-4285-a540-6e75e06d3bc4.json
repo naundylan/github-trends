@@ -1,0 +1,32 @@
+{
+  "id": "bce981fd-9520-4285-a540-6e75e06d3bc4",
+  "repo": "Jakubantalik/transitions.dev",
+  "url": "https://github.com/Jakubantalik/transitions.dev",
+  "category": "UI/Component Library",
+  "summary": "transitions.dev là một thư viện chứa 43+ chuyển động được thiết kế tỉ mỉ, giúp tạo hiệu ứng UI/UX mượt mà cho web và sản phẩm số.",
+  "usecases": [
+    "Tạo hiệu ứng chuyển động cho trang web landing page mà không cần viết CSS animation từ đầu.",
+    "Thiết kế tương tác mượt mà cho các component UI trong các dự án thiết kế sản phẩm.",
+    "Tích hợp motion skill vào workflow thiết kế để tăng tốc độ tạo prototype."
+  ],
+  "ideas": [
+    "Tích hợp transitions.dev vào các framework CSS như Tailwind để tạo utility classes cho animation.",
+    "Xây dựng một website展示 (showcase) chuyển động tương tác nơi người dùng có thể test và copy code các transition.",
+    "Sử dụng library này trong các dự án No-code/low-code để thêm hiệu ứng motion mà không cần code."
+  ],
+  "stars": 7459,
+  "starsToday": 127,
+  "language": "HTML",
+  "topics": [
+    "design",
+    "motion",
+    "product",
+    "ui-design",
+    "ux",
+    "ux-design",
+    "skill",
+    "motionskill"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-23T01:00:08.788Z"
+}

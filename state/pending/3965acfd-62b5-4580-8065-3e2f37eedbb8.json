@@ -1,0 +1,32 @@
+{
+  "id": "3965acfd-62b5-4580-8065-3e2f37eedbb8",
+  "repo": "armanlife/arman-vpn-client",
+  "url": "https://github.com/armanlife/arman-vpn-client",
+  "category": "Mobile (iOS/Android)",
+  "summary": "arman-vpn-client là ứng dụng VPN không chính thức cho Firefox, hỗ trợ Android, Windows, macOS và Linux, kết nối với tài khoản Mozilla để cung cấp dịch vụ VPN an toàn.",
+  "usecases": [
+    "Truy cập nội dung bị giới hạn địa lý trên thiết bị di động an toàn và riêng tư.",
+    "Sử dụng VPN trên nhiều nền tảng (Windows, macOS, Linux) cùng một tài khoản Mozilla để bảo mật toàn bộ lưu lượng mạng.",
+    "Thay thế cho các client VPN chính thức với giao diện tùy chỉnh và tính năng độc quyền của Firefox VPN."
+  ],
+  "ideas": [
+    "Phát triển bản mở rộng trình duyệt dựa trên arman-vpn-client để cung cấp VPN trực tiếp trên Firefox Desktop.",
+    "Kết hợp với các công cụ ad-blocking để tạo ra một giải pháp bảo mật toàn diện cho Mozilla ecosystem.",
+    "Tạo phiên bản CLI của VPN client để quản lý kết nối VPN trên server hoặc terminal."
+  ],
+  "stars": 1707,
+  "starsToday": 76,
+  "language": "Go",
+  "topics": [
+    "android-vpn",
+    "free-to-use",
+    "vpn-client",
+    "fastly",
+    "firefox-vpn",
+    "unofficial",
+    "masque",
+    "vpn"
+  ],
+  "notePath": "notes/Mobile-iOS-Android.md",
+  "createdAt": "2026-12-23T01:00:08.788Z"
+}
