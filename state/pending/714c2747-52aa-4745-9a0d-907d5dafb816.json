@@ -1,0 +1,23 @@
+{
+  "id": "714c2747-52aa-4745-9a0d-907d5dafb816",
+  "repo": "google-gemini/demolab",
+  "url": "https://github.com/google-gemini/demolab",
+  "category": "AI/LLM",
+  "summary": "Một tập hợp prompt, script và kỹ năng để xây dựng và tái tạo các demo mô hình Gemini.",
+  "usecases": [
+    "Nghiên cứu và hiểu các khả năng của mô hình Gemini thông qua các demo thực tế",
+    "Xây dựng ứng dụng AI nhanh chóng sử dụng các prompt và script đã có sẵn",
+    "Giáo dục và training về kỹ thuật prompt engineering cho Gemini"
+  ],
+  "ideas": [
+    "Tích hợp các demo Gemini vào voice assistant hoặc chatbot cá nhân",
+    "Tạo template tự động cho conference demo và hackathon",
+    "Phát triển training material hệ thống cho developers mới về Gemini API"
+  ],
+  "stars": 9218,
+  "starsToday": 550,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "056759d3-535f-4eeb-83f6-eb85edf5b0d5",
+  "repo": "anthropics/sandbox-runtime",
+  "url": "https://github.com/anthropics/sandbox-runtime",
+  "category": "Security/Pentest",
+  "summary": "Công cụ sandbox nhẹ dùng để enforcing giới hạn filesystem và network cho các process bất kỳ tại cấp OS, không cần container.",
+  "usecases": [
+    "Chạy các ứng dụng không tin cậy trong môi trường cô lập an toàn trên máy chủ production.",
+    "Tách biệt môi trường chạy các script user-submitted trong SaaS platforms mà không cài đặt full container.",
+    "Giảm attack surface cho services critical bằng cách giới hạn quyền filesystem/network theo từng process."
+  ],
+  "ideas": [
+    "Kết hợp với policy-as-code để tự động áp đặt sandbox rules cho từng microservice.",
+    "Sử dụng làm layer isolation cho edge computing devices.",
+    "Tích hợp vào CI/CD để scan và báo cáo quyền truy cập quá rộng cho từng process."
+  ],
+  "stars": 8274,
+  "starsToday": 429,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}

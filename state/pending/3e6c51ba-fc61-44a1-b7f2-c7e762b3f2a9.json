@@ -1,0 +1,25 @@
+{
+  "id": "3e6c51ba-fc61-44a1-b7f2-c7e762b3f2a9",
+  "repo": "anthropics/skills",
+  "url": "https://github.com/anthropics/skills",
+  "category": "AI Agent/Automation",
+  "summary": "Kho chứa công khai cho các kỹ năng (skills) cho AI agents, viết bằng Python, giúp mở rộng khả năng tự động hóa và tác vụ cho agent.",
+  "usecases": [
+    "Cung cấp các module chức năng có sẵn cho các agent AI trong các ứng dụng customer service tự động.",
+    "Cho phép developers đăng ký và reuse các skill như 'tìm kiếm dữ liệu', 'tạo báo cáo', 'xử lý file' cho các agent đa tác vụ.",
+    "Sử dụng trong nghiên cứu để benchmark các khả năng reasoning và tool use của các model LLM."
+  ],
+  "ideas": [
+    "Xây dựng marketplace skills cho phép community share và rate các skill agent.",
+    "Kết hợp với vector database để skill 'tìm kiếm thông tin' có context dài hơn.",
+    "Tạo hệ thống tự động generate skill từ natural language description dựa trên capability của model."
+  ],
+  "stars": 211721,
+  "starsToday": 417,
+  "language": "Python",
+  "topics": [
+    "agent-skills"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "1e8ebe2b-afce-4573-a564-4210eb05ccae",
+  "repo": "jazzenchen/agent-hud-open",
+  "url": "https://github.com/jazzenchen/agent-hud-open",
+  "category": "AI Agent/Automation",
+  "summary": "Giao diện HUD đa nền tplatform cho các công cụ viết code AI như Claude Code và Codex. Hiển thị thông tin quota, token và phiên làm việc tại một cái nhìn, hỗ trợ chuyển đổi và kiểm soát tác vụ một-click trên macOS, Windows, Linux và điện thoại/đồng hồ.",
+  "usecases": [
+    "Giám sát và quản lý token/quota cho các dự án code AI hàng ngày",
+    "Chuyển đổi nhanh giữa nhiều AI coding agents (Claude, Codex, Cursor, Deepseek) trên cùng một giao diện",
+    "Theo dõi phiên làm việc và kết nối trên nhiều thiết bị (máy tính và đồng hồ thông minh) đồng thời"
+  ],
+  "ideas": [
+    "Cảnh báo tự động và dừng tác vụ khi token sắp hết hạn",
+    "Phần mở rộng hiển thị HUD bên trong các IDE phổ biến",
+    "Kết hợp với hệ thống tài chính để nạp tiền tự động khi quota gần hết"
+  ],
+  "stars": 1861,
+  "starsToday": 167,
+  "language": "Rust",
+  "topics": [
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "cursor",
+    "deepseek",
+    "hud",
+    "macos",
+    "notch",
+    "opencode",
+    "rust",
+    "tauri",
+    "token-usage",
+    "windows",
+    "mcp",
+    "vibe-coding",
+    "antigravity",
+    "apple-watch",
+    "menubar",
+    "remote-control"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}

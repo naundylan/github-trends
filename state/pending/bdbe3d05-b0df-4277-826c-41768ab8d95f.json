@@ -1,0 +1,38 @@
+{
+  "id": "bdbe3d05-b0df-4277-826c-41768ab8d95f",
+  "repo": "Vincentwei1021/video-shotcraft",
+  "url": "https://github.com/Vincentwei1021/video-shotcraft",
+  "category": "AI Agent/Automation",
+  "summary": "Kỹ năng AI cho Claude Code & Codex tạo video sản phẩm cinematic và chỉnh sửa bằng Remotion, bao gồm 124 thẻ recipe quay, 150 preview chuyển động, đồng bộ nhịp điệu và xuất lên JianYing (CapCut CN).",
+  "usecases": [
+    "Tạo video promotional cinematic cho sản phẩm công nghệ và startup",
+    "Sản xuất nhanh video demo cho các dự án phát triển phần mềm",
+    "Tự động hóa nội dung video marketing cho campaigns hàng loạt với preset motion graphics"
+  ],
+  "ideas": [
+    "Tích hợp với các model video generative khác như Sora hoặc RunwayML để đa dạng phong cách",
+    "Phát triển dashboard chọn template video theo ngành nghề và giọng văn thương hiệu",
+    "Tự động tạo chuỗi video cho release note hoặc product launch hàng tuần"
+  ],
+  "stars": 28812,
+  "starsToday": 204,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "motion-design",
+    "motion-graphics",
+    "product-video",
+    "promo-video",
+    "remotion",
+    "video-generation",
+    "video-production"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}

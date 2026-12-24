@@ -1,0 +1,33 @@
+{
+  "id": "6799cfe1-0d78-417b-b8e3-6bc147c1a6bf",
+  "repo": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "category": "AI/LLM",
+  "summary": "Dự án tạo bản tin AI cá nhân từ các nguồn tin tức, tổng hợp và sinh báo hàng ngày bằng tiếng Anh và tiếng Trung.",
+  "usecases": [
+    "Tự động tổng hợp các bài viết từ nhiều nguồn và tạo bản tin sáng hàng ngày theo sở thích.",
+    "Gửi bản tin qua webhook hoặc Feishu, đồng thời hỗ trợ tích hợp qua MCP.",
+    "Dùng cho người làm việc cá nhân cần theo dõi và phân tích thông tin mới."
+  ],
+  "ideas": [
+    "Thêm giao diện web hoặc CLI để xem trực tiếp các nguồn đang theo dõi.",
+    "Kết hợp với nhiều LLM khác nhau để chọn mô hình phù hợp theo ngôn ngữ.",
+    "Xây dựng pipeline tự động lưu trữ, phân tích và chia sẻ bản tin."
+  ],
+  "stars": 16782,
+  "starsToday": 360,
+  "language": "Python",
+  "topics": [
+    "aggregator",
+    "news",
+    "llm",
+    "python",
+    "mcp",
+    "openclaw",
+    "feishu-bot",
+    "webhook",
+    "personal-assistant"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}

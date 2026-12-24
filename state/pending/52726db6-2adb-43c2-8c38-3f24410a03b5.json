@@ -1,0 +1,43 @@
+{
+  "id": "52726db6-2adb-43c2-8c38-3f24410a03b5",
+  "repo": "farion1231/cc-switch",
+  "url": "https://github.com/farion1231/cc-switch",
+  "category": "Desktop App",
+  "summary": "Phần mềm máy tính để bàn chạy trên nhiều hệ điều hành, giúp người dùng dễ dàng chuyển đổi và quản lý nhiều công cụ AI như Claude Code, Codex, OpenCode và DeepSeek Harness.",
+  "usecases": [
+    "Dùng để chuyển đổi ngữ cảnh giữa các công cụ AI coding tools trên cùng máy.",
+    "Quản lý và kết nối các provider, kỹ năng và cài đặt cho các công cụ được hỗ trợ.",
+    "Hỗ trợ các môi trường WSL để sử dụng các công cụ AI bên trong Windows."
+  ],
+  "ideas": [
+    "Thêm marketplace để cài đặt và quản lý các kỹ năng, mẫu lệnh và plugin cho từng công cụ.",
+    "Tạo giao diện đa nền tảng để theo dõi trạng thái kết nối và xử lý lỗi tập trung.",
+    "Tích hợp tự động hóa các tác vụ chuyển đổi ngữ cảnh giữa các công cụ AI."
+  ],
+  "stars": 163772,
+  "starsToday": 296,
+  "language": "Rust",
+  "topics": [
+    "ai-tools",
+    "claude-code",
+    "desktop-app",
+    "open-source",
+    "rust",
+    "tauri",
+    "codex",
+    "mcp",
+    "provider-management",
+    "wsl-support",
+    "opencode",
+    "skills",
+    "skills-management",
+    "hermes",
+    "grok",
+    "grokbuild",
+    "pi",
+    "deepseek-harness",
+    "kimi-code"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}

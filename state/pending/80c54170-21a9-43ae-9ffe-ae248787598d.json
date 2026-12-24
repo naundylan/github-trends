@@ -1,0 +1,31 @@
+{
+  "id": "80c54170-21a9-43ae-9ffe-ae248787598d",
+  "repo": "twbs/bootstrap",
+  "url": "https://github.com/twbs/bootstrap",
+  "category": "Web Framework",
+  "summary": "Framework HTML, CSS và JavaScript phổ biến nhất để phát triển các dự án web responsive và mobile-first. Cung cấp hệ thống grid, components và utilities để xây dựng giao diện nhanh chóng.",
+  "usecases": [
+    "Phát triển nhanh trang web doanh nghiệp với bố cục responsive sẵn có",
+    "Tạo giao diện ứng dụng di động (mobile-first) đồng nhất trên nhiều trình duyệt và thiết bị",
+    "Prototyping và xây dựng MVP sản phẩm web trong thời gian ngắn"
+  ],
+  "ideas": [
+    "Tùy chỉnh Bootstrap với dark mode và biến CSS theo phong cách hiện đại",
+    "Kết hợp Bootstrap với Tailwind CSS để tận dụng hệ thống grid của Bootstrap và utility classes của Tailwind",
+    "Sử dụng Bootstrap cho ứng dụng desktop (Electron/Tauri) thông qua adaptive styling và custom components"
+  ],
+  "stars": 175657,
+  "starsToday": 148,
+  "language": "JavaScript",
+  "topics": [
+    "css",
+    "bootstrap",
+    "javascript",
+    "html",
+    "scss",
+    "css-framework",
+    "sass"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}

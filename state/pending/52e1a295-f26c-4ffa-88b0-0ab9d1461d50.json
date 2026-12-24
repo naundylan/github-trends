@@ -1,0 +1,41 @@
+{
+  "id": "52e1a295-f26c-4ffa-88b0-0ab9d1461d50",
+  "repo": "elvisc06/antigravity-context-viewer",
+  "url": "https://github.com/elvisc06/antigravity-context-viewer",
+  "category": "Desktop App",
+  "summary": "Ứng dụng desktop theo dõi thời gian thực cho context window, theo dõi quota model 5H/7D, chuyển đổi tài khoản đa tài khoản và phân tích token 52 tuần cho Google Antigravity, hỗ trợ 21 ngôn ngữ giao diện.",
+  "usecases": [
+    "Theo dõi sử dụng token và quota LLM trong các dự án Antigravity",
+    "Quản lý nhiều tài khoản Google Antigravity trên cùng một máy desktop",
+    "Phân tích tốc độ sinh văn bản và xu hướng token để tối ưu chi phí"
+  ],
+  "ideas": [
+    "Tích hợp với bảng điều khiển monitoring bên ngoài như Grafana để trực quan hóa dữ liệu token",
+    "Tạo báo cáo tự động hàng tuần về hiệu suất token và gửi qua email",
+    "Phát triển plugin cho IDE để hiển thị thông tin context window trực tiếp trong code editor"
+  ],
+  "stars": 3792,
+  "starsToday": 239,
+  "language": "JavaScript",
+  "topics": [
+    "antigravity",
+    "antigravity-cli",
+    "antigravity-extension",
+    "antigravity-i18n",
+    "antigravity-ide",
+    "antigravity-plugin",
+    "antigravity-plugins",
+    "context-window",
+    "context-windows",
+    "gemini",
+    "google-antigravity",
+    "llm-monitoring",
+    "quota-monitor",
+    "quota-monitoring",
+    "token-usage",
+    "token-usage-analytics",
+    "token-usage-monitor"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-24T18:18:03.695Z"
+}
