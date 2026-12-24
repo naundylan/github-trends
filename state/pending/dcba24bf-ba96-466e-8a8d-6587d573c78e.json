@@ -1,0 +1,36 @@
+{
+  "id": "dcba24bf-ba96-466e-8a8d-6587d573c78e",
+  "repo": "louislam/uptime-kuma",
+  "url": "https://github.com/louislam/uptime-kuma",
+  "category": "DevOps/CI-CD",
+  "summary": "Uptime-Kuma là một công cụ giám sát self-hosted hiện đại, giúp theo dõi trạng thái uptime cho các dịch vụ và server qua giao diện web.",
+  "usecases": [
+    "Giám sát uptime và trạng thái phản hồi của các website/cá nhân chủng trực tiếp từ chính nhà.",
+    "Theo dõi sức khỏe dịch vụ, server và API trong môi trường phát triển hoặc sản xuất.",
+    "Nhận thông báo khi có downtime thông qua WebSocket/Socket.IO."
+  ],
+  "ideas": [
+    "Kết hợp với các nền tảng cloud để tạo dashboard giám sát đa khu vực.",
+    "Phát triển plugin cảnh báo qua Telegram/Discord kết hợp với WebSocket.",
+    "Sử dụng làm công cụ giám sát cho các mạng lưới thiết bị IoT tại nhà."
+  ],
+  "stars": 95879,
+  "starsToday": 39,
+  "language": "JavaScript",
+  "topics": [
+    "uptime",
+    "monitoring",
+    "docker",
+    "selfhosted",
+    "self-hosted",
+    "single-page-app",
+    "webapp",
+    "responsive",
+    "websocket",
+    "socket-io",
+    "uptime-monitoring",
+    "monitor"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

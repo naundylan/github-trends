@@ -1,0 +1,35 @@
+{
+  "id": "b8360a07-acec-4c8c-adc6-10244908b0a5",
+  "repo": "astral-sh/ruff",
+  "url": "https://github.com/astral-sh/ruff",
+  "category": "Developer Tool",
+  "summary": "Ruff là một linter và formatter Python cực nhanh, viết bằng Rust, thay thế các công cụ truyền thống như flake8, pylint và black với hiệu năng gần như tức thì.",
+  "usecases": [
+    "Lint code trong CI/CD pipeline để đảm bảo chất lượng code",
+    "Format code tự động trong quá trình phát triển để tuân thủ style guide",
+    "Tích hợp với IDE để kiểm tra lỗi real-time khi code"
+  ],
+  "ideas": [
+    "Sử dụng để chuyển đổi code Python cũ tuân thủ PEP 8 tự động trong quá trình migration",
+    "Kết hợp với AI code generation để kiểm tra và sửa lỗi style ngay khi tạo code",
+    "Phát triển plugin cho các IDE không hỗ trợ Rust để vẫn tận dụng tốc độ của Ruff"
+  ],
+  "stars": 52068,
+  "starsToday": 37,
+  "language": "Rust",
+  "topics": [
+    "linter",
+    "pep8",
+    "python",
+    "python3",
+    "rust",
+    "rustpython",
+    "static-analysis",
+    "static-code-analysis",
+    "style-guide",
+    "styleguide",
+    "ruff"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "0a21e063-c904-4fe0-90c5-f93b478320f7",
+  "repo": "n8n-io/n8n",
+  "url": "https://github.com/n8n-io/n8n",
+  "category": "AI Agent/Automation",
+  "summary": "Nền tảng tự động hóa quy trình công việc fair-code, kết hợp xây dựng trực quan với code tùy chỉnh, hỗ trợ tự lưu trữ hoặc đám mây, hơn 400 tích hợp và khả năng AI gốc.",
+  "usecases": [
+    "Tự động hóa đồng bộ dữ liệu giữa các ứng dụng doanh nghiệp",
+    "Xây dựng chatbot AI kết nối nhiều dịch vụ qua workflow trực quan",
+    "Tích hợp API và xử lý luồng dữ liệu phức tạp mà không cần viết code nhiều"
+  ],
+  "ideas": [
+    "Kết hợp n8n với MCP server để điều khiển các công cụ phát triển tự động",
+    "Xây dựng hệ thống xử lý sự kiện thời gian thực cho IoT kết hợp AI agent"
+  ],
+  "stars": 215131,
+  "starsToday": 139,
+  "language": "TypeScript",
+  "topics": [
+    "automation",
+    "ipaas",
+    "n8n",
+    "workflow",
+    "typescript",
+    "self-hosted",
+    "integrations",
+    "workflow-automation",
+    "cli",
+    "development",
+    "low-code",
+    "data-flow",
+    "integration-framework",
+    "apis",
+    "low-code-platform",
+    "no-code",
+    "ai",
+    "mcp",
+    "mcp-client",
+    "mcp-server"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

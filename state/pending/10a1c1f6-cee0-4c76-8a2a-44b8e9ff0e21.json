@@ -1,0 +1,35 @@
+{
+  "id": "10a1c1f6-cee0-4c76-8a2a-44b8e9ff0e21",
+  "repo": "greensock/GSAP",
+  "url": "https://github.com/greensock/GSAP",
+  "category": "Developer Tool",
+  "summary": "GSAP là nền tảng animation JavaScript cao hiệu suất, miễn phí toàn bộ plugin, dùng để tạo animation mượt mà cho web, canvas, SVG và React.",
+  "usecases": [
+    "Tạo animation scroll-triggered mượt mà cho website landing page",
+    "Điều khiển animation phức tạp trên SVG và canvas cho website tương tác",
+    "Tối ưu hiệu suất animation cho các ứng dụng React heavy"
+  ],
+  "ideas": [
+    "Kết hợp GSAP với Three.js để tạo animation 3D tương tác trên web",
+    "Sử dụng trong presentation hoặc storytelling web để điều khiển luồng animation",
+    "Tích hợp với ScrollTrigger để tạo hiệu ứng parallax nâng cao"
+  ],
+  "stars": 32901,
+  "starsToday": 71,
+  "language": "JavaScript",
+  "topics": [
+    "animation",
+    "gsap",
+    "javascript",
+    "javascript-library",
+    "scroll",
+    "canvas",
+    "scrolltrigger",
+    "spring",
+    "svg",
+    "web-animations",
+    "react"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

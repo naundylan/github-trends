@@ -1,0 +1,39 @@
+{
+  "id": "97ab71d7-b644-4a8a-b371-9bab0783518c",
+  "repo": "caddyserver/caddy",
+  "url": "https://github.com/caddyserver/caddy",
+  "category": "Backend Framework",
+  "summary": "Caddy là một web server nhanh và mở rộng đa nền tảng, tự động quản lý HTTPS qua ACME, cung cấp cấu hình đơn giản và an toàn cho HTTP/1, HTTP/2 và HTTP/3.",
+  "usecases": [
+    "Reverse proxy và load balancing cho ứng dụng web",
+    "Tự động cấp và renew SSL/TLS certificates cho domain",
+    "Hosting static files và serving web content với HTTPS mặc định"
+  ],
+  "ideas": [
+    "Kết hợp với microservices để tự động quản lý TLS cho từng service",
+    "Sử dụng làm gateway cho edge computing với HTTP/3 support",
+    "Tạo platform hosting tự động cho web app cá nhân với HTTPS không cần can thiệp"
+  ],
+  "stars": 80416,
+  "starsToday": 39,
+  "language": "Go",
+  "topics": [
+    "go",
+    "web-server",
+    "caddyfile",
+    "http",
+    "http-server",
+    "reverse-proxy",
+    "https",
+    "tls",
+    "automatic-https",
+    "privacy",
+    "security",
+    "acme",
+    "caddy",
+    "golang",
+    "http3"
+  ],
+  "notePath": "notes/Backend-Framework.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

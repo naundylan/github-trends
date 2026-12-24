@@ -1,0 +1,31 @@
+{
+  "id": "36ad66e0-3855-421d-bca6-52f2e1405f70",
+  "repo": "servo/servo",
+  "url": "https://github.com/servo/servo",
+  "category": "Web Framework",
+  "summary": "Servo là một trình động cơ web nhẹ và hiệu năng cao viết bằng Rust, cho phép nhà phát triển nhúng các công nghệ web vào ứng dụng của mình.",
+  "usecases": [
+    "Nhúng trình duyệt web vào ứng dụng desktop để hiển thị nội dung web.",
+    "Phát triển các ứng dụng cần render HTML/CSS/JS nội bộ mà không phụ thuộc vào trình duyệt bên ngoài.",
+    "Xây dựng các công cụ tự động hóa web hoặc crawler với khả năng render trang hoàn chỉnh."
+  ],
+  "ideas": [
+    "Tích hợp Servo vào các ứng dụng IoT để hiển thị giao diện điều khiển web cục bộ.",
+    "Xây dựng một IDE dựa trên web nhúng Servo cho phép viết và chạy code trực tiếp trong ứng dụng.",
+    "Sử dụng Servo làm nền tảng cho các trình tự động hóa tác vụ web nội bộ trong doanh nghiệp."
+  ],
+  "stars": 39129,
+  "starsToday": 44,
+  "language": "Rust",
+  "topics": [
+    "servo",
+    "rust",
+    "browser",
+    "webengine",
+    "web",
+    "webbrowser",
+    "webplatform"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

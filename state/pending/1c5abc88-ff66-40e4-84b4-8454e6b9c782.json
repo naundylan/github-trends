@@ -1,0 +1,41 @@
+{
+  "id": "1c5abc88-ff66-40e4-84b4-8454e6b9c782",
+  "repo": "supabase/supabase",
+  "url": "https://github.com/supabase/supabase",
+  "category": "Backend Framework",
+  "summary": "Nền tảng phát triển dựa trên PostgreSQL cung cấp cơ sở dữ liệu, xác thực, realtime và lưu trữ để xây dựng ứng dụng web, di động và AI. Thay thế mã nguồn mở cho Firebase.",
+  "usecases": [
+    "Phát triển ứng dụng mobile với xác thực người dùng và cơ sở dữ liệu Postgres thời gian thực",
+    "Xây dựng dashboard phân tích dữ liệu với khả năng truy vấn vector và tìm kiếm ngữ nghĩa qua pgvector"
+  ],
+  "ideas": [
+    "Kết hợp Supabase Realtime với mô hình AI từ Hugging Face để tạo ứng dụng chat thời gian thực",
+    "Tạo nền tảng quản lý nội dung headless CMS sử dụng Postgres làm kho lưu trữ trung tâm"
+  ],
+  "stars": 116252,
+  "starsToday": 50,
+  "language": "TypeScript",
+  "topics": [
+    "firebase",
+    "supabase",
+    "realtime",
+    "postgrest",
+    "postgres",
+    "postgresql",
+    "websockets",
+    "deno",
+    "embeddings",
+    "vectors",
+    "alternative",
+    "auth",
+    "database",
+    "example",
+    "nextjs",
+    "oauth2",
+    "pgvector",
+    "postgis",
+    "ai"
+  ],
+  "notePath": "notes/Backend-Framework.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "a621b1f0-2fae-4a3c-a417-d2a359a336ad",
+  "repo": "directus/directus",
+  "url": "https://github.com/directus/directus",
+  "category": "API/GraphQL",
+  "summary": "Backend linh hoạt chuyển đổi cơ sở dữ liệu thành headless CMS, bảng quản trị hoặc ứng dụng, cung cấp API tức thì, xác thực và giao diện người dùng tùy chỉnh.",
+  "usecases": [
+    "Xây dựng headless CMS cho trang web và ứng dụng di động",
+    "Tạo bảng quản trị nội dung cho dữ liệu SQL hiện có",
+    "Phát triển API tự động cho ứng dụng frontend mà không cần viết backend thủ công"
+  ],
+  "ideas": [
+    "Kết hợp Directus với n8n để tự động hóa quy trình duyệt nội dung",
+    "Xây dựng nền tảng dữ liệu chung cho nhiều ứng dụng với phân quyền chi tiết qua Directus"
+  ],
+  "stars": 39359,
+  "starsToday": 138,
+  "language": "TypeScript",
+  "topics": [
+    "api",
+    "cms",
+    "graphql",
+    "app",
+    "database",
+    "vue",
+    "sqlite",
+    "mysql",
+    "postgresql",
+    "mssql",
+    "directus",
+    "node",
+    "headless-cms",
+    "no-code",
+    "typescript",
+    "javascript",
+    "data-visualization",
+    "sql",
+    "composable",
+    "mariadb"
+  ],
+  "notePath": "notes/API-GraphQL.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "aeb98bc4-eabb-49bc-ac58-28d8b1db4b2b",
+  "repo": "huggingface/transformers",
+  "url": "https://github.com/huggingface/transformers",
+  "category": "AI/LLM",
+  "summary": "Framework mã nguồn mở để định nghĩa và huấn luyện các mô hình học máy hiện đại cho văn bản, thị giác, âm thanh và đa phương tiện, hỗ trợ cả suy luận và đào tạo. Nền tảng chính cho các mô hình Transformer và LLM phổ biến.",
+  "usecases": [
+    "Tinh chỉnh mô hình ngôn ngữ lớn cho chatbot doanh nghiệp",
+    "Xây dựng hệ thống nhận dạng giọng nói hoặc phân tích hình ảnh sử dụng mô hình đã được đào tạo sẵn"
+  ],
+  "ideas": [
+    "Kết hợp với Supabase để lưu trữ vector nhúng và tìm kiếm ngữ nghĩa thời gian thực",
+    "Phát triển trợ lý AI đa phương tiện chạy trên thiết bị cạnh qua ONNX Runtime"
+  ],
+  "stars": 170181,
+  "starsToday": 59,
+  "language": "Python",
+  "topics": [
+    "nlp",
+    "natural-language-processing",
+    "pytorch",
+    "pytorch-transformers",
+    "transformer",
+    "model-hub",
+    "pretrained-models",
+    "speech-recognition",
+    "hacktoberfest",
+    "python",
+    "machine-learning",
+    "deep-learning",
+    "audio",
+    "deepseek",
+    "gemma",
+    "glm",
+    "llm",
+    "qwen",
+    "vlm"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}

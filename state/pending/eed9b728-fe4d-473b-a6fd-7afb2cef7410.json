@@ -1,0 +1,43 @@
+{
+  "id": "eed9b728-fe4d-473b-a6fd-7afb2cef7410",
+  "repo": "onlook-dev/onlook",
+  "url": "https://github.com/onlook-dev/onlook",
+  "category": "Developer Tool",
+  "summary": "Công cụ developer cho thiết kế viên, cho phép xây dựng, phong cách và sửa đổi code trực quan với AI, kết nối Figma và IDE để chuyển đổi thiết kế thành code thực.",
+  "usecases": [
+    "Chuyển đổi thiết kế Figma thành code React/TypeScript nhanh chóng",
+    "Giúp thiết kế viên tạo giao diện UI bằng lệnh tự nhiên với hỗ trợ AI",
+    "Tích hợp vào IDE để chỉnh sửa code trực quan cùng với phát triển"
+  ],
+  "ideas": [
+    "Kết hợp với Tailwind CSS để tự động sinh class từ thiết kế",
+    "Tạo plugin Figma đồng bộ thay đổi design sang code theo thời gian thực",
+    "Sử dụng AI để tối ưu hóa performance code được sinh ra"
+  ],
+  "stars": 28582,
+  "starsToday": 85,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "typescript",
+    "design",
+    "frontend",
+    "ui",
+    "figma",
+    "cursor",
+    "ide",
+    "design-to-code",
+    "vibe-coding",
+    "ai",
+    "vibecoding",
+    "claude-code",
+    "codex",
+    "design-system",
+    "design-tool",
+    "visual-engineering",
+    "astryx",
+    "styled-components"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-24T01:14:08.209Z"
+}
