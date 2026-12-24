@@ -1,0 +1,37 @@
+{
+  "id": "bc081f05-bcf9-4ec4-9dbf-fbe21bbbc462",
+  "repo": "streamlit/streamlit",
+  "url": "https://github.com/streamlit/streamlit",
+  "category": "Web Framework",
+  "summary": "Streamlit là framework Python cho phép phát triển nhanh các ứng dụng dữ liệu, dashboard và web apps trực quan chỉ bằng code Python đơn giản, không cần kiến thức frontend.",
+  "usecases": [
+    "Build interactive data exploration dashboards for data scientists.",
+    "Create internal business intelligence tools and reports quickly.",
+    "Prototyping machine learning model interfaces and agent workflows."
+  ],
+  "ideas": [
+    "Phát triển các AI agent interface tương tác với các LLM backend thông qua Streamlit.",
+    "Tạo dashboard theo dõi real-time cho các hệ thống cảm biến IoT.",
+    "Build công cụ nội bộ quản lý dự án và track progress cho các team phát triển phần mềm."
+  ],
+  "stars": 46949,
+  "starsToday": 29,
+  "language": "Python",
+  "topics": [
+    "python",
+    "machine-learning",
+    "data-science",
+    "data-visualization",
+    "streamlit",
+    "data-analysis",
+    "developer-tools",
+    "agents",
+    "dashboards",
+    "data-apps",
+    "business-intelligence",
+    "internal-tools",
+    "web-apps"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}

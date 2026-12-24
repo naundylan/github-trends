@@ -1,0 +1,28 @@
+{
+  "id": "b7f4199e-7bf9-4743-a834-bff0d9014d33",
+  "repo": "apache/kafka",
+  "url": "https://github.com/apache/kafka",
+  "category": "Microservices",
+  "summary": "Nền tảng streaming sự kiện phân tán để xây dựng các đường ống dữ liệu thời gian thực và ứng dụng event-driven.",
+  "usecases": [
+    "Real-time data integration between microservices",
+    "Event-driven architecture for scalable systems",
+    "Log aggregation and stream processing"
+  ],
+  "ideas": [
+    "Combine with ksqlDB for real-time analytics",
+    "Use as messaging layer for IoT sensor networks",
+    "Integrate with Apache Flink for complex event processing"
+  ],
+  "stars": 34524,
+  "starsToday": 17,
+  "language": "Java",
+  "topics": [
+    "scala",
+    "kafka",
+    "java",
+    "streaming"
+  ],
+  "notePath": "notes/Microservices.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}

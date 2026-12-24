@@ -1,0 +1,27 @@
+{
+  "id": "ee71b917-3a40-439d-98fc-fd75682c77bd",
+  "repo": "keycloak/keycloak",
+  "url": "https://github.com/keycloak/keycloak",
+  "category": "Security/Pentest",
+  "summary": "Nền tảng quản lý identité và truy cập (IAM) mã nguồn mở hỗ trợ SSO, OIDC, SAML cho ứng dụng hiện đại.",
+  "usecases": [
+    "Xác thực người dùng và quản lý session cho web/mobile apps.",
+    "Cung cấp SSO cho nhiều ứng dụng khác nhau cùng một enterprise.",
+    "Tích hợp OAuth 2.0 và OpenID Connect cho APIs."
+  ],
+  "ideas": [
+    "Kết hợp với microservices để thực hiện centralized authentication.",
+    "Triển khai SSO cho ứng dụng web và mobile dùng cùng một identity provider.",
+    "Tự động hóa provisioning user cho enterprise apps qua SCIM integration."
+  ],
+  "stars": 38706,
+  "starsToday": 23,
+  "language": "Java",
+  "topics": [
+    "keycloak",
+    "oidc",
+    "saml"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "b283bb0c-09ec-4d6e-ac08-710f009519ca",
+  "repo": "cli/cli",
+  "url": "https://github.com/cli/cli",
+  "category": "CLI Tool",
+  "summary": "GitHub cung cấp công cụ dòng lệnh chính thức để tương tác với GitHub API v4, quản lý repository và tự động hóa quy trình phát triển phần mềm bằng Go.",
+  "usecases": [
+    "Quản lý repository và pull request trực tiếp từ terminal mà không cần dùng web interface.",
+    "Tự động hóa quy trình CI/CD cho các dự án phần mềm bằng các lệnh GitHub Actions tùy chỉnh.",
+    "Tích hợp với scripts hệ thống để thực hiện các tác vụ phát triển (code review, issue management) một cách lập trình hóa."
+  ],
+  "ideas": [
+    "Xây dựng plugin tự động sinh code cho GitHub Actions dựa trên các lệnh CLI nhập vào.",
+    "Tích hợp với các công cụ quản lý dự án (như Jira, Trello) thông qua GitHub API để đồng bộ tiến độ.",
+    "Tạo giao diện tùy chỉnh cho các lệnh thường dùng để tăng tốc độ làm việc cho các team lớn."
+  ],
+  "stars": 47767,
+  "starsToday": 28,
+  "language": "Go",
+  "topics": [
+    "github-api-v4",
+    "cli",
+    "git",
+    "golang"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}

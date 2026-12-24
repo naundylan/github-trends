@@ -1,0 +1,35 @@
+{
+  "id": "dd822a7c-a004-4c9a-ba1b-c305c64dd893",
+  "repo": "pydantic/pydantic",
+  "url": "https://github.com/pydantic/pydantic",
+  "category": "Developer Tool",
+  "summary": "Pydantic là thư viện Python mạnh mẽ cho việc xác thực và phân tích dữ liệu dựa trên type hints, giúp kiểm soát kiểu dữ liệu và chuyển đổi JSON/schema một cách tự động.",
+  "usecases": [
+    "Validate and parse incoming API request data in web services.",
+    "Ensure data integrity in configuration files and environment variables.",
+    "Automate data transformation and validation for machine learning pipelines."
+  ],
+  "ideas": [
+    "Kết hợp với FastAPI để tự động tạo documentation và validation cho endpoints.",
+    "Xây dựng schema validation cho các hệ thống dữ liệu không gian (GIS) hoặc IoT.",
+    "Tự động sinh code type-safe từ JSON Schema đã tồn tại."
+  ],
+  "stars": 30384,
+  "starsToday": 34,
+  "language": "Python",
+  "topics": [
+    "validation",
+    "parsing",
+    "json-schema",
+    "pydantic",
+    "python",
+    "hints",
+    "python310",
+    "python311",
+    "python312",
+    "python313",
+    "python314"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}

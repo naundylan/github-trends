@@ -1,0 +1,33 @@
+{
+  "id": "0b2e116d-c700-4ff4-8336-8e7786f73ca2",
+  "repo": "honojs/hono",
+  "url": "https://github.com/honojs/hono",
+  "category": "Web Framework",
+  "summary": "Khung web nhẹ nhàng bằng TypeScript tuân thủ các chuẩn web, được thiết kế cho môi trường edge và đám mây như Cloudflare Workers, Deno và Bun.",
+  "usecases": [
+    "Xây dựng API serverless chạy trên Cloudflare Workers hoặc AWS Lambda.",
+    "Tạo micro-frontends hoặc ứng dụng web mô đun với routing chia sẻ.",
+    "Phát triển dịch vụ edge hiệu suất cao với overhead thấp."
+  ],
+  "ideas": [
+    "Kết hợp với D1 hoặc SQLite trên edge để xây dựng ứng dụng full-stack serverless.",
+    "Sử dụng như lớp routing cho các nền tảng SaaS đa khách.",
+    "Kết hợp với WebAssembly cho các dịch vụ container siêu nhẹ."
+  ],
+  "stars": 33609,
+  "starsToday": 26,
+  "language": "TypeScript",
+  "topics": [
+    "cloudflare",
+    "web-framework",
+    "cloudflare-workers",
+    "npm",
+    "router",
+    "deno",
+    "bun",
+    "aws-lambda",
+    "typescript"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}

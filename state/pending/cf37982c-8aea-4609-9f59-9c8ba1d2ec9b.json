@@ -1,0 +1,33 @@
+{
+  "id": "cf37982c-8aea-4609-9f59-9c8ba1d2ec9b",
+  "repo": "electron/electron",
+  "url": "https://github.com/electron/electron",
+  "category": "Desktop App",
+  "summary": "Khung công cụ tạo ứng dụng desktop đa nền tảng sử dụng JavaScript, HTML và CSS.",
+  "usecases": [
+    "Building cross-platform desktop apps like VS Code and Discord",
+    "Creating offline-capable desktop utilities with native API access",
+    "Rapid prototyping of desktop tools using web technologies"
+  ],
+  "ideas": [
+    "Package with auto-update using Electron Forge",
+    "Combine with Node.js for system-level file manipulation",
+    "Use WebGPU for high-performance desktop graphics"
+  ],
+  "stars": 124595,
+  "starsToday": 17,
+  "language": "C++",
+  "topics": [
+    "electron",
+    "javascript",
+    "c-plus-plus",
+    "html",
+    "css",
+    "chrome",
+    "nodejs",
+    "v8",
+    "works-with-codespaces"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "6db49498-25bf-4098-b005-fb99cec4d074",
+  "repo": "axios/axios",
+  "url": "https://github.com/axios/axios",
+  "category": "Developer Tool",
+  "summary": "Client HTTP dựa trên Promise cho browser và Node.js, đơn giản hóa việc gọi API và xử lý yêu cầu mạng.",
+  "usecases": [
+    "Gọi REST API từ ứng dụng frontend (React, Vue, v.v.).",
+    "Tạo request đến server Node.js backend với interceptors và error handling.",
+    "Tải file hoặc gửi dữ liệu form qua HTTP với hỗ trợ tự động JSON."
+  ],
+  "ideas": [
+    "Kết hợp với React Query/TanStack Query để quản lý server state.",
+    "Sử dụng trong serverless functions để gọi external services.",
+    "Tạo custom Axios instance cho từng microservice với base URL và headers riêng."
+  ],
+  "stars": 109536,
+  "starsToday": 22,
+  "language": "JavaScript",
+  "topics": [
+    "http-client",
+    "javascript",
+    "nodejs",
+    "promise",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}

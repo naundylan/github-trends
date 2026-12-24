@@ -1,0 +1,33 @@
+{
+  "id": "29a5501a-4b51-40f5-84af-6abef6b86074",
+  "repo": "NVIDIA/cuda-rust",
+  "url": "https://github.com/NVIDIA/cuda-rust",
+  "category": "Developer Tool",
+  "summary": "NVIDIA cung cấp nền tảng CUDA cho Rust, bao gồm runtime host và các mô hình lập trình kernel Tile (cutile-rs) và SIMT (cuda-oxide), cho phép phát triển ứng dụng GPU hiệu suất cao bằng ngôn ngữ Rust.",
+  "usecases": [
+    "Phát triển ứng dụng khoa học và tính toán hàng hóa trên GPU sử dụng Rust an toàn về kiểu dữ liệu.",
+    "Tích hợp khả năng xử lý song parallel SIMT vào các pipeline dữ liệu hiện có.",
+    "Xây dựng các thư viện học máy hoặc xử lý tín hiệu tùy chỉnh chạy trên hardware NVIDIA."
+  ],
+  "ideas": [
+    "Kết hợp với các framework AI trên Rust (như burn ou tch-rs) để chạy inference trên GPU một cách hiệu quả.",
+    "Phát triển DSL (domain-specific language) riêng cho các kernel GPU tối ưu hóa cho các ứng dụng thực tế.",
+    "Tạo công cụ profiling hiệu suất so sánh giữa CUDA C++ và CUDA Rust cho cùng một workload."
+  ],
+  "stars": 4457,
+  "starsToday": 29,
+  "language": "Rust",
+  "topics": [
+    "compiler-backend",
+    "async",
+    "cuda",
+    "gpu",
+    "high-performance-computing",
+    "nvidia",
+    "programming-languages",
+    "rust",
+    "heterogeneous-computing"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-24T09:48:38.375Z"
+}
