@@ -1,0 +1,44 @@
+{
+  "id": "3c57bd4e-4d29-438b-bc65-b9ebc9a65b44",
+  "repo": "fleetdm/fleet",
+  "url": "https://github.com/fleetdm/fleet",
+  "category": "AI Agent/Automation",
+  "summary": "Fleet là nền tảng quản lý thiết bị AI-native hỗ trợ mọi hệ điều hành, tích hợp osquery và orchestration để thu thập telemetry, quản lý vulnerabilities và patching an toàn trên endpoint.",
+  "usecases": [
+    "Centralized device management across Linux, macOS, Windows, and IoT devices using osquery queries.",
+    "Automated vulnerability scanning and patching workflows integrated with GitOps pipelines.",
+    "AI-enhanced telemetry and security orchestration for endpoint compliance."
+  ],
+  "ideas": [
+    "Integrate Fleet with AI agents for predictive maintenance and automated remediation of endpoint issues.",
+    "Combine Fleet's device management with Talos Linux for secure, immutable fleet operations in K8s environments.",
+    "Build a cross-platform scripting layer using Fleet's PowerShell/Shell support for custom compliance checks."
+  ],
+  "stars": 7438,
+  "starsToday": 9,
+  "language": "Go",
+  "topics": [
+    "osquery",
+    "gitops",
+    "device-management",
+    "vulnerability-management",
+    "mdm",
+    "orchestration",
+    "security",
+    "software-management",
+    "telemetry",
+    "ios",
+    "patching",
+    "scripting",
+    "linux",
+    "open-source",
+    "macos",
+    "powershell",
+    "ai-native",
+    "endpoint",
+    "ipados",
+    "rugged"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

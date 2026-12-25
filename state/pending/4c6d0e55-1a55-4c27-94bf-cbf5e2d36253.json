@@ -1,0 +1,44 @@
+{
+  "id": "4c6d0e55-1a55-4c27-94bf-cbf5e2d36253",
+  "repo": "RamazanKara/nightjar",
+  "url": "https://github.com/RamazanKara/nightjar",
+  "category": "Game Dev",
+  "summary": "Thư viện mã nguồn mở để phát game hoặc làm việc trên PC từ thiết bị di động, TV hoặc máy tính khác, hỗ trợ độ trễ thấp, HDR và nhiều controller.",
+  "usecases": [
+    "Phát game PC trên thiết bị di động với độ trễ thấp",
+    "Truy cập và làm việc trên PC từ TV hoặc tablet thông qua remote desktop",
+    "Tổng hợp các nguồn game từ các store khác nhau vào một thư viện duy nhất"
+  ],
+  "ideas": [
+    "Tích hợp với các dịch vụ đám mây gaming để phát game trên bất kỳ thiết bị nào",
+    "Phát triển ứng dụng điều khiển riêng cho TV Android với nightjar",
+    "Kết hợp AI để tối ưu hóa đường truyền và giảm độ trễ hơn"
+  ],
+  "stars": 491,
+  "starsToday": 30,
+  "language": "Rust",
+  "topics": [
+    "android",
+    "apollo",
+    "dualsense",
+    "game-streaming",
+    "low-latency",
+    "moonlight",
+    "pyrowave",
+    "remote-play",
+    "sunshine",
+    "android-tv",
+    "fire-tv",
+    "game-launcher",
+    "linux",
+    "moonlight-client",
+    "rust",
+    "steam",
+    "vibepollo",
+    "windows",
+    "macos",
+    "remote-desktop"
+  ],
+  "notePath": "notes/Game-Dev.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

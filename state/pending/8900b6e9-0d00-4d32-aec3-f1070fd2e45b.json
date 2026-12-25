@@ -1,0 +1,29 @@
+{
+  "id": "8900b6e9-0d00-4d32-aec3-f1070fd2e45b",
+  "repo": "storytold/effectcraft",
+  "url": "https://github.com/storytold/effectcraft",
+  "category": "Desktop App",
+  "summary": "EffectCraft là ứng dụng mã nguồn mở cho motion graphics và compositing, viết hoàn toàn bằng Rust. Nó cung cấp render thời gian thực và quy trình làm việc dựa trên node cho các chuyên viên sáng tạo.",
+  "usecases": [
+    "Creating motion graphics and visual effects for videos and presentations",
+    "Real-time compositing for live streaming and interactive installations",
+    "Prototyping custom visual effects pipelines with Rust-level performance"
+  ],
+  "ideas": [
+    "Integrating WebGPU for browser-based playback and collaboration",
+    "Building a plugin system for After Effects compatibility",
+    "Using in generative art pipelines combined with AI models"
+  ],
+  "stars": 10175,
+  "starsToday": 29,
+  "language": "Rust",
+  "topics": [
+    "art",
+    "compositing",
+    "compositing-software",
+    "motion-graphics",
+    "rust"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

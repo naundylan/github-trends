@@ -1,0 +1,39 @@
+{
+  "id": "f3d849c0-bea9-4897-b4ca-9e80817a8101",
+  "repo": "semaphoreui/semaphore",
+  "url": "https://github.com/semaphoreui/semaphore",
+  "category": "DevOps/CI-CD",
+  "summary": "Giao diện hiện đại và API mạnh mẽ để quản lý các công cụ DevOps như Ansible, Terraform, Terragrunt, Docker và Jenkins.",
+  "usecases": [
+    "Trực quan hóa và quản lý các pipeline CI/CD thông qua giao diện web đơn nhất.",
+    "Theo dõi và thực hiện các playbook Ansible hoặc các cấu hình Terraform an toàn.",
+    "Cung cấp dashboard tổng hợp cho nhiều công cụ DevOps trong một nơi duy nhất."
+  ],
+  "ideas": [
+    "Tích hợp AI để đề xuất các cấu hình Terraform hoặc playbook Ansible tối ưu.",
+    "Phát triển module mở rộng cho phép kết nối với các công cụ monitoring như Prometheus hoặc Grafana.",
+    "Sử dụng làm nền tảng portal nội bộ quản lý hạ tầng cho doanh nghiệp có yêu cầu DevOps nội bộ."
+  ],
+  "stars": 14637,
+  "starsToday": 13,
+  "language": "Go",
+  "topics": [
+    "ansible",
+    "devops",
+    "ci",
+    "cicd",
+    "opentofu",
+    "terraform",
+    "terraform-ui",
+    "awx",
+    "jenkins",
+    "docker",
+    "docker-ui",
+    "terragrunt",
+    "pulumi",
+    "go",
+    "golang"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

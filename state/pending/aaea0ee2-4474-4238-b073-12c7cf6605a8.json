@@ -1,0 +1,44 @@
+{
+  "id": "aaea0ee2-4474-4238-b073-12c7cf6605a8",
+  "repo": "kortix-ai/CompanyOS",
+  "url": "https://github.com/kortix-ai/CompanyOS",
+  "category": "AI/LLM",
+  "summary": "CompanyOS là hệ điều hành mã nguồn mở cho công ty AI-native, tích hợp kết nối dữ liệu, điều phối agent và quản lý kỹ năng, mémoire cùng connectors trong một repo git duy nhất.",
+  "usecases": [
+    "Tối ưu hóa quy trình làm việc AI thông qua việc điều phối nhiều agent trong môi trường doanh nghiệp",
+    "Tạo một trung tâm kiểm soát cho các model LLM và dữ liệu company-wide dưới dạng version control",
+    "Hỗ trợ self-hosted AI workspace với khả năng kết nối bất kỳ model nào"
+  ],
+  "ideas": [
+    "Kết hợp với vector database để tạo bộ nhớ dài hạn và context cho agent",
+    "Phát triển plugin cho IDE để tương tác trực tiếp với CompanyOS repo",
+    "Sử dụng làm nền tảng cho hệ thống tự động hóa quy trình B2B bằng AI"
+  ],
+  "stars": 20971,
+  "starsToday": 12,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "llm",
+    "open-source",
+    "self-hosted",
+    "company-as-code",
+    "company-operating-system",
+    "company-os",
+    "companyos",
+    "agent-orchestration",
+    "agent-platform",
+    "agentic-ai",
+    "ai-assistant",
+    "ai-workspace",
+    "enterprise-ai",
+    "mcp",
+    "multi-agent",
+    "self-hosted-ai",
+    "claude-cowork-alternative",
+    "open-source-alternative"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "b94941c0-cc44-415d-9f46-dd27f45c67e6",
+  "repo": "better-auth/better-auth",
+  "url": "https://github.com/better-auth/better-auth",
+  "category": "Backend Framework",
+  "summary": "Một framework xác thực toàn diện cho ứng dụng TypeScript, hỗ trợ OAuth, OIDC, SSO và tích hợp Stripe, cung cấp giải pháp bảo mật toàn diện.",
+  "usecases": [
+    "Quản lý đăng nhập và đăng ký người dùng cho ứng dụng full-stack TypeScript.",
+    "Triển khai OAuth2, OIDC và SSO với các provider xác thực bên ngoài.",
+    "Xử lý xác thực có liên quan đến thanh toán Stripe và tài khoản người dùng."
+  ],
+  "ideas": [
+    "Kết hợp với framework serverless để cung cấp auth-as-a-service cho các dự án cloud.",
+    "Tạo plugin cho các framework CMS phổ biến như Strapi hoặc WordPress.",
+    "Sử dụng làm lớp xác thực đồng bộ cho các micro-service kiến trúc microservices."
+  ],
+  "stars": 31218,
+  "starsToday": 14,
+  "language": "TypeScript",
+  "topics": [
+    "authentication",
+    "oauth",
+    "oauth2",
+    "typescript",
+    "iam",
+    "oidc",
+    "sso",
+    "stripe"
+  ],
+  "notePath": "notes/Backend-Framework.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

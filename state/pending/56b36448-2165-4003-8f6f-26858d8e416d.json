@@ -1,0 +1,37 @@
+{
+  "id": "56b36448-2165-4003-8f6f-26858d8e416d",
+  "repo": "siderolabs/talos",
+  "url": "https://github.com/siderolabs/talos",
+  "category": "Operating System/Kernel",
+  "summary": "Talos Linux là hệ điều hành tối giản, bất biến và bảo mật, được thiết kế riêng cho Kubernetes, ảo hóa và container, hoạt động qua gRPC và quản lý cấu hình qua API.",
+  "usecases": [
+    "Deploying bare-metal Kubernetes clusters with zero-touch installation and immutable OS updates.",
+    "Running Kubernetes on virtual machines and hypervisors with a minimal attack surface and built-in containerd integration.",
+    "Managing fleet of edge devices or on-prem servers with consistent, declarative OS configuration."
+  ],
+  "ideas": [
+    "Combine Talos with Fleet for end-to-end AI-native device management on immutable Kubernetes-optimized OS.",
+    "Use Talos as a base for custom specialized OS builds for edge computing or automotive systems.",
+    "Leverage Talos' gRPC-based management for automated CI/CD pipelines of infrastructure changes."
+  ],
+  "stars": 11780,
+  "starsToday": 9,
+  "language": "Go",
+  "topics": [
+    "linux",
+    "linux-distribution",
+    "kubernetes",
+    "kubernetes-distribution",
+    "go",
+    "musl",
+    "grpc",
+    "cloud-native",
+    "containerd",
+    "containers",
+    "hypervisor",
+    "kvm",
+    "virtualization"
+  ],
+  "notePath": "notes/Operating-System-Kernel.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "c366047c-272b-447b-8e20-01e0e5b88827",
+  "repo": "mozilla/sccache",
+  "url": "https://github.com/mozilla/sccache",
+  "category": "Developer Tool",
+  "summary": "Sccache là compiler wrapper cache giống ccache, tránh biên dịch lại và hỗ trợ cache phân tán qua lưu trữ cục bộ hoặc đám mây.",
+  "usecases": [
+    "Tăng tốc độ build trong CI/CD pipelines bằng cách cache kết quả biên dịch",
+    "Chia sẻ cache giữa các worker build phân tán để giảm thời gian compile tổng thể",
+    "Giảm chi phí tài nguyên tính toán cho các dự án Rust lớn"
+  ],
+  "ideas": [
+    "Tích hợp với object storage (S3, GCS) tạo network-wide build cache cho các team lớn",
+    "Phát triển dashboard theo dõi hiệu suất cache real-time cho CI pipelines",
+    "Sử dụng trong môi trường embedded/devices cục bộ để tăng tốc iterasi development"
+  ],
+  "stars": 8192,
+  "starsToday": 11,
+  "language": "Rust",
+  "topics": [
+    "compilation",
+    "distributed",
+    "rust",
+    "rust-lang",
+    "firefox"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

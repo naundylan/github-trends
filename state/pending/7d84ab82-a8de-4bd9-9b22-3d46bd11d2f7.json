@@ -1,0 +1,23 @@
+{
+  "id": "7d84ab82-a8de-4bd9-9b22-3d46bd11d2f7",
+  "repo": "x119/OpenIHU",
+  "url": "https://github.com/x119/OpenIHU",
+  "category": "Developer Tool",
+  "summary": "Mô tả là một công cụ Python giúp kiểm soát và tương tác với xe Volvo, cung cấp khả năng theo dõi và quản lý các chức năng xe.",
+  "usecases": [
+    "Theo dõi trạng thái xe Volvo từ xa",
+    "Tự động hóa các chức năng xe như khóa/mở khóa, kiểm tra mức pin",
+    "Tích hợp với các hệ thống nhà thông minh để kiểm soát xe"
+  ],
+  "ideas": [
+    "Kết hợp với ứng dụng di động để theo dõi vị trí xe real-time",
+    "Tạo dashboard cá nhân hiển thị các chỉ số xe",
+    "Kết hợp với trợ lý giọng nói để điều khiển xe bằng giọng lệnh"
+  ],
+  "stars": 285,
+  "starsToday": 37,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}

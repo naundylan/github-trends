@@ -1,0 +1,30 @@
+{
+  "id": "ac52ca64-c3c3-4c0d-86c7-c1b4541bdd24",
+  "repo": "confident-ai/deepeval",
+  "url": "https://github.com/confident-ai/deepeval",
+  "category": "AI/LLM",
+  "summary": "DeepEval là framework đánh giá LLM mã nguồn mở trong Python để test, benchmark và giám sát hiệu suất các mô hình ngôn ngữ lớn với các metrics tùy chỉnh. Framework này giúp đánh giá chất lượng phản hồi và monitor hiệu suất trong production.",
+  "usecases": [
+    "Evaluating LLM response quality in customer support chatbots",
+    "Benchmarking model performance across different prompts and datasets",
+    "Continuous regression testing for LLM fine-tuning pipelines"
+  ],
+  "ideas": [
+    "Integrating with LangChain for automated evaluation loops",
+    "Developing domain-specific metrics for healthcare or legal LLMs",
+    "Building a real-time dashboard for LLM performance in production"
+  ],
+  "stars": 20475,
+  "starsToday": 20,
+  "language": "Python",
+  "topics": [
+    "evaluation-metrics",
+    "evaluation-framework",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llm-evaluation-metrics",
+    "python"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-25T09:49:46.187Z"
+}
