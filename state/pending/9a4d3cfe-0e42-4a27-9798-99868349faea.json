@@ -1,0 +1,44 @@
+{
+  "id": "9a4d3cfe-0e42-4a27-9798-99868349faea",
+  "repo": "future-agi/future-agi",
+  "url": "https://github.com/future-agi/future-agi",
+  "category": "AI/LLM",
+  "summary": "future-agi là nền tảng mã nguồn mở toàn diện để đánh giá, quan sát và cải thiện ứng dụng LLM và AI agent, cung cấp tracing, evals, simulations, datasets, gateway và guardrails, hỗ trợ self-host trên Apache 2.0.",
+  "usecases": [
+    "Theo dõi và đánh giá hiệu suất mô hình LLM trong môi trường production",
+    "Tự động thực hiện evals và phát hiện hắc quan (hallucination) cho các AI agent",
+    "Quản lý và tạo datasets để fine-tuning và đánh giá hệ thống RAG"
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để tự động đánh giá chất lượng LLM trên mỗi commit",
+    "Sử dụng simulations để tạo dữ liệu đánh giá thựcistice cho các kịch bản agent phức tạp",
+    "Phát triển dashboard tùy chỉnh để giám sát telemetry và guardrails cho doanh nghiệp"
+  ],
+  "stars": 5724,
+  "starsToday": 1236,
+  "language": "Python",
+  "topics": [
+    "ai-gateway",
+    "observability",
+    "simulation",
+    "ai-agents",
+    "ai-evals",
+    "evaluation-framework",
+    "llm-evaluation",
+    "llm-observability",
+    "llmops",
+    "opentelemetry",
+    "rag-evaluation",
+    "tracing",
+    "guardrails",
+    "hallucination-detection",
+    "telemetry",
+    "model-evaluation",
+    "agent-evaluation",
+    "ai-observability",
+    "evals",
+    "llm-tracing"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-25T18:18:59.330Z"
+}

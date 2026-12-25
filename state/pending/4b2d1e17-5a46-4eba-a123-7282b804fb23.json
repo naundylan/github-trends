@@ -1,0 +1,23 @@
+{
+  "id": "4b2d1e17-5a46-4eba-a123-7282b804fb23",
+  "repo": "agegr/pi-web",
+  "url": "https://github.com/agegr/pi-web",
+  "category": "Web Frontend",
+  "summary": "Pi-web cung cấp giao diện web cho pi coding agent, cho phép tương tác và quản lý các tác vụ lập trình thông qua trang web.",
+  "usecases": [
+    "Giám sát và quản lý các tác vụ tự động viết code trong quá trình phát triển phần mềm.",
+    "Cung cấp giao diện trực quan cho non-technical người dùng tương tác với agent.",
+    "Tích hợp vào pipeline CI/CD để hiển thị kết quả code tự động tạo ra."
+  ],
+  "ideas": [
+    "Tích hợp pi-web với các IDE phổ biến để hiển thị tiến trình generate code trực tiếp trong editor.",
+    "Sử dụng làm giao diện cho các agent AI trong hỗ trợ học tập lập trình cho sinh viên.",
+    "Phát triển module báo cáo tự động cho các dự án open-source dựa trên hoạt động của coding agent."
+  ],
+  "stars": 9138,
+  "starsToday": 260,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-25T18:18:59.330Z"
+}

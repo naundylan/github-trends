@@ -1,0 +1,23 @@
+{
+  "id": "59980df0-4e6a-4f57-b7c0-65dc91593ff6",
+  "repo": "apple-aiml-research/ml-sharp",
+  "url": "https://github.com/apple-aiml-research/ml-sharp",
+  "category": "Computer Vision",
+  "summary": "Ml-sharp là dự án AI thực hiện tổng hợp視角 từ camera đơn lẻ dưới 1 giây, cho phép tạo ra các góc nhìn mới nhanh chóng từ một ảnh duy nhất.",
+  "usecases": [
+    "Tạo ra các góc quay phim từ một camera duy nhất trong sản xuất video.",
+    "Phát triển trải nghiệm AR/VR với cảm biến depth thấp.",
+    "Hỗ trợ tự động tạo dữ liệu huấn luyện cho các mô hình thị giác máy tính."
+  ],
+  "ideas": [
+    "Kết hợp với mô hình tăng cường học để tự động điều chỉnh tham số view synthesis theo phong cách cụ thể.",
+    "Sử dụng trong ứng dụng điện thoại di động để tạo góc quay thực thời từ camera chính.",
+    "Phát triển plugin cho Blender/Maya để artists preview view synthesis ngay trên workspace."
+  ],
+  "stars": 9866,
+  "starsToday": 264,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/Computer-Vision.md",
+  "createdAt": "2026-12-25T18:18:59.330Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "e5c23a2b-3560-4c72-8a0a-4e9751ed86e5",
+  "repo": "Gamer92000/echo-dot-assist",
+  "url": "https://github.com/Gamer92000/echo-dot-assist",
+  "category": "Embedded/IoT",
+  "summary": "Chuyển đổi Echo Dot thành voice satellite cho Home Assistant, giữ nguyên xử lý mic và wake word của Amazon thay thế Alexa, hỗ trợ đa phòng và kết nối ESPHome/Wyoming.",
+  "usecases": [
+    "Sử dụng làm giọng nói cục bộ cho Home Assistant mà không cần phụ thuộc vào cloud.",
+    "Tích hợp âm nhạc đa phòng qua Music Assistant và Bluetooth speaker.",
+    "Phát triển hệ thống intercom hoặc announcement nội bộ cho nhà thông minh."
+  ],
+  "ideas": [
+    "Tích hợp nhận diện giọng nói đa người dùng cho các kịch tự động Home Assistant.",
+    "Xây dựng dashboard điều khiển các Echo Dot như các thiết bị input/output đồng bộ.",
+    "Kết hợp với các mô hình LLM cục bộ để tạo các voice assistant tùy chỉnh trên hardware cũ."
+  ],
+  "stars": 3644,
+  "starsToday": 293,
+  "language": "C",
+  "topics": [
+    "assist",
+    "echo-dot",
+    "esphome-api",
+    "home-assistant",
+    "music-assistant",
+    "sendspin",
+    "voice-assistant"
+  ],
+  "notePath": "notes/Embedded-IoT.md",
+  "createdAt": "2026-12-25T18:18:59.330Z"
+}

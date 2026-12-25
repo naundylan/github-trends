@@ -1,0 +1,22 @@
+{
+  "id": "16434b2f-f34e-479a-acf9-843fb0c5fd7c",
+  "repo": "meta/astryx",
+  "url": "https://github.com/meta/astryx",
+  "category": "UI/Component Library",
+  "summary": "Hệ thống thiết kế mở, hoàn toàn tùy chỉnh và sẵn sàng cho agent, cung cấp bộ các thành phần UI.",
+  "usecases": [
+    "Xây dựng giao diện ứng dụng với các thành phần có thể tùy chỉnh theo nhu cầu",
+    "Cho phép agent tự động sử dụng và cập nhật các thành phần UI",
+    "Đồng hành với nhiều framework frontend như React hoặc Vue để triển khai nhanh"
+  ],
+  "ideas": [
+    "Tạo các biến thể chủ đề (themes) mới cho hệ thống",
+    "Kết nối với các framework frontend để mở rộng và tùy chỉnh dễ dàng"
+  ],
+  "stars": 37489,
+  "starsToday": 268,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-25T18:18:59.330Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "f448c5c3-64bb-4d7c-bed9-e2bffa824f68",
+  "repo": "ccch1mneyyy/dsh-Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "category": "AI Agent/Automation",
+  "summary": "dsh-go là ứng dụng di động mã nguồn mở dùng Flutter/Dart, cho phép chạy và điều khiển AI agent (như DeepSeek, Claude, Code, Antigravity) trên thiết bị di động đồng thời hỗ trợ điều khiển từ xa máy tính.",
+  "usecases": [
+    "Chạy AI agent trực tiếp trên điện thoại mà không cần máy tính mạnh",
+    "Điều khiển máy tính từ xa thông qua giao diện di động",
+    "Tạo và tùy chỉnh coding agent để tự động hóa tác vụ lập trình"
+  ],
+  "ideas": [
+    "Kết hợp với LLM cục bộ để tạo ra AI agent hoàn toàn di động",
+    "Sử dụng làm giao diện điều khiển cho hệ thống tự động hóa gia đình hoặc văn phòng",
+    "Phát triển plugin cho IDE để truy cập và điều khiển agent thông qua mobile"
+  ],
+  "stars": 77312,
+  "starsToday": 2386,
+  "language": "Dart",
+  "topics": [
+    "ai-agent",
+    "android",
+    "android-app",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-tui",
+    "flutter",
+    "llm",
+    "dsh-plugin"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-25T18:18:59.330Z"
+}

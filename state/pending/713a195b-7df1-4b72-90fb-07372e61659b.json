@@ -1,0 +1,44 @@
+{
+  "id": "713a195b-7df1-4b72-90fb-07372e61659b",
+  "repo": "lemomo-ai/lemo-opuscar",
+  "url": "https://github.com/lemomo-ai/lemo-opuscar",
+  "category": "AI Agent/Automation",
+  "summary": "Lemomo Opuscar là một bộ công cụ tạo phong cách phim bằng code, cung cấp 99 phong cách sẵn có và khả năng tạo phong cách riêng, nơi mỗi phong cách bao gồm prompt và phim demo hoàn toàn do code tạo ra bởi Claude Opus 5.5, không sử dụng mô hình video.",
+  "usecases": [
+    "Tạo phim ngắn AI với các phong cách trực quan nhất quán chỉ bằng code.",
+    "Tích hợp vào quy trình Claude Code để tự động hóa tạo nội dung video có phong cách riêng.",
+    "Nghiên cứu và sáng tạo animation/graphic motion thông qua code thay vì các mô hình video truyền thống."
+  ],
+  "ideas": [
+    "Kết hợp với Text-to-Speech để tạo phim hoạt hình hoàn toàn bằng code có lời thoại.",
+    "Sử dụng làm foundation cho các agent AI tự tạo storyboard và render video.",
+    "Phát triển plugin cho các IDE khác để sinh phong cách film dựa trên mô tả văn bản."
+  ],
+  "stars": 33271,
+  "starsToday": 436,
+  "language": "JavaScript",
+  "topics": [
+    "ai-agents",
+    "ai-video",
+    "animation",
+    "canvas",
+    "claude",
+    "claude-code",
+    "creative-coding",
+    "ffmpeg",
+    "filmmaking",
+    "motion-graphics",
+    "prompt-library",
+    "text-to-speech",
+    "threejs",
+    "webgl",
+    "video-production",
+    "agent-skills",
+    "ai-short-film",
+    "claude-code-plugin",
+    "claude-code-skill",
+    "opus-5-5"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-25T18:18:59.330Z"
+}

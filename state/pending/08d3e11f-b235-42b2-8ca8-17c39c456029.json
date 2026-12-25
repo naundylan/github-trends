@@ -1,0 +1,35 @@
+{
+  "id": "08d3e11f-b235-42b2-8ca8-17c39c456029",
+  "repo": "pydantic/pydantic",
+  "url": "https://github.com/pydantic/pydantic",
+  "category": "Developer Tool",
+  "summary": "Pydantic là thư viện xác thực và phân dữ liệu Python sử dụng type hints, cho phép xác minh và chuyển đổi dữ liệu JSON/Schema một cách tự động và an toàn dựa trên kiểu dữ liệu được định nghĩa.",
+  "usecases": [
+    "Xác thực request và response API trong các ứng dụng web và microservices.",
+    "Parse và validate cấu hình ứng dụng từ file JSON/YAML dựa trên schema type hints.",
+    "Đảm bảo tính nhất quán dữ liệu trong các hệ thống dữ liệu lớn và ETL pipelines."
+  ],
+  "ideas": [
+    "Sử dụng cùng FastAPI để tự động sinh documentation API và validation đồng thời.",
+    "Tích hợp với SQLAlchemy ORM để chuyển đổi dữ liệu giữa API và database một cách mượt mà.",
+    "Phát triển custom validator để kiểm tra logic nghiệp vụ phức tạp trong quá trình parsing dữ liệu."
+  ],
+  "stars": 30450,
+  "starsToday": 367,
+  "language": "Python",
+  "topics": [
+    "validation",
+    "parsing",
+    "json-schema",
+    "pydantic",
+    "python",
+    "hints",
+    "python310",
+    "python311",
+    "python312",
+    "python313",
+    "python314"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-25T18:18:59.330Z"
+}
