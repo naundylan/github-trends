@@ -1,0 +1,44 @@
+{
+  "id": "3f523595-0ff3-4d69-93d6-0ff0ea2eb79d",
+  "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+  "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+  "category": "AI/LLM",
+  "summary": "Dự án tự động hóa nghiên cứu ML sử dụng Markdown duy nhất, cho phép vòng lặp review chéo, khái niệm discovery và tự động hóa experiment qua LLM agent.",
+  "usecases": [
+    "Tự động review và tổng hợp báo cáo nghiên cứu ML từ nhiều mô hình và paper",
+    "Tạo và đề xuất ý tưởng nghiên cứu ML mới dựa trên dữ liệu và kết quả experiment",
+    "Tự động hóa quá trình chạy experiment, ghi nhận kết quả và so sánh hiệu suất giữa các mô hình"
+  ],
+  "ideas": [
+    "Xây dựng hệ thống nghiên cứu ML tự động định kỳ xuất bản bài viết và cập nhật trạng thái project",
+    "Kết hợp với cơ sở dữ liệu paper để tạo mạng lưới liên tưởng và đề xuất hướng nghiên cứu mới",
+    "Phát triển agent ML độc lập hoạt động 24/7 cho cá nhân hoặc đội ngũ nghiên cứu nhỏ"
+  ],
+  "stars": 21296,
+  "starsToday": 40,
+  "language": "Python",
+  "topics": [
+    "ai-research",
+    "autonomous-agent",
+    "claude-code",
+    "codex",
+    "mcp",
+    "ml-research",
+    "paper-review",
+    "research-automation",
+    "ai-tools",
+    "claude",
+    "gpt",
+    "llm",
+    "machine-learning",
+    "openai",
+    "paper-writing",
+    "claude-code-skills",
+    "deep-learning",
+    "idea-generation",
+    "mcp-server",
+    "aris"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-25T01:06:03.943Z"
+}

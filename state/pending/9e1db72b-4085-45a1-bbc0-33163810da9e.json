@@ -1,0 +1,31 @@
+{
+  "id": "9e1db72b-4085-45a1-bbc0-33163810da9e",
+  "repo": "karakeep-app/karakeep",
+  "url": "https://github.com/karakeep-app/karakeep",
+  "category": "Productivity/Personal Tool",
+  "summary": "Ứng dụng bookmark self-hostable quản lý liên kết, ghi chú và ảnh với tagging tự động bởi AI và tìm kiếm toàn bộ nội dung.",
+  "usecases": [
+    "Quản lý tài liệu tham khảo và nguồn cảm hứng cho dự án phần mềm",
+    "Làm bộ đọc sau khi đọc với tagging thông minh và tìm kiếm nội dung",
+    "Self-hosting cho đội nhóm cần kiểm soát dữ liệu và bảo mật"
+  ],
+  "ideas": [
+    "Phát triển ứng dụng mobile native mở rộng tính năng scan và lưu trữ ảnh",
+    "Tích hợp với các nền tảng cloud (S3, Google Drive) cho backup tự động",
+    "Thêm tính năng chia sẻ danh sách bookmark công khai hoặc riêng tư"
+  ],
+  "stars": 31469,
+  "starsToday": 65,
+  "language": "TypeScript",
+  "topics": [
+    "bookmarks",
+    "bookmarks-manager",
+    "nextjs",
+    "react-native",
+    "read-it-later",
+    "bookmark-manager",
+    "self-hosted"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-25T01:06:03.942Z"
+}

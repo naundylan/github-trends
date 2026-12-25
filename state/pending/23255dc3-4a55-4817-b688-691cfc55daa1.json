@@ -1,0 +1,40 @@
+{
+  "id": "23255dc3-4a55-4817-b688-691cfc55daa1",
+  "repo": "e2e-inc/e2e",
+  "url": "https://github.com/e2e-inc/e2e",
+  "category": "Testing/QA",
+  "summary": "Trình framework thử nghiệm end-to-end mã nguồn mở cho web, mobile và desktop, hỗ trợ locator chính xác, bước test bằng ngôn ngữ tự nhiên và tạo test bằng AI.",
+  "usecases": [
+    "Tự động test giao diện web và ứng dụng di động với locator chính xác",
+    "Viết test bằng ngôn ngữ tự nhiên để giảm thời gian tạo test",
+    "Kết hợp AI để tạo và sửa test tự động theo từng commit"
+  ],
+  "ideas": [
+    "Tích hợp với CI/CD pipelines để test tự động trên mỗi pull request",
+    "Phát triển plugin mở rộng cho các framework test như Playwright hoặc Cypress",
+    "Sử dụng phân tích dữ liệu test để dự đoán vùng code có nguy cơ bug"
+  ],
+  "stars": 15371,
+  "starsToday": 43,
+  "language": "TypeScript",
+  "topics": [
+    "e2e",
+    "e2e-testing",
+    "end-to-end-testing",
+    "mobile",
+    "mobile-testing",
+    "playwright",
+    "web",
+    "ai-testing",
+    "automation-testing",
+    "qa",
+    "test-automation",
+    "testing",
+    "testing-framework",
+    "testing-tools",
+    "ui-testing",
+    "agentic-testing"
+  ],
+  "notePath": "notes/Testing-QA.md",
+  "createdAt": "2026-12-25T01:06:03.942Z"
+}

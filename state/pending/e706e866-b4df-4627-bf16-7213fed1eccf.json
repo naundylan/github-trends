@@ -1,0 +1,28 @@
+{
+  "id": "e706e866-b4df-4627-bf16-7213fed1eccf",
+  "repo": "opengeos/RustGIS",
+  "url": "https://github.com/opengeos/RustGIS",
+  "category": "Other",
+  "summary": "RustGIS là thư viện GIS miễn phí, mã nguồn mở, viết hoàn toàn bằng Rust, tập trung vào tốc độ và tính năng geospatial.",
+  "usecases": [
+    "Xây dựng ứng dụng GIS bằng Rust.",
+    "Phân tích dữ liệu remote sensing.",
+    "Tạo công cụ geospatial chạy nhanh."
+  ],
+  "ideas": [
+    "Kết hợp với database spatial.",
+    "Phát triển plugin cho RustGIS."
+  ],
+  "stars": 3639,
+  "starsToday": 67,
+  "language": "Rust",
+  "topics": [
+    "geospatial",
+    "gis",
+    "remote-sensing",
+    "rust",
+    "rust-lang"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-25T01:06:03.942Z"
+}

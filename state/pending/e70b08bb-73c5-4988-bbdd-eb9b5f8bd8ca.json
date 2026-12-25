@@ -1,0 +1,43 @@
+{
+  "id": "e70b08bb-73c5-4988-bbdd-eb9b5f8bd8ca",
+  "repo": "onlook-dev/onlook",
+  "url": "https://github.com/onlook-dev/onlook",
+  "category": "Developer Tool",
+  "summary": "Công cụ thiết kế AI đầu tiên cho nhà phát triển, cho phép xây dựng và sửa đổi code trực quan với AI.",
+  "usecases": [
+    "Thiết kế giao diện trực quan và tự động sinh code React/TypeScript",
+    "Sửa đổi ứng dụng hiện tại bằng lệnh ngôn ngữ tự nhiên",
+    "Tích hợp với luồng làm việc Figma, Cursor và IDE để thiết kế-to-code"
+  ],
+  "ideas": [
+    "Tạo plugin VS Code đồng bộ thư viện thiết kế với code nguồn",
+    "Phát triển tính năng cộng tác thiết kế thời gian thực cho nhiều người dùng",
+    "Kết hợp mô hình AI chuyên dụng để tự động tạo design system"
+  ],
+  "stars": 28648,
+  "starsToday": 66,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "typescript",
+    "design",
+    "frontend",
+    "ui",
+    "figma",
+    "cursor",
+    "ide",
+    "design-to-code",
+    "vibe-coding",
+    "ai",
+    "vibecoding",
+    "claude-code",
+    "codex",
+    "design-system",
+    "design-tool",
+    "visual-engineering",
+    "astryx",
+    "styled-components"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-25T01:06:03.942Z"
+}

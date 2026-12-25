@@ -1,0 +1,30 @@
+{
+  "id": "71148165-7f69-46b4-8f7d-59cadbc67916",
+  "repo": "addyosmani/agent-skills",
+  "url": "https://github.com/addyosmani/agent-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Agent-skills cung cấp kỹ năng kỹ thuật production-grade cho AI coding agents, giúp các agent có khả năng lập trình nâng cao và tự động hóa tác vụ phức tạp.",
+  "usecases": [
+    "Cung cấp kỹ năng lập trình có cấu trúc cho AI coding agents trong môi trường sản xuất.",
+    "Tăng khả năng tự động hóa sửa lỗi và viết code cho các agent AI.",
+    "Kết hợp với các framework agent để mở rộng khả năng xử lý tác vụ phức tạp."
+  ],
+  "ideas": [
+    "Phát triển plugin cho VS Code sử dụng các skills này để hỗ trợ lập trình viên trực tiếp.",
+    "Kết hợp với RAG (Retrieval-Augmented Generation) để skills có context về codebase cụ thể.",
+    "Tạo marketplace skills cho phép cộng đồng đóng góp và bán kỹ năng cho AI agents."
+  ],
+  "stars": 126627,
+  "starsToday": 179,
+  "language": "JavaScript",
+  "topics": [
+    "agent-skills",
+    "antigravity",
+    "claude-code",
+    "cursor",
+    "skills",
+    "codex"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-25T01:06:03.942Z"
+}

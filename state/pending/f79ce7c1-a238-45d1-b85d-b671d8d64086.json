@@ -1,0 +1,27 @@
+{
+  "id": "f79ce7c1-a238-45d1-b85d-b671d8d64086",
+  "repo": "pydantic/monty",
+  "url": "https://github.com/pydantic/monty",
+  "category": "Security/Pentest",
+  "summary": "monty là sandbox bảo mật cho Python được viết bằng Rust, dùng để chạy code do AI viết.",
+  "usecases": [
+    "Chạy thử nghiệm code Python an toàn trong môi trường sandbox không phép tác động host.",
+    "Kiểm tra và phân tích code do AI sinh ra trước khi áp dụng.",
+    "Công cụ ngăn code Python tác động hệ thống khi thực thi."
+  ],
+  "ideas": [
+    "Tích hợp với LLM để sandbox code sinh ra.",
+    "Thêm giao diện quản lý sandbox cho developer."
+  ],
+  "stars": 9859,
+  "starsToday": 118,
+  "language": "Rust",
+  "topics": [
+    "python",
+    "rust",
+    "sandbox",
+    "sandboxing"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-25T01:06:03.942Z"
+}

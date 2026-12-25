@@ -1,0 +1,28 @@
+{
+  "id": "05ad24db-4d64-4ec6-9e6b-fe3b188b0b6c",
+  "repo": "dmtrKovalenko/fframes",
+  "url": "https://github.com/dmtrKovalenko/fframes",
+  "category": "Developer Tool",
+  "summary": "Fframes là một framework viết bằng Rust cho phép render video theo chương trình với tốc độ cao, phù hợp cho motion graphics và ứng dụng AI-driven.",
+  "usecases": [
+    "Tạo video động tự động cho báo cáo dữ liệu hoặc dashboard.",
+    "Render animation và motion graphics trong các ứng dụng AI agent.",
+    "Sinh clip video cho nền tảng giáo dục hoặc marketing bằng code."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để sinh video từ prompt văn bản.",
+    "Sử dụng làm engine render cho các AI agent điều khiển giao diện đồ họa.",
+    "Xây dựng service render video trên serverless để tạo nội dung tự động."
+  ],
+  "stars": 7734,
+  "starsToday": 153,
+  "language": "Rust",
+  "topics": [
+    "agentic-ai",
+    "motion-graphics",
+    "remotion",
+    "video"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-25T01:06:03.942Z"
+}
