@@ -1,0 +1,23 @@
+{
+  "id": "7bb2ec1a-9e65-465c-ac64-69d40b286451",
+  "repo": "black-ant/Ant-Browser",
+  "url": "https://github.com/black-ant/Ant-Browser",
+  "category": "Security/Pentest",
+  "summary": "một trình duyệt dựa trên Go được thiết kế cho chống fingerprint, hỗ trợ đa tài khoản và bảo mật cao cho môi trường chạy đồng thời nhiều phiên bản trình duyệt",
+  "usecases": [
+    "quản lý nhiều tài khoản mạng xã hội/cửa hàng e-commerce cùng một lúc mà không bị liên kết",
+    "scraping web và thu thập dữ liệu cần che giấu identity trình duyệt",
+    "phát triển/testing ứng dụng cần 격离 môi trường chạy trình duyệt an toàn"
+  ],
+  "ideas": [
+    "kết hợp với VPN/dịch vụ proxy để tạo mạng lưới proxy riêng cho từng tab",
+    "phát triển plugin mở rộng cho phép tự động xoay đổi fingerprint dựa trên hành vi",
+    "sử dụng làm nền tảng cho công cụ test UI trên nhiều môi trường khác nhau"
+  ],
+  "stars": 2510,
+  "starsToday": 65,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}

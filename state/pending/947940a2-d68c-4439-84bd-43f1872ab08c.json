@@ -1,0 +1,32 @@
+{
+  "id": "947940a2-d68c-4439-84bd-43f1872ab08c",
+  "repo": "zerodha/kite-cli",
+  "url": "https://github.com/zerodha/kite-cli",
+  "category": "CLI Tool",
+  "summary": "Kite CLI là công cụ dòng lệnh (CLI) và giao diện terminal (TUI) chính thức cho Zerodha Kite, cho phép quản lý giao dịch và dữ liệu tài chính trực tiếp từ terminal bằng Rust.",
+  "usecases": [
+    "Thực hiện giao dịch cổ phiếu trực tiếp từ terminal mà không cần giao diện web.",
+    "Theo dõi giá cổ phiếu và portfolio thời gian thực thông qua các lệnh lệnh.",
+    "Tự động hóa các tác vụ giao dịch và báo cáo tài chính bằng script Rust."
+  ],
+  "ideas": [
+    "Kết hợp với các báo cáo thị trường tự động để tạo signals giao dịch.",
+    "Phát triển plugin cho các terminal khác (wezterm, kitty) hiển thị dữ liệu Kite.",
+    "Tích hợp với các nền tảng tin tức tài chính để cảnh báo tự động."
+  ],
+  "stars": 220,
+  "starsToday": 52,
+  "language": "Rust",
+  "topics": [
+    "cli",
+    "kite-connect",
+    "ratatui",
+    "rust",
+    "terminal",
+    "tui",
+    "zerodha",
+    "zerodha-kite"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}

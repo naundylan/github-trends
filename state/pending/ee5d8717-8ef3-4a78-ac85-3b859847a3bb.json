@@ -1,0 +1,23 @@
+{
+  "id": "ee5d8717-8ef3-4a78-ac85-3b859847a3bb",
+  "repo": "zalify/offdesk",
+  "url": "https://github.com/zalify/offdesk",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ thống self-hosted chạy đội ngũ AI Agent trên máy tính cá nhân, tích hợp Claude Code, Codex và Antigravity để tự động hóa tác vụ phát triển phần mềm.",
+  "usecases": [
+    "Tự động hóa quy trình code, test và review trong team phát triển phần mềm.",
+    "Triển khai các AI Agent riêng tư cho doanh nghiệp với dữ liệu nội bộ an toàn.",
+    "Tạo ra nhân viên ảo giúp quản lý dự án và phân bổ tác vụ tự động."
+  ],
+  "ideas": [
+    "Kết hợp với hệ thống quản lý dự án (như Jira/Trello) để agents tự động assign và theo dõi tiến độ.",
+    "Phát triển giao diện voice tương tác để agents hoạt động như trợ lý cá nhân self-hosted.",
+    "Sử dụng làm nền tảng cho các khuôn mẫu AI workforce trong các doanh nghiệp nhỏ và vừa."
+  ],
+  "stars": 266,
+  "starsToday": 71,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}

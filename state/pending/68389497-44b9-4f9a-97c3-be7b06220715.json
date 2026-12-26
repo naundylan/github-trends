@@ -1,0 +1,30 @@
+{
+  "id": "68389497-44b9-4f9a-97c3-be7b06220715",
+  "repo": "alibaba/open-code-review",
+  "url": "https://github.com/alibaba/open-code-review",
+  "category": "Developer Tool",
+  "summary": "Công cụ review code nhanh, an toàn và có khả năng mở rộng tại quy mô Alibaba, kết hợp pipeline xác định với Agent LLM để bình luận chi tiết tại từng dòng và kiểm tra lỗ hổng bảo mật.",
+  "usecases": [
+    "Tự động review code trong CI/CD pipeline để phát hiện sớm lỗ hổng bảo mật.",
+    "Cung cấp bình luận chi tiết và chuẩn hóa code cho nhiều ngôn ngữ lập trình.",
+    "Giúp duy trì quy tắc coding nhất quán trên các repository lớn trong doanh nghiệp."
+  ],
+  "ideas": [
+    "Tích hợp với Slack/Teams để thông báo review code real-time.",
+    "Tự động sửa lỗi phổ biến dựa trên ruleset đã định nghĩa.",
+    "Mở nguồn để cộng đồng xây dựng ruleset cho ngôn ngữ lập trình chuyên biệt."
+  ],
+  "stars": 61269,
+  "starsToday": 469,
+  "language": "Go",
+  "topics": [
+    "agent",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context",
+    "agent-skills"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}

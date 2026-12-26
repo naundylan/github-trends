@@ -1,0 +1,30 @@
+{
+  "id": "1d3f3f7c-0440-40ca-b9ab-df76c2692414",
+  "repo": "clauderic/dnd-kit",
+  "url": "https://github.com/clauderic/dnd-kit",
+  "category": "UI/Component Library",
+  "summary": "thư viện TypeScript hiện đại giúp xây dựng các giao diện kéo-thả (drag-and-drop) linh hoạt và hiệu quả cho ứng dụng React",
+  "usecases": [
+    "xây dựng trình tự hình (kanban board) quản lý tác vụ",
+    "tạo bộ sưu tập đồ họa hoặc sản phẩm có thể di chuyển tùy ý",
+    "phần mềm thiết kế trực quan cho phép người dùng sắp xếp giao diện tùy chỉnh"
+  ],
+  "ideas": [
+    "kết hợp với Zustand/Redux Toolkit để quản lý trạng thái di chuyển items giữa các cột khác nhau",
+    "thêm hỗ trợ touch cho thiết bị di động để tạo trải nghiệm kéo-thả trên tablet",
+    "phát triển một công cụ trực quan dựng flowchart cho phép kéo thả các node kết nối"
+  ],
+  "stars": 18092,
+  "starsToday": 55,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "draggable",
+    "droppable",
+    "sortable",
+    "drag-and-drop",
+    "drag"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}

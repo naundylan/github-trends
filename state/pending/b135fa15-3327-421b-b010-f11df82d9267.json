@@ -1,0 +1,43 @@
+{
+  "id": "b135fa15-3327-421b-b010-f11df82d9267",
+  "repo": "TanStack/table",
+  "url": "https://github.com/TanStack/table",
+  "category": "UI/Component Library",
+  "summary": "TanStack Table là thư viện headless UI cho TypeScript/JavaScript, cho phép xây dựng các bảng dữ liệu mạnh mẽ, tương tác với sắp xếp, lọc, phân trang cho React, Vue, Solid và Svelte.",
+  "usecases": [
+    "Xây dựng bảng điều khiển admin quản lý người dùng với các tính năng sắp xếp và lọc phức tạp.",
+    "Hiển thị dữ liệu lớn trong ứng dụng doanh nghiệp với hiệu suất cao và trạng thái server-side.",
+    "Tích hợp vào các ứng dụng dashboard để trực quan hóa dữ liệu thống kê theo thời gian."
+  ],
+  "ideas": [
+    "Kết hợp với các thư viện visualisation (Chart.js, D3) để tạo bảng tương tác kèm biểu đồ.",
+    "Phát triển adapter cho các framework mới nổi như Qwik hoặc SolidStart.",
+    "Tạo mẫu (starter kit) kết hợp TanStack Table với Zustand/Redux Toolkit cho state management toàn cục."
+  ],
+  "stars": 28868,
+  "starsToday": 51,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "table",
+    "datagrid",
+    "datatable",
+    "grid",
+    "datagrids",
+    "hooks",
+    "sorting",
+    "filtering",
+    "grouping",
+    "pagination",
+    "reactjs",
+    "solid",
+    "solidjs",
+    "svelte",
+    "typescript",
+    "vue",
+    "javascript",
+    "sveltejs"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}

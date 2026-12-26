@@ -1,0 +1,44 @@
+{
+  "id": "a609911f-1708-4b72-b54c-a7e884177e96",
+  "repo": "mlflow/mlflow",
+  "url": "https://github.com/mlflow/mlflow",
+  "category": "AI/LLM",
+  "summary": "Nền tảng mã nguồn mở cho kỹ thuật AI, cung cấp khả năng debug, đánh giá, theo dõi và tối ưu hóa ứng dụng AI sản xuất, quản lý chi phí và truy cập mô hình.",
+  "usecases": [
+    "Quản lý vòng đời hoàn chỉnh của mô hình Machine Learning từ training đến deployment trong môi trường doanh nghiệp.",
+    "Theo dõi và đánh giá hiệu suất các Large Language Model (LLM) trong ứng dụng sản xuất thực tế.",
+    "Tích hợp pipeline ML với CI/CD để tự động logging, evaluation và tái training model."
+  ],
+  "ideas": [
+    "Sử dụng MLflow làm trung tâm điều khiển cho các hệ thống RAG, quản lý prompt và kết quả retrieval.",
+    "Tích hợp với các AI Agent để tự động logging quá trình làm việc và đánh giá kết quả liên tục.",
+    "Triển khai một AI Gateway nội bộ cho công ty, hỗ trợ nhiều model khác nhau qua cùng một interface."
+  ],
+  "stars": 30307,
+  "starsToday": 69,
+  "language": "Python",
+  "topics": [
+    "machine-learning",
+    "ai",
+    "mlflow",
+    "apache-spark",
+    "model-management",
+    "agentops",
+    "agents",
+    "evaluation",
+    "langchain",
+    "llm-evaluation",
+    "llmops",
+    "observability",
+    "open-source",
+    "openai",
+    "prompt-engineering",
+    "ai-governance",
+    "mlops",
+    "llm-observability",
+    "self-hosted",
+    "tracing"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}

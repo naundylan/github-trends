@@ -1,0 +1,43 @@
+{
+  "id": "48f65fd0-bdab-421f-87b4-76058d252f1e",
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "category": "UI/Component Library",
+  "summary": "Kỹ năng AI cung cấp thông minh thiết kế để xây dựng UI/UX chuyên nghiệp trên nhiều nền tảng, hỗ trợ tạo giao diện và mã nguồn tự động.",
+  "usecases": [
+    "Tự động tạo giao diện UI/UX từ yêu cầu văn bản.",
+    "Hỗ trợ thiết kế responsive cho web và mobile đồng thời.",
+    "Tích hợp với các công cụ AI như Claude, Cursor, Windsurf để tăng năng suất thiết kế."
+  ],
+  "ideas": [
+    "Kết hợp với Figma API để tự động sinh component library từ thiết kế AI.",
+    "Tạo sẵn landing page và portfolio cá nhân dựa trên phong cách UI/UX.",
+    "Phát triển plugin cho VS Code để suggestions UI trực tiếp trong code."
+  ],
+  "stars": 171765,
+  "starsToday": 1962,
+  "language": "Python",
+  "topics": [
+    "ai-skills",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "command-line",
+    "copilot",
+    "cursor-ai",
+    "html5",
+    "kiro",
+    "landing-page",
+    "mobile-ui",
+    "react",
+    "tailwindcss",
+    "ui-design",
+    "uikit",
+    "windsurf-ai",
+    "codex",
+    "qoder",
+    "trae"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}

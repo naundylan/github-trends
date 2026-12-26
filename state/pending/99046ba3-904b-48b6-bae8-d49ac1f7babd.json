@@ -1,0 +1,23 @@
+{
+  "id": "99046ba3-904b-48b6-bae8-d49ac1f7babd",
+  "repo": "googlecolab/google-colab-cli",
+  "url": "https://github.com/googlecolab/google-colab-cli",
+  "category": "CLI Tool",
+  "summary": "CLI công cụ cho phép tương tác và quản lý các runtime Google Colab trực tiếp từ terminal, giúp tự động hóa quy trình chạy notebook và quản lý tài nguyên.",
+  "usecases": [
+    "Tự động hóa việc nộp tác vụ training đến Colab runtimes từ pipelines CI/CD.",
+    "Chuyển nhanh giữa các loại và phiên bản runtime Colab mà không cần rời terminal.",
+    "Xử lý hàng loạt và quản lý nhiều notebook Colab cho theo dõi thử nghiệm."
+  ],
+  "ideas": [
+    "Kết hợp với các extension VS Code để tạo luồng làm việc mượt mà giữa local và Colab.",
+    "Tự động triển khai prompts do AI sinh ra lên Colab thông qua CLI.",
+    "Xây dựng dashboard theo dõi trạng thái và sử dụng tài nguyên runtime Colab qua terminal."
+  ],
+  "stars": 5133,
+  "starsToday": 91,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-26T00:51:28.017Z"
+}
