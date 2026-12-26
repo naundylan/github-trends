@@ -1,0 +1,44 @@
+{
+  "id": "4c383f2f-bf30-4e81-ba4c-59c239324ecf",
+  "repo": "margbug01/OpenBar",
+  "url": "https://github.com/margbug01/OpenBar",
+  "category": "Desktop App",
+  "summary": "OpenBar là ứng dụng giao dịch mã nguồn mở native cho Windows và macOS, cho phép theo dõi crypto, CME futures, forex và stocks với Pine Script v5/v6, không cần Electron, login hay API key.",
+  "usecases": [
+    "Theo dõi và phân tích thời gian thực các cặp crypto/forex/stock trên desktop không cần kết nối API.",
+    "Phân tích kỹ thuật bằng Pine Script v5/v6 với 41 layout sẵn có và bar replay.",
+    "Cảnh báo giá và tái生成 các mẫu candlestick để test chiến lược giao dịch."
+  ],
+  "ideas": [
+    "Tích hợp với các mô hình AI để dự báo xu hướng dựa trên dữ liệu lịch sử trực tiếp trong ứng dụng.",
+    "Phát triển plugin xuất dữ liệu sang Excel hoặc các bảng điều khiển BI để phân tích sâu hơn.",
+    "Tạo phiên bản mobile đồng bộ hóa chart và alerts qua cloud cá nhân."
+  ],
+  "stars": 922,
+  "starsToday": 80,
+  "language": "Go",
+  "topics": [
+    "binance",
+    "candlestick-chart",
+    "golang",
+    "mygo",
+    "technical-analysis",
+    "windows",
+    "macos",
+    "bar-replay",
+    "crypto-charts",
+    "desktop-app",
+    "forex",
+    "futures",
+    "market-charts",
+    "open-source",
+    "pine-script",
+    "price-alerts",
+    "stock-charts",
+    "trading-app",
+    "tradingview",
+    "tradingview-alternative"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "649904a3-37a7-4546-84f4-4512940c27e8",
+  "repo": "sergebulaev/linkedin-skills",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "category": "AI Agent/Automation",
+  "summary": "Công cụ terminal dùng Claude và Codex để tự động tạo bài đăng LinkedIn, bình luận và phân tích feed để xây dựng cá nhân thương hiệu.",
+  "usecases": [
+    "Tự động tạo bài đăng LinkedIn nghe tự nhiên cho cá nhân và doanh nghiệp",
+    "Tạo bình luận tương tác để tăng visibility và tương tác trên feed",
+    "Xây dựng lịch trình xuất bản định kỳ dựa trên xu hướng nội dung"
+  ],
+  "ideas": [
+    "Tích hợp với API CRM để tùy chỉnh nội dung dựa trên segment khách hàng",
+    "Phát triển đa nền tảng tự động đăng trên LinkedIn, Twitter và Blog đồng thời",
+    "Thêm chế độ phân tích cảm xúc để tối ưu hóa phong cách viết theo đối tượng khán giả"
+  ],
+  "stars": 6864,
+  "starsToday": 33,
+  "language": "Python",
+  "topics": [
+    "ai-agents",
+    "ai-content",
+    "ai-marketing",
+    "anthropic",
+    "awesome-claude",
+    "claude-code",
+    "claude-skills",
+    "content-creation",
+    "linkedin",
+    "linkedin-automation",
+    "llm-tools",
+    "personal-branding",
+    "prompt-engineering",
+    "social-media-automation",
+    "agent-skills",
+    "skill-md",
+    "agent-skill",
+    "openclaw-skill",
+    "content-engineering",
+    "linkedin-engineering"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

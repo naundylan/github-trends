@@ -1,0 +1,30 @@
+{
+  "id": "39534f79-a6f4-4a66-8357-fc1791761e3c",
+  "repo": "uutils/coreutils",
+  "url": "https://github.com/uutils/coreutils",
+  "category": "CLI Tool",
+  "summary": "uutils/coreutils là một phiên bản ghi đè GNU coreutils bằng Rust, cung cấp các lệnh hệ thống cơ bản (ls, cp, mv, cat,...) chạy trên nhiều nền tảng và đảm bảo tương thích cao với lệnh gốc.",
+  "usecases": [
+    "Thay thế GNU coreutils trên macOS hoặc hệ thống không có GNU để cải thiện hiệu năng và an toàn memory.",
+    "Sử dụng trong các container hoặc môi trường minimalist nơi cần các lệnh cơ bản nhẹ và cross-platform.",
+    "Phát triển script shell hoặc automation phụ thuộc vào các lệnh coreutils nhưng chạy trên Windows qua WSL hoặc Git Bash."
+  ],
+  "ideas": [
+    "Tích hợp vào các distro Linux nhẹ hoặc hệ điều hành tùy chỉnh để thay thế các utility cũ.",
+    "Tạo bản dựng riêng (fork) thêm các lệnh tùy chỉnh cho nhu cầu bảo mật hoặc theo dõi hệ thống.",
+    "Kết hợp với các tool Rust khác để xây dựng một shell thay thế hoặc môi trường CLI tùy chỉnh."
+  ],
+  "stars": 24557,
+  "starsToday": 9,
+  "language": "Rust",
+  "topics": [
+    "rust",
+    "coreutils",
+    "gnu-coreutils",
+    "busybox",
+    "cross-platform",
+    "command-line-tool"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

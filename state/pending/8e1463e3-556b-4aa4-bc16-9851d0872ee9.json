@@ -1,0 +1,44 @@
+{
+  "id": "8e1463e3-556b-4aa4-bc16-9851d0872ee9",
+  "repo": "SenseiIssei/Caruspex",
+  "url": "https://github.com/SenseiIssei/Caruspex",
+  "category": "Desktop App",
+  "summary": "Phần mềm mã nguồn mở chẩn đoán xe hơi hỗ trợ OBD-II, UDS, BMW ENET, DoIP, KKL và SocketCAN trên Windows, Linux, macOS và Android.",
+  "usecases": [
+    "Kỹ thuật viên chẩn đoán và xóa mã lỗi động cơ xe cá nhân",
+    "Giám sát sức khỏe pin và hiệu suất cho xe điện",
+    "Hỗ trợ nghiên cứu và phát triển phần mềm điều khiển xe qua giao tiếp CAN bus"
+  ],
+  "ideas": [
+    "Phần mềm di động kết hợp AI để dự đoán sự cố bảo trì dựa trên dữ liệu lịch sử",
+    "Kết nối với đám mây để theo dõi xa xa sức khỏe bộ điều khiển xe",
+    "Giao diện AR hiển thị dữ liệu chẩn đoán trực tiếp lên bề mặt cơ khí xe"
+  ],
+  "stars": 393,
+  "starsToday": 43,
+  "language": "Rust",
+  "topics": [
+    "automotive",
+    "elm327",
+    "k-line",
+    "kwp1281",
+    "kwp2000",
+    "obd-ii",
+    "obd2",
+    "vehicle-diagnostics",
+    "bmw",
+    "can-bus",
+    "car-diagnostics",
+    "doip",
+    "electric-vehicles",
+    "j2534",
+    "socketcan",
+    "tesla",
+    "uds",
+    "rust",
+    "tauri",
+    "android"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "9375089d-cd6d-40e0-a2e2-740903e1e65a",
+  "repo": "gohugoio/hugo",
+  "url": "https://github.com/gohugoio/hugo",
+  "category": "Documentation/Learning Resource",
+  "summary": "Hugo là static site generator nhanh nhất, được dùng để xây dựng blog, trang tài liệu và website tĩnh với tốc độ và tính tùy biến cao.",
+  "usecases": [
+    "Tạo blog cá nhân hoặc công ty với tốc độ load trang cực nhanh.",
+    "Xây dựng hệ thống tài liệu kỹ thuật (developer docs) được tự động build và deploy.",
+    "Triển khai website tĩnh cho các dự án mở nguồn với CMS nhẹ nhàng."
+  ],
+  "ideas": [
+    "Tích hợp headless CMS (như Contentful) để quản lý nội dung động qua Hugo.",
+    "Tự động hóa pipeline CI/CD để deploy website lên Cloudflare Pages mỗi khi push code.",
+    "Sử dụng Hugo với GraphQL để tạo trang tìm kiếm nội dung động cho các bài viết lớn."
+  ],
+  "stars": 91055,
+  "starsToday": 14,
+  "language": "Go",
+  "topics": [
+    "go",
+    "hugo",
+    "static-site-generator",
+    "blog-engine",
+    "cms",
+    "content-management-system",
+    "documentation-tool"
+  ],
+  "notePath": "notes/Documentation-Learning-Resource.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

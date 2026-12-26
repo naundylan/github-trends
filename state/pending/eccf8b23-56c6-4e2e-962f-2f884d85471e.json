@@ -1,0 +1,34 @@
+{
+  "id": "eccf8b23-56c6-4e2e-962f-2f884d85471e",
+  "repo": "miniflux/v2",
+  "url": "https://github.com/miniflux/v2",
+  "category": "Productivity/Personal Tool",
+  "summary": "Miniflux là một đọc bản tin nhẹ và có ý kiến riêng, hỗ trợ RSS, Atom và JSON Feed, được viết bằng Go và sử dụng PostgreSQL để lưu trữ, phù hợp cho cá nhân hoặc nhóm theo dõi nội dung từ các nguồn web.",
+  "usecases": [
+    "Theo dõi bài viết blog và tin tức từ nhiều nguồn RSS/Atom vào một nơi.",
+    "Đồng bộ đọc bản tin giữa nhiều thiết bị cho cá nhân hoặc team.",
+    "Tích hợp với Let's Encrypt để tự động HTTPS cho instance cá nhân."
+  ],
+  "ideas": [
+    "Kết hợp với tự động hóa (như IFTTT hoặc n8n) để gửi các bài viết mới vào Slack/Discord.",
+    "Phát triển plugin để lưu các bài đọc vào Notion hoặc Obsidian để quản lý kiến thức.",
+    "Triển khai phiên bản mobile PWA hoặc ứng dụng native để đọc offline trên di động."
+  ],
+  "stars": 10079,
+  "starsToday": 10,
+  "language": "Go",
+  "topics": [
+    "feed",
+    "rss",
+    "atom",
+    "jsonfeed",
+    "rdf",
+    "opml",
+    "go",
+    "golang",
+    "postgresql",
+    "letsencrypt"
+  ],
+  "notePath": "notes/Productivity-Personal-Tool.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

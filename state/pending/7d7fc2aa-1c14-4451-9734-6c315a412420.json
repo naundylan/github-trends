@@ -1,0 +1,35 @@
+{
+  "id": "7d7fc2aa-1c14-4451-9734-6c315a412420",
+  "repo": "wailsapp/wails",
+  "url": "https://github.com/wailsapp/wails",
+  "category": "Desktop App",
+  "summary": "Wails là framework cho phép xây dựng ứng dụngdesktop native bằng Go kết hợp frontend Vue/React/Svelte, cung cấp hiệu suất cao và giao diện hiện đại.",
+  "usecases": [
+    "Phát triển các công cụ quản lý nội bộ (internal tools) cho doanh nghiệp với giao diện hiện đại",
+    "Sinh ứng dụngdesktop cross-platform (Windows, macOS, Linux) như client VPN, media player, dashboard",
+    "Tạo các ứng dụng cá nhân cần tốc độ thực thi cao nhưng vẫn có giao đồ họa phức tạp"
+  ],
+  "ideas": [
+    "Kết hợp Wails với các AI SDK chạy trên edge device để tạo ứng dụngdesktop có tính năng AI tích hợp",
+    "Phát triển template starter cho các ứng dụng SaaSdesktop với hệ thống authentication và plugin",
+    "Sử dụng Wails build các công cụ developer như linter, formatter hoặc monitoring dashboard"
+  ],
+  "stars": 37443,
+  "starsToday": 18,
+  "language": "Go",
+  "topics": [
+    "go",
+    "golang",
+    "vuejs",
+    "desktop-application",
+    "macos",
+    "windows",
+    "linux",
+    "angular",
+    "react",
+    "svelte",
+    "javascript"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

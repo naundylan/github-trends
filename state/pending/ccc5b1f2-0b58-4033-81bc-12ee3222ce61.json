@@ -1,0 +1,23 @@
+{
+  "id": "ccc5b1f2-0b58-4033-81bc-12ee3222ce61",
+  "repo": "nv-tlabs/kimodo",
+  "url": "https://github.com/nv-tlabs/kimodo",
+  "category": "AI/LLM",
+  "summary": "Kimodo là mô hình diffusion động học kinematic sinh motion chất lượng cao cho con người và humanoid, nổi bật khả năng tạo chuyển động mượt mà và thựcistice.",
+  "usecases": [
+    "Sinh động tự động cho trò chơi video và phim hoạt hình",
+    "Phát triển ứng dụng AR/VR và virtual try-on dựa trên chuyển động thể thể",
+    "Nghiên cứu motion generation cho robotics hoặc y tế phục lý"
+  ],
+  "ideas": [
+    "Kết hợp với LLM để thực hiện text-to-motion, cho phép tạo motion từ lệnh văn bản",
+    "Phát triển plugin cho Blender/Unity tích hợp Kimodo để nhập motion sinh học dễ dàng",
+    "Áp dụng trong hướng dẫn tập luyện fitness real-time thông qua motion capture"
+  ],
+  "stars": 4828,
+  "starsToday": 28,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

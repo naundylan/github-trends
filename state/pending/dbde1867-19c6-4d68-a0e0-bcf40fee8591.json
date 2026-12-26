@@ -1,0 +1,23 @@
+{
+  "id": "dbde1867-19c6-4d68-a0e0-bcf40fee8591",
+  "repo": "thisnick/agent-wechat",
+  "url": "https://github.com/thisnick/agent-wechat",
+  "category": "AI Agent/Automation",
+  "summary": "OpenClaw là ứng dụng khách WeChat mã nguồn mở cho desktop, CLI và AI agents, cho phép tương tác và tự động hóa WeChat mà không cần client chính thức.",
+  "usecases": [
+    "AI agents tự động hóa tin nhắn, gửi file và quản lý liên hệ trên WeChat cho bot hoặc hỗ trợ khách hàng.",
+    "CLI để quản lý tin nhắn và dữ liệu WeChat trong môi trường terminal cho developer.",
+    "Tích hợp API tùy chỉnh để xây dựng ứng dụng nội bộ liên quan đến giao tiếp WeChat."
+  ],
+  "ideas": [
+    "Tích hợp với các mô hình LLM để tự động trả lời tin nhắn dựa trên ngữ cảnh.",
+    "Phát triển plugin cho phép bot WeChat tương tác với cơ sở dữ liệu hoặc dịch vụ bên ngoài thời gian thực.",
+    "Tạo giao diện đồ họa nhẹ cho CLI client để dễ dàng theo dõi lịch sử trò chuyện."
+  ],
+  "stars": 788,
+  "starsToday": 44,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}

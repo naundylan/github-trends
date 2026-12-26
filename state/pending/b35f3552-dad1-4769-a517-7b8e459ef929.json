@@ -1,0 +1,36 @@
+{
+  "id": "b35f3552-dad1-4769-a517-7b8e459ef929",
+  "repo": "BabylonJS/Babylon.js",
+  "url": "https://github.com/BabylonJS/Babylon.js",
+  "category": "Game Engine",
+  "summary": "Babylon.js là một engine 3D và framework rendering mạnh mẽ, cho phép tạo trò chơi và ứng dụng tương tác trực tiếp trên web sử dụng WebGL, WebGPU và TypeScript.",
+  "usecases": [
+    "Phát triển game 3D chạy trên trình duyệt không cần plugin.",
+    "Xây dựng ứng dụng trực quan hóa dữ liệu 3D và trải nghiệm VR/AR trên web.",
+    "Tạo giao diện tương tác cao cho các trang web thương mại hoặc giáo dục."
+  ],
+  "ideas": [
+    "Kết hợp với AI để tạo tự động các cảnh 3D hoặc vật lý dựa trên mô tả văn bản.",
+    "Phát triển plugin cho Figma/Sketch để xuất trực tiếp sang Babylon.js.",
+    "Sử dụng WebGPU để tối ưu hiệu suất trên các thiết bị di động mới."
+  ],
+  "stars": 26812,
+  "starsToday": 16,
+  "language": "TypeScript",
+  "topics": [
+    "webgl",
+    "webgl2",
+    "3d",
+    "game-development",
+    "webvr",
+    "babylon",
+    "webaudio",
+    "typescript",
+    "webxr",
+    "webgpu",
+    "game-engine",
+    "game-engine-3d"
+  ],
+  "notePath": "notes/Game-Engine.md",
+  "createdAt": "2026-12-26T09:25:04.670Z"
+}
