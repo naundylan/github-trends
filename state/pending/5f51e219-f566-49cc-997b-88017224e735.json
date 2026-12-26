@@ -1,0 +1,23 @@
+{
+  "id": "5f51e219-f566-49cc-997b-88017224e735",
+  "repo": "googlecolab/colab-mcp",
+  "url": "https://github.com/googlecolab/colab-mcp",
+  "category": "AI/LLM",
+  "summary": "MCP server cho phép tương tác và tự động hóa Google Colab, kết nối mô hình AI với môi trường notebook Python.",
+  "usecases": [
+    "Automate ML model training by controlling Colab sessions via API.",
+    "Integrate Colab with cloud services for large-scale data processing without local setup.",
+    "Enable remote teams to synchronize and manage Colab notebooks centrally."
+  ],
+  "ideas": [
+    "Build an AI agent that can generate and execute Python code directly in Colab via MCP.",
+    "Create a real-time dashboard to monitor and control multiple Colab sessions from a web interface.",
+    "Combine with local LLMs like Ollama for offline code generation and execution in Colab."
+  ],
+  "stars": 2169,
+  "starsToday": 37,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-26T21:20:52.839Z"
+}

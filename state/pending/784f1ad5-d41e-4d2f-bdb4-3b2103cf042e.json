@@ -1,0 +1,30 @@
+{
+  "id": "784f1ad5-d41e-4d2f-bdb4-3b2103cf042e",
+  "repo": "storytold/lightcraft",
+  "url": "https://github.com/storytold/lightcraft",
+  "category": "Desktop App",
+  "summary": "LightCraft là trình chỉnh sửa ảnh non-destructive viết từ đầu hoàn toàn bằng Rust, tập trung vào xử lý file RAW với hiệu suất cao và quản lý memory an toàn.",
+  "usecases": [
+    "Professional photographers use it for fast, high-quality RAW file processing without Photoshop.",
+    "Developers can extend or fork it as a foundation for custom image editing tools.",
+    "Suitable for resource-constrained environments needing high-performance image processing."
+  ],
+  "ideas": [
+    "Integrate AI-powered auto-adjustment features (brightness, contrast) based on image content.",
+    "Develop a cross-platform mobile or browser plugin version for on-device image editing.",
+    "Build a batch processing pipeline with metadata preservation for photography workflows."
+  ],
+  "stars": 17277,
+  "starsToday": 33,
+  "language": "Rust",
+  "topics": [
+    "art",
+    "photography",
+    "raw",
+    "raw-editor",
+    "raw-processing",
+    "rust"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-26T21:20:52.839Z"
+}

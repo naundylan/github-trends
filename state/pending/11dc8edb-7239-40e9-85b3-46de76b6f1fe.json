@@ -1,0 +1,27 @@
+{
+  "id": "11dc8edb-7239-40e9-85b3-46de76b6f1fe",
+  "repo": "xpzouying/xiaohongshu-mcp",
+  "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+  "category": "Developer Tool",
+  "summary": "MCP cho xiaohongshu.com, cung cấp giao thức và server để tích hợp và truy cập dữ liệu nền xã hội thương mại này một cách chuẩn hóa.",
+  "usecases": [
+    "Tích hợp dữ liệu sản phẩm và đánh giá xiaohongshu vào ứng dụng nội bộ hoặc nền tảng khác",
+    "Tạo giao thức chuẩn hóa cho truy cập API, scraping và monitoring tự động cho xiaohongshu",
+    "Automate nội dung và luồng dữ liệu từ xiaohongshu vào hệ thống AI hoặc analytics"
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tự động tạo nội dung theo phong cách và xu hướng xiaohongshu",
+    "Xây dựng dashboard real-time theo dõi xu hướng và dữ liệu tương tác từ xiaohongshu",
+    "Tạo plugin cho trình duyệt hoặc ứng dụng di động hiển thị thông tin xiaohongshu qua MCP"
+  ],
+  "stars": 17993,
+  "starsToday": 46,
+  "language": "Go",
+  "topics": [
+    "mcp",
+    "mcp-server",
+    "xiaohongshu-mcp"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-26T21:20:52.839Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "d87fdaff-5ed6-4ad0-91d2-43052ce91bec",
+  "repo": "EasyTier/EasyTier",
+  "url": "https://github.com/EasyTier/EasyTier",
+  "category": "Networking",
+  "summary": "EasyTier là VPN phân tán đơn giản sử dụng WireGuard, cung cấp kết nối an toàn giữa các thiết bị qua mạng P2P.",
+  "usecases": [
+    "Kết nối an toàn giữa server hoặc thiết bị trong môi trường đa đám mây",
+    "Tạo mạng LAN ảo cho team phát triển phần mềm phân tán",
+    "Bypass NAT và giới hạn địa lý qua kết nối P2P trực tiếp"
+  ],
+  "ideas": [
+    "Kết hợp với TailScale để tạo giải pháp hybrid VPN",
+    "Dùng cho ứng dụng IoT cần kết nối device-to-device an toàn",
+    "Triển khai làm foundation cho mesh networking trong edge computing"
+  ],
+  "stars": 15991,
+  "starsToday": 24,
+  "language": "Rust",
+  "topics": [
+    "nat-traversal",
+    "p2p",
+    "rust",
+    "tailscale",
+    "vpn",
+    "zerotier"
+  ],
+  "notePath": "notes/Networking.md",
+  "createdAt": "2026-12-26T21:20:52.839Z"
+}

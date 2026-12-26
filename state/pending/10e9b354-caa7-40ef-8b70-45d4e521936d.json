@@ -1,0 +1,36 @@
+{
+  "id": "10e9b354-caa7-40ef-8b70-45d4e521936d",
+  "repo": "frappe/lms",
+  "url": "https://github.com/frappe/lms",
+  "category": "Other",
+  "summary": "Hệ thống quản lý học습 mã nguồn mở 100%, cung cấp nền tảng để tạo, quản lý và theo dõi các khóa học trực tuyến một cách dễ dàng.",
+  "usecases": [
+    "Xây dựng và triển khai nền tảng học trực tuyến cho trường học hoặc doanh nghiệp.",
+    "Quản lý nội dung khóa học, theo dõi tiến độ học viên và xử lý thanh toán đăng ký.",
+    "Tạo hệ thống đào tạo nội bộ cho công ty với khả năng tùy chỉnh và mở rộng."
+  ],
+  "ideas": [
+    "Tích hợp tính năng trực quan hóa dữ liệu học tập bằng biểu đồ và báo cáo phân tích.",
+    "Phát triển ứng dụng di động kết hợp với LMS để học tập offline và đồng bộ.",
+    "Sử dụng AI để đề xuất khóa học cá nhân hóa cho từng học viên."
+  ],
+  "stars": 3554,
+  "starsToday": 25,
+  "language": "Python",
+  "topics": [
+    "courses-management-system",
+    "education",
+    "frappe",
+    "learning-management-system",
+    "lms",
+    "javascript",
+    "learning",
+    "online-learning",
+    "open-source",
+    "python",
+    "online-course-platform",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-26T21:20:52.839Z"
+}

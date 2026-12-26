@@ -1,0 +1,42 @@
+{
+  "id": "386c283f-8955-42b8-a8b3-96bd9308a22c",
+  "repo": "promptfoo/promptfoo",
+  "url": "https://github.com/promptfoo/promptfoo",
+  "category": "AI/LLM",
+  "summary": "Nền tảng test và đánh giá prompts, agents và RAGs cho AI, hỗ trợ red teaming, pentesting và so sánh hiệu năng các mô hình LLM như GPT, Claude, Gemini.",
+  "usecases": [
+    "Test và so sánh hiệu năng prompts trên nhiều LLM cùng lúc trong môi trường CI/CD",
+    "Red teaming và tìm lỗ hổng bảo mật cho ứng dụng và agent AI",
+    "Đánh giá tự động các thay đổi prompt trước khi triển khai vào sản phẩm"
+  ],
+  "ideas": [
+    "Tự động tạo báo cáo đánh giá bảo mật và hiệu năng cho các agent AI",
+    "Phát triển pipeline so sánh LLM tùy theo domain tác vụ hoặc yêu cầu người dùng",
+    "Tích hợp với các framework prompt engineering để xây dựng quy trình đánh giá hoàn toàn tự động"
+  ],
+  "stars": 28902,
+  "starsToday": 42,
+  "language": "TypeScript",
+  "topics": [
+    "llm",
+    "prompt-engineering",
+    "prompts",
+    "llmops",
+    "prompt-testing",
+    "testing",
+    "rag",
+    "evaluation",
+    "evaluation-framework",
+    "llm-eval",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "ci",
+    "ci-cd",
+    "cicd",
+    "pentesting",
+    "red-teaming",
+    "vulnerability-scanners"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-26T21:20:52.839Z"
+}

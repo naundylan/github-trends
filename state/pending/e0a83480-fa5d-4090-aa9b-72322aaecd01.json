@@ -1,0 +1,44 @@
+{
+  "id": "e0a83480-fa5d-4090-aa9b-72322aaecd01",
+  "repo": "gptme/gptme",
+  "url": "https://github.com/gptme/gptme",
+  "category": "AI Agent/Automation",
+  "summary": "gptme là một agent AI chạy trong terminal, có khả năng viết code, sử dụng terminal và duyệt web, giúp tạo ra các agent tự động mãn tính cho phát triển phần mềm.",
+  "usecases": [
+    "Tự động hóa các tác vụ phát triển code lặp lại",
+    "Tạo ra các assistant cá nhân có thể tương tác với hệ thống file và mạng",
+    "Nghiên cứu và triển khai các agent LLM cho các dự án cá nhân"
+  ],
+  "ideas": [
+    "Kết hợp với cơ sở dữ liệu vector để tạo agent có khả năng RAG trong terminal",
+    "Sử dụng làm nền tảng cho các hệ thống tự động test code",
+    "Phát triển agent quản lý nhiều môi trường phát triển đa máy chủ"
+  ],
+  "stars": 4591,
+  "starsToday": 24,
+  "language": "Python",
+  "topics": [
+    "chatbot",
+    "chatgpt",
+    "llm",
+    "openai",
+    "cli",
+    "ai-agents",
+    "ai-assistant",
+    "code-generation",
+    "llm-agent",
+    "llm-apps",
+    "rag",
+    "anthropic",
+    "openrouter",
+    "agent",
+    "agents",
+    "autonomous-agents",
+    "deepseek",
+    "local-first",
+    "python",
+    "terminal"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-26T21:20:52.839Z"
+}

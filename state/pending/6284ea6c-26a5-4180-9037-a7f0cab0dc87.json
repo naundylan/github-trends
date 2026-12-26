@@ -1,0 +1,44 @@
+{
+  "id": "6284ea6c-26a5-4180-9037-a7f0cab0dc87",
+  "repo": "89luca89/distrobox",
+  "url": "https://github.com/89luca89/distrobox",
+  "category": "CLI Tool",
+  "summary": "Cho phép chạy bất kỳ phân phối Linux nào trực tiếp trong terminal, thay thế Docker cho phát triển và test môi trường.",
+  "usecases": [
+    "Chạy ứng dụng yêu cầu phiên bản Linux cụ thể (như CentOS, Alpine) trên macOS hoặc Windows mà không cần máy ảo.",
+    "Tạo môi trường phát triển cô lập cho các dự án có phụ thuộc khác nhau trên cùng một máy.",
+    "Dùng cho test nhanh và CI lightweight mà không cần cấu hình Docker complex."
+  ],
+  "ideas": [
+    "Tích hợp với script automation để tự động chuyển đổi giữa distro tùy theo tác vụ.",
+    "Phát triển plugin cho terminal hiển thị distro hiện tại và cung cấp shortcuts nhanh.",
+    "Sử dụng trong CI pipeline để test trên nhiều distro cùng lúc mà không cần nhiều runner."
+  ],
+  "stars": 13306,
+  "starsToday": 64,
+  "language": "Go",
+  "topics": [
+    "centos",
+    "fedora",
+    "linux",
+    "containers",
+    "podman",
+    "development",
+    "suse",
+    "alpine",
+    "opensuse",
+    "almalinux",
+    "rockylinux",
+    "archlinux",
+    "debian",
+    "docker",
+    "posix",
+    "posix-sh",
+    "ubuntu",
+    "bash",
+    "command-line",
+    "tools"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-26T21:20:52.839Z"
+}
