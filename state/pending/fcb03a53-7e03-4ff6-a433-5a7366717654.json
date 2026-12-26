@@ -1,0 +1,29 @@
+{
+  "id": "fcb03a53-7e03-4ff6-a433-5a7366717654",
+  "repo": "google/or-tools",
+  "url": "https://github.com/google/or-tools",
+  "category": "Developer Tool",
+  "summary": "Thư viện Google cho tối ưu hóacombinatorial, lập trình tuyến tính và bài toán nghiên cứu vận hành.",
+  "usecases": [
+    "Tối ưu hóa lộ trình giao hàng và logistics cho các công ty vận tải.",
+    "Lập lịch nhân sự và phân bổ tài nguyên cho dự án xây dựng.",
+    "Giải bài toán knapsack và phân bổ chi phí trong tài chính."
+  ],
+  "ideas": [
+    "Kết hợp với AI để tự động tối ưu hóa lịch bay cho hãng hàng không.",
+    "Phát triển ứng dụng quản lý lịch hẹn cá nhân dựa trên bài toán tối ưu.",
+    "Sử dụng trong mô phỏng chuỗi cung ứng xanh để giảm thùng thùng rác."
+  ],
+  "stars": 15123,
+  "starsToday": 247,
+  "language": "C++",
+  "topics": [
+    "combinatorial-optimization",
+    "linear-programming",
+    "operations-research",
+    "optimization",
+    "or-tools"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-26T17:17:51.942Z"
+}

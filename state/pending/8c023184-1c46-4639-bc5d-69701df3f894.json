@@ -1,0 +1,23 @@
+{
+  "id": "8c023184-1c46-4639-bc5d-69701df3f894",
+  "repo": "egoist/mygo",
+  "url": "https://github.com/egoist/mygo",
+  "category": "Desktop App",
+  "summary": "Mygo là thư viện Go hỗ trợ phát triển ứng dụng desktop với giao diện native hoặc web frontend, giúp tạo ứng dụng đa nền tảng bằng Go.",
+  "usecases": [
+    "Phát triển công cụ quản lý hệ thống với giao diện native trên Windows/macOS/Linux",
+    "Tạo ứng dụng nội bộ cho công ty sử dụng Go với embedding web view",
+    "Build ứng dụng cross-platform không phụ thuộc JavaScript cho tác vụ tự động hóa"
+  ],
+  "ideas": [
+    "Tích hợp mô hình AI local inference trực tiếp vào ứng dụng desktop Go",
+    "Tạo hệ thống plugin động cho ứng dụng Go thông qua cơ chế tải shared library",
+    "Phát triển giao diện quản lý cấu hình ứng dụng bằng đồ họa native kết hợp với Go backend"
+  ],
+  "stars": 8933,
+  "starsToday": 65,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-26T17:17:51.942Z"
+}

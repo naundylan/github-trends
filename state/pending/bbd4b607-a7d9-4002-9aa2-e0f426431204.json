@@ -1,0 +1,43 @@
+{
+  "id": "bbd4b607-a7d9-4002-9aa2-e0f426431204",
+  "repo": "LodyAI/Lody",
+  "url": "https://github.com/LodyAI/Lody",
+  "category": "AI Agent/Automation",
+  "summary": "开源工作空间，为 Claude Code、Codex 等编码代理提供跨平台支持，通过并行Git worktrees实现本地首选同步与团队会话共享。",
+  "usecases": [
+    "并行运行多个AI编码代理，加速大型项目的软件开发",
+    "本地-first的Git工作空间同步，实现团队间无缝协作与版本控制",
+    "作为跨平台桌面移动端的AI编码助手，支持会话共享与工作进度可视化"
+  ],
+  "ideas": [
+    "集成私有大模型，实现企业内部专属编码代理工作流",
+    "开发插件系统，支持自定义代理协议与第三方工具链扩展",
+    "实现基于区块链的代理任务溯源与激励机制"
+  ],
+  "stars": 2207,
+  "starsToday": 82,
+  "language": "TypeScript",
+  "topics": [
+    "agent",
+    "agentic-workflow",
+    "coding-agent",
+    "collaboration",
+    "local-first",
+    "multi-agent",
+    "multiplayer",
+    "orchestration",
+    "vibe-coding",
+    "acp",
+    "agent-client-protocol",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "git-worktree",
+    "mcp",
+    "mobile-app",
+    "opencode",
+    "parallel-agents"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-26T17:17:51.942Z"
+}

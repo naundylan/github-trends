@@ -1,0 +1,23 @@
+{
+  "id": "8f9ec036-06c3-441b-ad45-b57615283cd1",
+  "repo": "anthropics/claude-code-action",
+  "url": "https://github.com/anthropics/claude-code-action",
+  "category": "Developer Tool",
+  "summary": "Claude Code Action là GitHub Action cho phép tích hợp khả năng viết code và tự động hóa của Claude vào quy trình phát triển, giúp tạo code, review hoặc xử lý tác vụ phát triển một cách tự động.",
+  "usecases": [
+    "Tự động tạo code hoặc giải thích code trong pull requests sử dụng Claude",
+    "Tích hợp với CI/CD để review code tự động dựa trên phản hồi của Claude",
+    "Giúp lập trình viên nhanh chóng viết hàm hoặc dịch code giữa các ngôn ngữ thông qua lệnh GitHub"
+  ],
+  "ideas": [
+    "Mở rộng action để hỗ trợ đa mô hình LLM với fallback tự động giữa Claude và các đối thủ",
+    "Kết hợp với hệ thống quản lý issue để tạo tác vụ tự động từ comments và định danh",
+    "Phát triển phiên bản self-hosted cho doanh nghiệp với bảo mật dữ liệu nội bộ"
+  ],
+  "stars": 10929,
+  "starsToday": 251,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-26T17:17:51.942Z"
+}

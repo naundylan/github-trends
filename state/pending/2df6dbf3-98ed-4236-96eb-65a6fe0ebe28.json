@@ -1,0 +1,32 @@
+{
+  "id": "2df6dbf3-98ed-4236-96eb-65a6fe0ebe28",
+  "repo": "yushui2022/Moltskin-Browser",
+  "url": "https://github.com/yushui2022/Moltskin-Browser",
+  "category": "AI Agent/Automation",
+  "summary": "Moltskin là trình duyệt anti-detect fingerprint browser mã nguồn mở dựa trên Chromium đã sửa đổi, cung cấp các profile bị cô lập, hỗ trợ proxy và runtime cục bộ cho AI agent như Claude, GPT/Codex, Antigravity và MCP.",
+  "usecases": [
+    "AI agent tự động duyệt web mà không bị phát hiện bởi hệ thống chống bot",
+    "Quản lý nhiều profile trình duyệt riêng biệt cho tác vụ đa tài khoản hoặc nghiên cứu an toàn",
+    "Tích hợp proxy và runtime cục bộ cho tự động hóa có tính riêng tư cao"
+  ],
+  "ideas": [
+    "Kết hợp với framework AI agent để tạo ra các browser agent tự chủ cho e-commerce hoặc thu thập dữ liệu",
+    "Phát triển plugin quản lý proxy tự động xoay IP dựa trên hành vi của agent",
+    "Sử dụng làm nền tảng cho nghiên cứu chống fingerprint và cải thiện bảo mật trình duyệt"
+  ],
+  "stars": 774,
+  "starsToday": 275,
+  "language": "Python",
+  "topics": [
+    "ai-agent",
+    "fingerprint-browser",
+    "anti-detect-browser",
+    "browser-automation",
+    "claude-code",
+    "mcp",
+    "multi-profile",
+    "mcp-server"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-26T17:17:51.942Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "606b64aa-a73c-4b25-a697-bccd2bf71c8d",
+  "repo": "misakano7545/workbuddy2api-panel",
+  "url": "https://github.com/misakano7545/workbuddy2api-panel",
+  "category": "AI Agent/Automation",
+  "summary": "将腾讯WorkBuddy账号转换为OpenAI兼容的多账号API网关，并自动化完成任务中心全部任务，配备可视化Web管理面板，支持账号池管理、积分任务和配置热更新。",
+  "usecases": [
+    "作为OpenAI兼容API的多账号负载均衡与调度平台",
+    "自动化完成腾讯WorkBuddy的每日任务与积分获取",
+    "通过Web界面可视化管理账号状态、配置和任务进度"
+  ],
+  "ideas": [
+    "集成其他第三方AI服务，实现统一的多平台API网关",
+    "开发移动端同步面板，实现随时随地账号监控",
+    "结合积分经济模型，实现任务优先级与自动化收益最大化"
+  ],
+  "stars": 2397,
+  "starsToday": 85,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-26T17:17:51.942Z"
+}
