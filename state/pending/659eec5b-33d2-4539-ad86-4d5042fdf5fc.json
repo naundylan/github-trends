@@ -1,0 +1,32 @@
+{
+  "id": "659eec5b-33d2-4539-ad86-4d5042fdf5fc",
+  "repo": "MyLuxy/overdrive",
+  "url": "https://github.com/MyLuxy/overdrive",
+  "category": "Game Dev",
+  "summary": "Overdrive là một cửa hàng game homebrew cho PS5, cung cấp hơn 3.000 game cho hệ thống jailbreak. Dự án nổi bật cho phép người dùng truy cập và quản lý thư viện game PS5 tùy chỉnh.",
+  "usecases": [
+    "Người dùng jailbreak PS5 có thể tải và cài đặt game homebrew không có trên cửa hàng chính thức.",
+    "Phát triển có thể phân phối game tự tạo cho cộng đồng PS5 mà không cần ký phép.",
+    "Lưu trữ và tổ chức thư viện game PS5 cũ hoặc rare qua giao diện đồ họa."
+  ],
+  "ideas": [
+    "Kết hợp với emulator PS3/PS2 để tạo ra một 'console tổng hợp' trên PS5.",
+    "Tạo plugin cho Overdrive cho phép đồng bộ game với thư viện Steam hoặc Epic Games.",
+    "Phát triển hệ thống đánh giá và review từ cộng đồng cho từng game homebrew."
+  ],
+  "stars": 1799,
+  "starsToday": 52,
+  "language": "JavaScript",
+  "topics": [
+    "exfat",
+    "game-store",
+    "homebrew",
+    "jailbreak",
+    "ps5",
+    "ps5-homebrew",
+    "reverse-engineering",
+    "shadowmountplus"
+  ],
+  "notePath": "notes/Game-Dev.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}

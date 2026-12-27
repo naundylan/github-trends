@@ -1,0 +1,44 @@
+{
+  "id": "5f7fd4ae-ad37-4803-8447-b05331c1984e",
+  "repo": "margbug01/OpenBar",
+  "url": "https://github.com/margbug01/OpenBar",
+  "category": "Desktop App",
+  "summary": "OpenBar là ứng dụng giao dịch mã nguồn mở native cho Windows và macOS, dùng Go + MyGo làm lightweight alternative cho TradingView, hỗ trợ crypto, CME futures, forex, stocks, Pine Script v5/v6, 41 layout, price alerts và bar replay mà không cần Electron, login hay API key.",
+  "usecases": [
+    "Theo dõi và phân tích thời gian thực các cặp tiền crypto và hợp đồng futures trên nhiều sàn tài chính.",
+    "Sử dụng layout đồ thị tùy chỉnh và bar replay để backtest chiến lược giao dịch không cần kết nối cloud.",
+    "Cảnh báo giá và theo dõi nhiều lớp tài sản (forex, stocks) trên desktop một nơi duy nhất."
+  ],
+  "ideas": [
+    "Kết nối với API cá nhân để tạo dashboard giao dịch cá nhân hoàn toàn offline trên desktop.",
+    "Phát triển plugin xuất dữ liệu đồ thị sang CSV/JSON để tích hợp với các công cụ phân tích bên ngoài.",
+    "Thêm hỗ trợ cho các sàn DEX và tích hợp báo giá tức thời từ nhiều nguồn dữ liệu phi tập trung."
+  ],
+  "stars": 1087,
+  "starsToday": 108,
+  "language": "Go",
+  "topics": [
+    "binance",
+    "candlestick-chart",
+    "golang",
+    "mygo",
+    "technical-analysis",
+    "windows",
+    "macos",
+    "bar-replay",
+    "crypto-charts",
+    "desktop-app",
+    "forex",
+    "futures",
+    "market-charts",
+    "open-source",
+    "pine-script",
+    "price-alerts",
+    "stock-charts",
+    "trading-app",
+    "tradingview",
+    "tradingview-alternative"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}

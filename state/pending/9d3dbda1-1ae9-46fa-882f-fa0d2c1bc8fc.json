@@ -1,0 +1,31 @@
+{
+  "id": "9d3dbda1-1ae9-46fa-882f-fa0d2c1bc8fc",
+  "repo": "microsoft/graphrag",
+  "url": "https://github.com/microsoft/graphrag",
+  "category": "AI/LLM",
+  "summary": "Hệ thống Retrieval-Augmented Generation (RAG) dựa trên đồ thị, modular giúp cải thiện khả năng truy xuất và tạo nội dung bằng LLMs.",
+  "usecases": [
+    "Trích xuất và truy vấn kiến thức từ tài liệu quy mô lớn để tăng chất lượng trả lời chatbot",
+    "Tích hợp vào ứng dụng AI để cung cấp ngữ cảnh kiến thức cho các câu hỏi phức tạp",
+    "Tự động hóa việc xây dựng cơ sở dữ liệu đồ thị từ các tài liệu văn bản để hỗ trợ RAG."
+  ],
+  "ideas": [
+    "Kết hợp với voice assistant để trả lời câu hỏi dựa trên thư viện tài liệu cá nhân",
+    "Triển khai làm service tìm kiếm nội doanh với đồ thị kiến thức cập nhật thời gian thực",
+    "Sử dụng cho RAG đa ngôn ngữ trên các tài liệu lịch sử, pháp lý hoặc khoa học."
+  ],
+  "stars": 37530,
+  "starsToday": 69,
+  "language": "Python",
+  "topics": [
+    "graphrag",
+    "rag",
+    "llm",
+    "llms",
+    "gpt",
+    "gpt-4",
+    "gpt4"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "59398d54-d8d9-4f8b-a006-333cd3130e49",
+  "repo": "WhiskeySockets/Baileys",
+  "url": "https://github.com/WhiskeySockets/Baileys",
+  "category": "Developer Tool",
+  "summary": "Một thư viện TypeScript Socket-based API cho WhatsApp Web, cho phép tương tác với WhatsApp thông qua websockets, hỗ trợ Deno, Node.js và Bun để xây dựng bot WhatsApp tự định nghĩa.",
+  "usecases": [
+    "Xây dựng bot WhatsApp tự động cho khách hàng hỗ trợ.",
+    "Tích hợp xác thực và gửi tin nhắn WhatsApp trong ứng dụng nội bộ.",
+    "Theo dõi và tự động hóa luồng tin nhắn WhatsApp cho doanh nghiệp."
+  ],
+  "ideas": [
+    "Xây dựng bot tự động đặt lịch hẹn hoặc đặt hàng qua WhatsApp.",
+    "Tích hợp với CRM để gửi thông báo giao dịch và nhắc nhở thanh toán.",
+    "Tạo một dashboard quản lý nhiều số WhatsApp cùng một lúc cho đội ngũ bán hàng."
+  ],
+  "stars": 12127,
+  "starsToday": 40,
+  "language": "TypeScript",
+  "topics": [
+    "bun",
+    "deno",
+    "nodejs",
+    "reverse-engineering",
+    "typescript",
+    "websockets",
+    "whatsapp-web",
+    "ws"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}

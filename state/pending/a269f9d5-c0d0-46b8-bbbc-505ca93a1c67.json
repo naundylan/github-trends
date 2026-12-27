@@ -1,0 +1,32 @@
+{
+  "id": "a269f9d5-c0d0-46b8-bbbc-505ca93a1c67",
+  "repo": "DenisSergeevitch/ex-ussr-kinship-research",
+  "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+  "category": "AI Agent/Automation",
+  "summary": "Ex-USSR Kinship Research là kỹ năng cho AI agents để truy cứu và phân tích bản ghi gia phả từ sách ký túc xá, bản chính, quân đội và bản ghi trục xuất/áp đặt across the former USSR, trả lời bằng ngôn ngữ người dùng.",
+  "usecases": [
+    "AI agents giúp người dùng tìm kiếm lịch sử gia đình và mối quan hệ huyết thống từ các bộ sưu tập ký túc xá USSR.",
+    "Tích hợp vào nền tảng nghiên cứu gia phả để tự động trích xuất và xác minh thông tin từ bản ghi chính phủ và quân đội.",
+    "Hỗ trợ các mô hình LLM trả lời câu hỏi về lịch sử cá nhân hoặc tổ tiên với nguồn dữ liệu bằng chứng có nguồn gốc."
+  ],
+  "ideas": [
+    "Kết hợp với các thư viện dữ liệu quốc gia để tạo ra AI genealogist cá nhân truy cập cả archiv trực tuyến và offline.",
+    "Phát triển khả năng dịch và phân tích song song bản ghi đa ngôn ngữ để mở rộng nghiên cứu ra ngoài khu vực USSR.",
+    "Tạo mạng lưới phân tán (peer-to-peer) để chia sẻ và xác minh kết quả gia phả giữa nhiều agent AI."
+  ],
+  "stars": 3604,
+  "starsToday": 70,
+  "language": "Python",
+  "topics": [
+    "agent-skills",
+    "archives",
+    "claude-code",
+    "codex",
+    "family-history",
+    "familysearch",
+    "genealogy",
+    "ussr"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}

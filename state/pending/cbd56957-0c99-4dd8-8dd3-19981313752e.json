@@ -1,0 +1,36 @@
+{
+  "id": "cbd56957-0c99-4dd8-8dd3-19981313752e",
+  "repo": "DerpcatMusic/KONTRA",
+  "url": "https://github.com/DerpcatMusic/KONTRA",
+  "category": "Developer Tool",
+  "summary": "Sampler mã nguồn mở dùng Rust, hỗ trợ chơi thư viện Kontakt và UVI/Falcon, xuất VST3/AU và chạy độc lập trên Windows, macOS, Linux.",
+  "usecases": [
+    "Chạy như plugin VST3/AU trong DAW để chơi mẫu nhạc với chất lượng cao",
+    "Tích hợp vào pipeline tạo nhạc tự động hoặc xử lý âm thanh",
+    "Phát triển instrument virtual cho các hệ thống operating system Linux/Windows trong production music"
+  ],
+  "ideas": [
+    "Kết hợp AI để tạo ra các mẫu nhạc hoặc hiệu ứng âm thanh tự động",
+    "Đóng gói thành ứng dụng standalone cho nghệ sĩ không có DAW",
+    "Mở rộng hỗ trợ cho các định dạng library khác như SFZ thông qua Rust DSP"
+  ],
+  "stars": 246,
+  "starsToday": 65,
+  "language": "Rust",
+  "topics": [
+    "audio",
+    "audio-plugin",
+    "clap",
+    "dsp",
+    "kontakt",
+    "linux-audio",
+    "music-production",
+    "open-source",
+    "rust",
+    "sampler",
+    "virtual-instrument",
+    "vst3"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}

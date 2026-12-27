@@ -1,0 +1,34 @@
+{
+  "id": "1e5f7f14-1873-4e35-a867-f78a7bb80a23",
+  "repo": "lusor-ai/lusor",
+  "url": "https://github.com/lusor-ai/lusor",
+  "category": "AI Agent/Automation",
+  "summary": "Lusor là nền tảng cho phép triển khai hàng trăm thiết bị iPhone và Android trong đám mây để tự động hóa và chạy agent trên mobile tại quy mô lớn.",
+  "usecases": [
+    "Tự động test ứng dụng trên nhiều thiết bị thực tế khác nhau cùng lúc để đảm bảo tương thích.",
+    "Chạy các tác vụ tự động trên mobile như gửi tin nhắn, tương tác app cho mục đích marketing hoặc thu thập dữ liệu.",
+    "Cung cấp môi trường đám mây cho nghiên cứu bảo mật mobile và phân tích hành vi app."
+  ],
+  "ideas": [
+    "Kết hợp với AI LLM để tạo ra 'mobile agent' có thể tự học và tương tác với bất kỳ app nào trên thiết bị đám mây.",
+    "Xây dựng nền tảng tự động chụp màn hình và tạo video demo cho các app mobile trên nhiều thiết bị cùng lúc.",
+    "Sử dụng cho các tình huống AR/VR remote control trên mobile tại quy mô doanh nghiệp."
+  ],
+  "stars": 1577,
+  "starsToday": 46,
+  "language": "TypeScript",
+  "topics": [
+    "android",
+    "android-automation",
+    "ios-automation",
+    "iphone",
+    "mobile-automation",
+    "phone-agent",
+    "phone-use",
+    "herdr-layout",
+    "herdr-mod",
+    "blood"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dce9a4dc-949e-4dd8-b40c-fb57fbda1b39",
+  "repo": "wangrongding/wechat-bot",
+  "url": "https://github.com/wangrongding/wechat-bot",
+  "category": "AI Agent/Automation",
+  "summary": "Một ứng dụng AI Agent đa nền tảng kết nối Telegram, WhatsApp, Lark và WeChat, cho phép tự động trả lời, phân tích cộng đồng, quản lý liên hệ và phát hiện bạn bế inactive bằng các mô hình LLM như ChatGPT, Claude, Kimi, DeepSeek, Ollama và Pi.",
+  "usecases": [
+    "Tự động trả lời tin nhắn trong nhóm Telegram/WeChat với ngữ cảnh AI.",
+    "Phân tích hành vi người dùng và phát hiện bạn bế inactive trên WeChat.",
+    "Quản lý liên hệ và tích hợp với nhiều nền tảng messenger cùng một lúc."
+  ],
+  "ideas": [
+    "Kết hợp với cơ sở dữ liệu doanh nghiệp để cung cấp hỗ trợ khách hàng tự động trên nhiều kênh.",
+    "Phát triển hệ thống nội bộ phân tích cảm xúc và đề xuất nội dung cho cộng đồng WeChat.",
+    "Tạo một 'AI personal assistant' cá nhân quản lý lịch hẹn và liên hệ qua các nền tảng messenger."
+  ],
+  "stars": 11757,
+  "starsToday": 46,
+  "language": "JavaScript",
+  "topics": [
+    "wechat",
+    "wechatbot",
+    "chatgpt",
+    "openai",
+    "wechaty"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}

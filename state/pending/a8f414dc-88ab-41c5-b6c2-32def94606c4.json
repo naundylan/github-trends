@@ -1,0 +1,29 @@
+{
+  "id": "a8f414dc-88ab-41c5-b6c2-32def94606c4",
+  "repo": "google/or-tools",
+  "url": "https://github.com/google/or-tools",
+  "category": "Other",
+  "summary": "Các công cụ Operations Research của Google cho tối ưu hóa kết hợp, lập trình tuyến tính và lên lịch, cung cấp solver hiệu suất cao trong C++, Python và các ngôn ngữ khác.",
+  "usecases": [
+    "Tối ưu hóa đường veículo và giao hàng",
+    "Lên lịch nhân sự và lên ca làm việc",
+    "Thiết kế mạng lưới cung ứng và logistics"
+  ],
+  "ideas": [
+    "Tối ưu hóa đường veículo theo thời gian thực kết hợp dữ liệu giao thông live",
+    "Phân bổ tài nguyên động bởi AI cho tính toán đám mây",
+    "Giao diện web cho giải toán lập trình tuyến tính"
+  ],
+  "stars": 15859,
+  "starsToday": 645,
+  "language": "C++",
+  "topics": [
+    "combinatorial-optimization",
+    "linear-programming",
+    "operations-research",
+    "optimization",
+    "or-tools"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-27T19:26:29.068Z"
+}
