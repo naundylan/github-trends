@@ -1,0 +1,23 @@
+{
+  "id": "7b789e72-8fde-49d4-be32-9fcf1645a59e",
+  "repo": "misakano7545/workbuddy2api-panel",
+  "url": "https://github.com/misakano7545/workbuddy2api-panel",
+  "category": "API/GraphQL",
+  "summary": "将腾讯WorkBuddy账号转换为OpenAI兼容的多账号API网关，并自动完成任务中心所有任务，配备可视化账号池管理、积分任务和热更新配置的Web管理面板。",
+  "usecases": [
+    "使用OpenAI兼容接口调用多个WorkBuddy账号进行自动化任务处理",
+    "企业内部使用Web面板可视化管理账号池和任务分配",
+    "开发者通过API热更新配置并集成到现有工作流中"
+  ],
+  "ideas": [
+    "结合其他AI代理，实现跨平台的自动化任务编排",
+    "作为积分制AI服务的后端网关，根据用户消费动态分配WorkBuddy账号",
+    "扩展支持其他企业微信或腾讯云基础设施的自动化账号"
+  ],
+  "stars": 2405,
+  "starsToday": 70,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/API-GraphQL.md",
+  "createdAt": "2026-12-27T03:46:15.181Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "9d2e2a0e-9aa9-4f23-b428-32d9cadd6c7a",
+  "repo": "google/or-tools",
+  "url": "https://github.com/google/or-tools",
+  "category": "Developer Tool",
+  "summary": "Thư viện Google cho tối ưu hóa toán học, hỗ trợ lập trình tuyến tính và bài toán phân bổ nguồn lực",
+  "usecases": [
+    "Giải quyết bài toán logistics và lịch trình cho các dự án xây dựng và giao thông",
+    "Tối ưu hóa đường truyền mạng và tài nguyên compute trong hệ thống phân tán",
+    "Hỗ trợ bài toán lắp ráp linh kiện và phân phối hàng hóa trong kho bãi"
+  ],
+  "ideas": [
+    "Sử dụng kết hợp với AI để tối ưu routing request hoặc tài nguyên compute",
+    "Xây dựng web UI tương tác với solver OR-Tools qua API",
+    "Áp dụng vào hệ thống tài chính để tối ưu đầu tư và quản lý rủi ro"
+  ],
+  "stars": 15396,
+  "starsToday": 207,
+  "language": "C++",
+  "topics": [
+    "combinatorial-optimization",
+    "linear-programming",
+    "operations-research",
+    "optimization",
+    "or-tools"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-27T03:46:15.181Z"
+}

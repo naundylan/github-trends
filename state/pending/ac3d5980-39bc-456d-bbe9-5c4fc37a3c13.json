@@ -1,0 +1,31 @@
+{
+  "id": "ac3d5980-39bc-456d-bbe9-5c4fc37a3c13",
+  "repo": "microsoft/graphrag",
+  "url": "https://github.com/microsoft/graphrag",
+  "category": "AI/LLM",
+  "summary": "GraphRAG là hệ thống Retrieval-Augmented Generation dựa trên đồ thị, modular để tăng khả năng truy xuất và tạo nội dung bằng LLM trên dữ liệu phức tạp.",
+  "usecases": [
+    "Trích xuất thông tin từ tài liệu khoa học hoặc pháp lý lớn với độ chính xác cao nhờ cấu trúc đồ thị.",
+    "Cung cấp câu trả lời có nguồn gốc có thể kiểm tra (attributed answers) cho chatbot doanh nghiệp.",
+    "Tích hợp với mô hình GPT-4/GPT-4o để tăng khả năng reasoning đa-hop trên dữ liệu nội bộ."
+  ],
+  "ideas": [
+    "Áp dụng cho hệ thống knowledge management nội bộ để hỗ trợ nhân viên tìm kiếm nhanh chính xác.",
+    "Kết hợp với dữ liệu thời gian thực để tạo báo cáo tự động dựa trên đồ thị mối quan hệ.",
+    "Phát triển plugin cho Slack/Teams để truy vấn dữ liệu doanh nghiệp qua RAG đồ thị."
+  ],
+  "stars": 37508,
+  "starsToday": 239,
+  "language": "Python",
+  "topics": [
+    "graphrag",
+    "rag",
+    "llm",
+    "llms",
+    "gpt",
+    "gpt-4",
+    "gpt4"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-27T03:46:15.181Z"
+}

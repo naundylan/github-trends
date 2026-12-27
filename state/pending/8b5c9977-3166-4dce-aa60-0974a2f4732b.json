@@ -1,0 +1,23 @@
+{
+  "id": "8b5c9977-3166-4dce-aa60-0974a2f4732b",
+  "repo": "mattprusak/autoresearch-genealogy",
+  "url": "https://github.com/mattprusak/autoresearch-genealogy",
+  "category": "AI/LLM",
+  "summary": "提供结构化提示、 vault模板和归档指南的AI辅助家谱研究工具，专为Claude Code设计，帮助用户高效组织和进行家族历史研究。",
+  "usecases": [
+    "使用结构化提示在Claude Code中自动化家族树的研究和文档生成",
+    "将AI生成的归档指南整合到个人家谱项目中，提高研究效率",
+    "作为家谱研究者的知识管理系统，组织多代族谱信息"
+  ],
+  "ideas": [
+    "开发插件将这些模板集成到其他LLM界面（如ChatGPT或Gemini）中用于通用研究",
+    "结合向量数据库，基于这些模板实现语义搜索家族历史文档",
+    "创建一个协作平台，让家谱研究者共享和扩展这些prompt模板"
+  ],
+  "stars": 1697,
+  "starsToday": 51,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-27T03:46:15.181Z"
+}

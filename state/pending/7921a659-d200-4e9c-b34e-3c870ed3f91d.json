@@ -1,0 +1,44 @@
+{
+  "id": "7921a659-d200-4e9c-b34e-3c870ed3f91d",
+  "repo": "cheaper-inference/OmniRoute",
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "category": "AI/LLM",
+  "summary": "Ngateway LLM thông minh pooling 541 nhà cung cấp, cung cấp 1 endpoint OpenAI-compatible với routing thông minh, fallback theo quota, cache và nén token, giúp tiết kiệm chi phí cho các mô hình Claude, Gemini, Qwen v.v.",
+  "usecases": [
+    "Giảm chi phí API cho các ứng dụng AI đa mô hình bằng cách tự động chọn provider có phí rẻ nhất.",
+    "Tích hợp vào Claude Code/Codex để tự động routing request theo khả năng tài chính và độ trễ.",
+    "Sử dụng caching và nén token để tối ưu hiệu suất cho các tác vụ batch processing."
+  ],
+  "ideas": [
+    "Phát triển dashboard theo dõi real-time chi phí và hiệu suất theo từng provider.",
+    "Tạo plugin cho các IDE (Cursor, Cline) để tự động fallback khi provider chính lỗi.",
+    "Mở rộng hỗ trợ cho các mô hình mới trên thị trường thông qua cấu hình dynamic provider list."
+  ],
+  "stars": 96772,
+  "starsToday": 332,
+  "language": "TypeScript",
+  "topics": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cline",
+    "codex",
+    "copilot",
+    "cursor",
+    "deepseek",
+    "free-ai",
+    "gemini",
+    "llm-gateway",
+    "mcp",
+    "openai",
+    "openai-proxy",
+    "qwen",
+    "token-saver",
+    "kimi"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-27T03:46:15.181Z"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "e8f1ac62-f66f-4f9a-8fb7-139fe99dc69c",
+  "repo": "LodyAI/Lody",
+  "url": "https://github.com/LodyAI/Lody",
+  "category": "AI Agent/Automation",
+  "summary": "Lody là workspace mã nguồn mở cho coding agent như Claude Code và Codex, cung cấp parallel Git worktrees, sync local-first và chia sẻ session cho team trên desktop và mobile.",
+  "usecases": [
+    "Cho phép nhiều coding agent làm việc song song trên cùng codebase mà không xảy ra xung đột file.",
+    "Sync local-first đảm bảo team phát triển phân tán luôn có phiên bản code cập nhật nhất trên mọi device.",
+    "Chia sẻ session làm việc giữa desktop và mobile cho phát triển trên đi lại."
+  ],
+  "ideas": [
+    "Tích hợp với các mô hình LLM khác như Gemini hoặc Llama để mở rộng khả năng xử lý tác vụ coding.",
+    "Phát triển plugin cho IDE phổ biến để Lody quản lý context code và worktree trực tiếp trong môi trường phát triển.",
+    "Tạo hệ thống orchestrator tự động phân bổ task giữa nhiều agent dựa trên độ ưu tiên và kỹ năng."
+  ],
+  "stars": 2211,
+  "starsToday": 73,
+  "language": "TypeScript",
+  "topics": [
+    "agent",
+    "agentic-workflow",
+    "coding-agent",
+    "collaboration",
+    "local-first",
+    "multi-agent",
+    "multiplayer",
+    "orchestration",
+    "vibe-coding",
+    "acp",
+    "agent-client-protocol",
+    "claude-code",
+    "codex",
+    "developer-tools",
+    "git-worktree",
+    "mcp",
+    "mobile-app",
+    "opencode",
+    "parallel-agents"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-27T03:46:15.181Z"
+}
