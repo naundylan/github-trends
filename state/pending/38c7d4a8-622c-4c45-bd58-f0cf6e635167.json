@@ -1,0 +1,23 @@
+{
+  "id": "38c7d4a8-622c-4c45-bd58-f0cf6e635167",
+  "repo": "thisnick/agent-wechat",
+  "url": "https://github.com/thisnick/agent-wechat",
+  "category": "Desktop App",
+  "summary": "thisnick/agent-wechat là ứng dụng client mã nguồn mở thay thế WeChat, hỗ trợ desktop, CLI, API và tích hợp cho AI agents, được viết bằng Rust.",
+  "usecases": [
+    "Sử dụng làm client WeChat thay thế trên desktop với giao diện tùy chỉnh",
+    "Tích hợp vào quy trình tự động hóa và AI agents để gửi tin nhắn, quản lý liên hệ",
+    "Sử dụng CLI để quản lý tài khoản WeChat và thực hiện tác vụ批量 thông qua scripts"
+  ],
+  "ideas": [
+    "Phát triển thêm các tính năng AI để tự động trả lời tin nhắn và phân tích nội dung",
+    "Tạo giao diện cross-platform dựa trên kết quả hiện tại",
+    "Mở API công cộng cho phép các bên tích hợp WeChat vào hệ thống nội bộ an toàn"
+  ],
+  "stars": 2053,
+  "starsToday": 1142,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-27T12:30:54.942Z"
+}

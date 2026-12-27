@@ -1,0 +1,23 @@
+{
+  "id": "415ac494-c598-4950-b2ce-f94fdbf699a7",
+  "repo": "openai/whisper",
+  "url": "https://github.com/openai/whisper",
+  "category": "AI/LLM",
+  "summary": "Mô hình nhận dạng giọng nói lớn-scale, chuyển đổi speech thành text chính xác đa ngôn ngữ với khả năng chống ồn tốt.",
+  "usecases": [
+    "Tự động tạo phụ đề và transcript cho video dài.",
+    "Chuyển đổi cuộc họp nói thành văn bản trong thời gian thực.",
+    "Phân tích ghi âm y tế hoặc pháp lý để trích xuất thông tin."
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tạo dịch thuật hội thoại đa ngôn ngữ thời gian thực.",
+    "Phát triển ứng dụng theo dõi tình trạng sức khỏe qua giọng nói.",
+    "Module input cho các agent AI xử lý lệnh giọng nói phức tạp."
+  ],
+  "stars": 115916,
+  "starsToday": 148,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-27T12:30:54.942Z"
+}

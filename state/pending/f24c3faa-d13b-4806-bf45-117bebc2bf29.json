@@ -1,0 +1,36 @@
+{
+  "id": "f24c3faa-d13b-4806-bf45-117bebc2bf29",
+  "repo": "huggingface/funes",
+  "url": "https://github.com/huggingface/funes",
+  "category": "AI Agent/Automation",
+  "summary": "Cung cấp bộ nhớ bền vững và tìm kiếm được cho các phiên làm việc của AI agents, giúp ghi lại và truy xuất lịch sử tác vụ trước đó.",
+  "usecases": [
+    "Ghi lại lịch sử tác vụ của AI agent để review, debug và phân tích hiệu suất.",
+    "Tích hợp với LLM agents để duy trì ngữ cảnh liên tục qua nhiều phiên chạy.",
+    "Tìm kiếm và khôi phục các quyết định hoặc kết quả từ các phiên trước thông từ cơ sở dữ liệu."
+  ],
+  "ideas": [
+    "Đồng bộ memory agent giữa các môi trường chạy phân tán (distributed agents).",
+    "Phát triển UI/dashboard trực quan hóa đồ thị lịch sử tác vụ và kết nối.",
+    "Kết hợp với vector database Lance để tìm kiếm semantic nâng cao."
+  ],
+  "stars": 1578,
+  "starsToday": 336,
+  "language": "Rust",
+  "topics": [
+    "agent-memory",
+    "claude-code",
+    "codex",
+    "lance",
+    "llm-agents",
+    "mcp",
+    "rust",
+    "ai-agents",
+    "hermes",
+    "pi",
+    "claude",
+    "antigravity"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-27T12:30:54.942Z"
+}

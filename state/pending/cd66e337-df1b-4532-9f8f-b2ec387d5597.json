@@ -1,0 +1,38 @@
+{
+  "id": "cd66e337-df1b-4532-9f8f-b2ec387d5597",
+  "repo": "fastapi/fastapi",
+  "url": "https://github.com/fastapi/fastapi",
+  "category": "Web Framework",
+  "summary": "Khung framework web cao tốc cho Python, cho phép xây dựng API nhanh chóng với tính năng tự động tạo tài liệu OpenAPI và xác thực dữ liệu dựa trên Pydantic.",
+  "usecases": [
+    "Xây dựng API cho ứng dụng web hoặc mobile backend với tốc độ và hiệu suất cao",
+    "Tạo microservices kèm tài liệu tự động qua OpenAPI/Swagger",
+    "Phát triển endpoint hỗ trợ WebSocket và streaming real-time"
+  ],
+  "ideas": [
+    "Sử dụng FastAPI để xây dựng serving endpoint cho các mô hình AI/LLM",
+    "Kết hợp Docker và deployment scripts để triển khai API một lệnh",
+    "Xây dựng hệ thống chat real-time kèm theo authentication và persistence"
+  ],
+  "stars": 105777,
+  "starsToday": 80,
+  "language": "Python",
+  "topics": [
+    "python",
+    "json",
+    "openapi",
+    "api",
+    "framework",
+    "async",
+    "pydantic",
+    "json-schema",
+    "fastapi",
+    "rest",
+    "web",
+    "sse",
+    "streaming",
+    "websockets"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2026-12-27T12:30:54.942Z"
+}

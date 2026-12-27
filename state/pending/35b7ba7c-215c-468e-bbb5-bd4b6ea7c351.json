@@ -1,0 +1,23 @@
+{
+  "id": "35b7ba7c-215c-468e-bbb5-bd4b6ea7c351",
+  "repo": "garrytan/gbrain",
+  "url": "https://github.com/garrytan/gbrain",
+  "category": "AI Agent/Automation",
+  "summary": "Một hệ não bộ agent AI opinionated cho OpenClaw/Hermes, thiết kế để tự động hóa và điều phối các tác vụ thông minh.",
+  "usecases": [
+    "Tự động hóa quy trình phát triển phần mềm và quản lý code.",
+    "Dịch vụ trợ lý AI tự quản lý nhiều agent song song.",
+    "Tích hợp vào hệ thống nội bộ để thực hiện tác vụ dựa trên lệnh tự nhiên."
+  ],
+  "ideas": [
+    "Nền tảng cho các công cụ tự viết code và review code bằng AI.",
+    "Assistant cá nhân tự hành theo lịch trình và ngữ cảnh.",
+    "Triển khai agent phi tập trung cho IoT hoặc edge devices."
+  ],
+  "stars": 34846,
+  "starsToday": 163,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-27T12:30:54.942Z"
+}
