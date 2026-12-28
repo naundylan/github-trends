@@ -1,0 +1,30 @@
+{
+  "id": "9c3f87fa-292d-421f-988c-fa4147202f2d",
+  "repo": "Companion-Inc/feynman",
+  "url": "https://github.com/Companion-Inc/feynman",
+  "category": "AI Agent/Automation",
+  "summary": "Feynman là agente AI mã nguồn mở dùng để tự động hóa nghiên cứu, tìm tài liệu từ ArXiv và hỗ trợ lập trình qua CLI.",
+  "usecases": [
+    "Tự động tìm và tổng hợp các bài báo khoa học mới nhất từ ArXiv",
+    "Giúp viết code và giải quyết vấn đề lập trình dựa trên yêu cầu nghiên cứu",
+    "Tạo công cụ review literature cho các dự án khoa học hoặc kỹ thuật"
+  ],
+  "ideas": [
+    "Kết hợp với LLM cục bộ để tạo agente nghiên cứu phi tuyến tính",
+    "Sử dụng làm nền tảng cho công cụ báo cáo tiến độ nghiên cứu cho sinh viên",
+    "Mở rộng hỗ trợ cho nhiều ngôn ngữ lập trình và cơ sở dữ liệu nghiên cứu khác"
+  ],
+  "stars": 10804,
+  "starsToday": 238,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agent",
+    "arxiv",
+    "cli",
+    "literature-review",
+    "pi-coding-agent",
+    "research"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-28T10:51:13.033Z"
+}

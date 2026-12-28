@@ -1,0 +1,44 @@
+{
+  "id": "3dc948ff-4d84-41bb-923d-86b0b38ed7ee",
+  "repo": "perspective-dev/perspective",
+  "url": "https://github.com/perspective-dev/perspective",
+  "category": "Data Visualization",
+  "summary": "Thư viện trực quan hóa dữ liệu và phân tích analytics tối ưu cho các tập dữ liệu lớn hoặc streaming, hỗ trợ WebAssembly, React và Apache Arrow.",
+  "usecases": [
+    "Hiển thị dashboard real-time cho dữ liệu lớn trên web",
+    "Tích hợp với Jupyter notebooks để trực quan hóa dữ liệu khoa học và tài chính",
+    "Xây dựng datagrid cho ứng dụng BI với hiệu suất cao trên dữ liệu streaming"
+  ],
+  "ideas": [
+    "Kết hợp với Apache Arrow để tạo real-time analytics dashboard trên edge devices",
+    "Phát triển component tùy chỉnh cho hệ thống monitoring IoT với dữ liệu streaming",
+    "Sử dụng WebAssembly performance để trực quan hóa dữ liệu lớn trực tiếp trong browser mà không cần backend heavy"
+  ],
+  "stars": 12201,
+  "starsToday": 42,
+  "language": "Rust",
+  "topics": [
+    "webassembly",
+    "data-visualization",
+    "real-time",
+    "analytics",
+    "javascript",
+    "python",
+    "bi",
+    "jupyter",
+    "apache-arrow",
+    "business-intelligence",
+    "charts",
+    "dashboard",
+    "datagrid",
+    "duckdb",
+    "pivot-table",
+    "react",
+    "rust",
+    "streaming",
+    "wasm",
+    "web-components"
+  ],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2026-12-28T10:51:13.034Z"
+}

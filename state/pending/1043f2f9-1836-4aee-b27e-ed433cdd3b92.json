@@ -1,0 +1,40 @@
+{
+  "id": "1043f2f9-1836-4aee-b27e-ed433cdd3b92",
+  "repo": "Hacker-Valley-Media/Interceptor",
+  "url": "https://github.com/Hacker-Valley-Media/Interceptor",
+  "category": "AI Agent/Automation",
+  "summary": "Interceptor là một công cụ CLI và MCP server cho phép tự động hóa browser và sử dụng máy tính cho AI agents, hỗ trợ macOS apps và các thiết bị iPhone thật.",
+  "usecases": [
+    "Tự động hóa tác vụ lặp lại trên browser cho AI agents",
+    "Kiểm soát và tương tác với ứng dụng macOS và iPhone từ CLI",
+    "Phát triển và triển khai skills cho AI agents thông qua MCP server"
+  ],
+  "ideas": [
+    "Tích hợp với các LLM phổ biến để thực hiện các tác vụ phức tạp hơn",
+    "Phát triển phiên bản web UI để quản lý các automation tasks",
+    "Tạo marketplace skills cho các tác vụ automation khác nhau"
+  ],
+  "stars": 866,
+  "starsToday": 52,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "ai-tools",
+    "browser-automation",
+    "browser-extension",
+    "browser-use",
+    "agent-skills",
+    "cli",
+    "computer-use",
+    "desktop-automation",
+    "ios",
+    "iphone",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "ui-automation",
+    "workflow-automation"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-28T10:51:13.033Z"
+}

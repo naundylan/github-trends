@@ -1,0 +1,44 @@
+{
+  "id": "774acba8-d39a-47c0-8986-ea1474db3b58",
+  "repo": "ruvnet/ruflo",
+  "url": "https://github.com/ruvnet/ruflo",
+  "category": "AI Agent/Automation",
+  "summary": "Framework AI agent cho phép triển khai các群体 AI đa người chơi, điều phối quy trình tự động và tích hợp các mô hình LLM như Claude Code và Codex.",
+  "usecases": [
+    "Triển khai hệ thống AI tự động hóa cho nghiên cứu khoa học",
+    "Xây dựng bot hỗ trợ tự động cho customer service với bộ nhớ thích nghi",
+    "Tích hợp vào pipeline CI/CD để tự động code review và tạo tài liệu"
+  ],
+  "ideas": [
+    "Kết hợp với đồ họa thời thực để tạo ra các nhân vật game AI tự hành",
+    "Sử dụng trong hệ thống monitoring tự động để self-healing infrastructure",
+    "Phát triển 'AI workforce' cho startup nhỏ tự động hóa tác vụ routine"
+  ],
+  "stars": 85492,
+  "starsToday": 122,
+  "language": "TypeScript",
+  "topics": [
+    "agent-memory",
+    "agent-orchestration",
+    "agentic-ai",
+    "agentic-workflow",
+    "ai-agents",
+    "autonomous-agents",
+    "claude",
+    "claude-code",
+    "codex",
+    "hnsw",
+    "mcp",
+    "mcp-server",
+    "multi-agent",
+    "multi-agent-systems",
+    "plugins",
+    "rvf",
+    "swarm",
+    "swarm-intelligence",
+    "typescript",
+    "vector-search"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-28T10:51:13.033Z"
+}

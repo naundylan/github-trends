@@ -1,0 +1,29 @@
+{
+  "id": "d1bc19f1-66dc-497b-b0be-336e235bc961",
+  "repo": "iptv-org/iptv",
+  "url": "https://github.com/iptv-org/iptv",
+  "category": "Awesome List/Curated Resource",
+  "summary": "iptr là danh sách kênh IPTV công khai từ khắp nơi trên thế giới, cung cấp playlist m3u để xem truyền hình trực tuyến.",
+  "usecases": [
+    "Tạo danh sách phát cho các thiết bị Smart TV hoặc Android TV",
+    "Sử dụng cho phát truyền hình nội bộ trong mạng nội bộ công ty hoặc tổ chức",
+    "Kết hợp với các ứng dụng media player để xem live TV trên nhiều nền tảng"
+  ],
+  "ideas": [
+    "Phát triển ứng dụng web đơn giản để duyệt và tìm kiếm kênh IPTV theo danh mục hoặc quốc gia",
+    "Tích hợp với Plex/Jellyfin để thêm nguồn kênh IPTV tùy chỉnh",
+    "Tạo bot tự động cập nhật và kiểm tra tính hoạt động của các kênh trong danh sách"
+  ],
+  "stars": 147845,
+  "starsToday": 126,
+  "language": "TypeScript",
+  "topics": [
+    "iptv",
+    "m3u",
+    "playlist",
+    "tv",
+    "streams"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-28T10:51:13.033Z"
+}

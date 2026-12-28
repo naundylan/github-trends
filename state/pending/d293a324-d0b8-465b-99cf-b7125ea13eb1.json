@@ -1,0 +1,35 @@
+{
+  "id": "d293a324-d0b8-465b-99cf-b7125ea13eb1",
+  "repo": "DaxPerera/after-effects-mcp",
+  "url": "https://github.com/DaxPerera/after-effects-mcp",
+  "category": "AI Agent/Automation",
+  "summary": "MCP Server cho Adobe After Effects cho phép điều khiển từ xa composition, text, shape, solid và thuộc tính thông qua Model Context Protocol bằng ExtendScript. Dự án kết nối AI assistant với phần mềm đồ họa chuyển động để tự động hóa quy trình chỉnh sửa video.",
+  "usecases": [
+    "Điều khiển After Effects từ xa qua AI assistant để tự động chỉnh sửa văn bản và hình dạng.",
+    "Tự động tạo motion graphics và video dựa trên lệnh ngôn ngữ tự nhiên.",
+    "Tích hợp After Effects vào quy trình sinh nội dung đa phương tiện bằng MCP."
+  ],
+  "ideas": [
+    "Kết hợp với công cụ sinh video AI để tự động tạo hiệu ứng hậu kỳ trong After Effects.",
+    "Xây dựng chỉnh sửa video đa người dùng dựa trên lệnh giọng nói qua MCP.",
+    "Tự động hóa tạo bản dịch phụ đề và motion typography cho video YouTube bằng AI."
+  ],
+  "stars": 1339,
+  "starsToday": 243,
+  "language": "JavaScript",
+  "topics": [
+    "after-effects",
+    "ai",
+    "automation",
+    "javascript",
+    "mcp",
+    "model-context-protocol",
+    "motion-graphics",
+    "nodejs",
+    "remote-control",
+    "typescript",
+    "video-editing"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-28T10:51:13.033Z"
+}
