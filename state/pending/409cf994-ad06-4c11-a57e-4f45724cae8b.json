@@ -1,0 +1,23 @@
+{
+  "id": "409cf994-ad06-4c11-a57e-4f45724cae8b",
+  "repo": "thisnick/agent-wechat",
+  "url": "https://github.com/thisnick/agent-wechat",
+  "category": "Developer Tool",
+  "summary": "Client WeChat mã nguồn mở viết bằng Rust, cung cấp giải pháp desktop, CLI và API kèm hỗ trợ AI agents để tự động hóa và tương tác với WeChat.",
+  "usecases": [
+    "Tự động hóa tin nhắn và quản lý liên hệ WeChat qua CLI",
+    "Tích hợp AI agents để trả lời tin nhắn và phân tích nội dung tự động",
+    "Phát triển ứng dụng desktop tùy chỉnh kết nối với dịch vụ WeChat"
+  ],
+  "ideas": [
+    "Kết hợp với LLM để tạo ra một WeChat assistant tự động phản hồi tin nhắn",
+    "Sử dụng làm nền tảng cho các bot marketing hoặc tự động hóa bán hàng trên WeChat",
+    "Phát triển giao diện quản lý đa nền tảng kết nối với nhiều tài khoản WeChat cùng lúc"
+  ],
+  "stars": 3408,
+  "starsToday": 873,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-28T21:57:58.578Z"
+}

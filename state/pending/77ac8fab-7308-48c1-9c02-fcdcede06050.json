@@ -1,0 +1,42 @@
+{
+  "id": "77ac8fab-7308-48c1-9c02-fcdcede06050",
+  "repo": "anhao/ai-pose-gallery-zh",
+  "url": "https://github.com/anhao/ai-pose-gallery-zh",
+  "category": "AI/LLM",
+  "summary": "Workbench open-source cho nhân vật AI, cung gallery 4-in-1 với 1000 sheet nhân vật 3-view, breakdown trang phục, pose depth, portrait, và tích hợp GPT Image, Gemini, Qwen, Doubao, PixAI cùng ComfyUI Studio, hỗ trợ i18n và triển khai trên Cloudflare.",
+  "usecases": [
+    "Thiết kế nhân vật cho game và animation cần reference pose và đồ costume nhất quán.",
+    "Tạo gallery và展示 character design với format tương thích ComfyUI workflow.",
+    "Hỗ trợ tạo ảnh character thông qua các LLM như GPT, Gemini, Qwen cho dự án AI tạo hình ảnh."
+  ],
+  "ideas": [
+    "Kết hợp pipeline tự động để generate character sheet từ text prompt.",
+    "Phát triển plugin cho IDE để preview character reference trực tiếp.",
+    "Sử dụng dữ liệu gallery để train model pose estimation cá nhân hóa."
+  ],
+  "stars": 12696,
+  "starsToday": 799,
+  "language": "TypeScript",
+  "topics": [
+    "ai-art",
+    "chinese",
+    "cloudflare-pages",
+    "gallery",
+    "i18n",
+    "pose",
+    "reference-images",
+    "static-site",
+    "cloudflare-workers",
+    "comfyui",
+    "openai",
+    "react",
+    "typescript",
+    "character-design",
+    "character-reference",
+    "character-sheet",
+    "gemini",
+    "gpt-image"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-28T21:57:58.578Z"
+}

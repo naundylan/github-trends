@@ -1,0 +1,44 @@
+{
+  "id": "ea2cd7fc-4c7a-436a-8c9f-c22d4e5b2bab",
+  "repo": "HeyPuter/puter",
+  "url": "https://github.com/HeyPuter/puter",
+  "category": "Web Frontend",
+  "summary": "Heuter là một hệ điều hành web mã nguồn mở và tự chủ, cung cấp trải nghiệm desktop tương tác trực tiếp trên trình duyệt với tích hợp lưu trữ đám mây và remote desktop.",
+  "usecases": [
+    "Chạy desktop web thay thế cho hệ điều hành truyền thống",
+    "Quản lý tệp và lưu trữ đám mây thông qua giao diện duyệt web",
+    "Cung cấp remote desktop mà không cần cài đặt phức tạp"
+  ],
+  "ideas": [
+    "Kết nối với nhiều nền tảng cloud storage khác để sync đa nền tảng",
+    "Phát triển plugin chạy ứng dụng native qua WASM",
+    "Sử dụng làm nền tảng giáo dục hoặc hệ thống làm việc chuẩn hóa"
+  ],
+  "stars": 44459,
+  "starsToday": 36,
+  "language": "TypeScript",
+  "topics": [
+    "desktop",
+    "desktop-environment",
+    "osjs",
+    "web-desktop",
+    "webtop",
+    "cloud-os",
+    "web-os",
+    "javascript",
+    "cloud",
+    "os",
+    "remote-desktop",
+    "operating-system",
+    "gui",
+    "cloud-storage",
+    "dropbox",
+    "nas",
+    "storage",
+    "open-source",
+    "puter",
+    "good-first-issue"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-28T21:57:58.578Z"
+}

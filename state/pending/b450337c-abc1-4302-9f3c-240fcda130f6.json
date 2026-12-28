@@ -1,0 +1,31 @@
+{
+  "id": "b450337c-abc1-4302-9f3c-240fcda130f6",
+  "repo": "NVIDIA/warp",
+  "url": "https://github.com/NVIDIA/warp",
+  "category": "Machine Learning",
+  "summary": "Framework Python GPU-accelerated cho simulation, robotics và machine learning, sử dụng CUDA để加速 differentiable programming và tính toán cao tốc cho ML và vật lý.",
+  "usecases": [
+    "Tăng tốc mô phỏng động lực học cho robotics và tự động hóa.",
+    "Huấn luyện model ML với gradient computation nhanh trên GPU.",
+    "Phát triển ứng dụng simulation thời thực cần tốc độ tính toán cao."
+  ],
+  "ideas": [
+    "Kết hợp Warp với Isaac Gym để tạo môi trường simulation mới.",
+    "Sử dụng differentiable programming trong Warp để tối ưu hyperparameter cho ML models.",
+    "Phát triển thư viện wrapper cho ngôn ngữ khác (Rust, Julia) để tận dụng kernel GPU Warp."
+  ],
+  "stars": 8638,
+  "starsToday": 680,
+  "language": "Python",
+  "topics": [
+    "differentiable-programming",
+    "python",
+    "gpu-acceleration",
+    "nvidia",
+    "gpu",
+    "cuda",
+    "nvidia-warp"
+  ],
+  "notePath": "notes/Machine-Learning.md",
+  "createdAt": "2026-12-28T21:57:58.578Z"
+}

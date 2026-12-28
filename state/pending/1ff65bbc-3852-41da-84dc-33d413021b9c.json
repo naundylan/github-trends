@@ -1,0 +1,39 @@
+{
+  "id": "1ff65bbc-3852-41da-84dc-33d413021b9c",
+  "repo": "ZIDAN44/mailcraft",
+  "url": "https://github.com/ZIDAN44/mailcraft",
+  "category": "Desktop App",
+  "summary": "MailCraft là ứng dụng email mã nguồn mở, local-first, viết bằng Rust, cung cấp trải nghiệm tương tự Outlook trên desktop và browser.",
+  "usecases": [
+    "Thay thế Outlook/Local-first email client trên desktop Windows, macOS, Linux.",
+    "Quản lý nhiều tài khoản email IMAP/SMTP với độ riêng tư cao và không phụ thuộc đám mây.",
+    "Sử dụng làm nền tảng cho các ứng dụng email cá nhân hoặc doanh nghiệp tích hợp local-first."
+  ],
+  "ideas": [
+    "Tích hợp tính năng AI tóm tắt và sắp xếp email trong môi trường local-first.",
+    "Phát triển plugin đồng bộ email với hệ thống CRM hoặc calendar nội bộ.",
+    "Nâng cấp khả năng tìm kiếm email nâng cao sử dụng vector search trên dữ liệu local."
+  ],
+  "stars": 512,
+  "starsToday": 38,
+  "language": "Rust",
+  "topics": [
+    "artcraft",
+    "egui",
+    "email",
+    "email-client",
+    "imap",
+    "local-first",
+    "outlook-alternative",
+    "rust",
+    "smtp",
+    "pop3",
+    "mailcraft",
+    "craftapps",
+    "outlook",
+    "ost",
+    "pst"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-28T21:57:58.578Z"
+}

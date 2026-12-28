@@ -1,0 +1,34 @@
+{
+  "id": "a82cdb07-ab7a-4759-9a1f-6c231536438a",
+  "repo": "UCSLabs/mailcraft",
+  "url": "https://github.com/UCSLabs/mailcraft",
+  "category": "Desktop App",
+  "summary": "MailCraft là ứng dụng mail, lịch và liên hệ mã nguồn mở viết bằng Rust, tương thích Microsoft 365, Outlook.com và IMAP, mang lại giải pháp email riêng tư và cao hiệu suất.",
+  "usecases": [
+    "Thay thế Outlook cho người dùng muốn kiểm soát dữ liệu hoàn toàn",
+    "Quản lý mail và lịch làm việc cho doanh nghiệp ưu tiên bảo mật",
+    "Tích hợp với dịch vụ email IMAP/SMTP đa nền tảng"
+  ],
+  "ideas": [
+    "Chuyển giao diện sang native desktop qua Tauri hoặc Electron",
+    "Thêm tính năng AI tổng hợp email và prioritize tin nhắn",
+    "Phát triển phiên bản mobile nhờ codebase Rust chung"
+  ],
+  "stars": 1376,
+  "starsToday": 32,
+  "language": "Rust",
+  "topics": [
+    "calendar",
+    "egui",
+    "email-client",
+    "imap",
+    "mcp",
+    "microsoft-graph",
+    "outlook",
+    "rust",
+    "smtp",
+    "wasm"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-28T21:57:58.578Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2b7dcba7-747e-4d5e-a6df-360c19e6454b",
+  "repo": "HeyPuter/everything",
+  "url": "https://github.com/HeyPuter/everything",
+  "category": "Web Frontend",
+  "summary": "Dự án mã nguồn mở dùng JavaScript để tái tạo các ứng dụng sản phẩm như Photoshop, Office, CAD và spreadsheet trực tiếp trên web, mục tiêu thay thế phần mềm desktop truyền thống.",
+  "usecases": [
+    "Thay thế Adobe Photoshop và Illustrator bằng phiên bản web",
+    "Cung cấp môi trường spreadsheet và tài liệu office trực tuyến",
+    "Công cụ CAD nhẹ chạy trên trình duyệt"
+  ],
+  "ideas": [
+    "Kết hợp với các framework AI để tạo đồ họa tự động thông qua lệnh văn bản",
+    "Triển khai làm plugin cho VS Code hoặc Figma để mở rộng khả năng tạo thiết kế",
+    "Xây dựng môi trường học tập trực tiếp cho sinh viên thiết kế và lập trình web"
+  ],
+  "stars": 16048,
+  "starsToday": 2780,
+  "language": "JavaScript",
+  "topics": [
+    "adobe",
+    "office",
+    "photoshop",
+    "cad",
+    "spreadsheet",
+    "saas",
+    "microsoft"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-28T21:57:58.578Z"
+}

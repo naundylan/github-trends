@@ -1,0 +1,33 @@
+{
+  "id": "2393a806-e397-4e71-a38d-c45728bea276",
+  "repo": "pmndrs/postprocessing",
+  "url": "https://github.com/pmndrs/postprocessing",
+  "category": "Developer Tool",
+  "summary": "Thư viện post-processing cho three.js, cung cấp các hiệu ứng ảnh và lọc thời thực cho đồ họa 3D trên web.",
+  "usecases": [
+    "Tạo hiệu ứng ánh sáng và màu sắc động cho các scène 3D trên website.",
+    "Xử lý hậu kỳ ảnh trong các ứng dụng trực quan hóa dữ liệu 3D.",
+    "Phát triển game web hoặc trải nghiệm tương tác cần hiệu ứng thị giác nâng cao."
+  ],
+  "ideas": [
+    "Kết hợp với AI để tự động tạo hiệu ứng post-processing dựa trên phong cách nghệ thuật.",
+    "Xây dựng một UI điều khiển cho phép người dùng điều chỉnh các tham số hiệu ứng trong thời gian chạy.",
+    "Sử dụng thư viện này trong các trải nghiệm AR/VR trên web để tăng tính thựcisme."
+  ],
+  "stars": 3228,
+  "starsToday": 25,
+  "language": "JavaScript",
+  "topics": [
+    "post-processing",
+    "image-effects",
+    "real-time",
+    "webgl",
+    "image-processing",
+    "three-js",
+    "effects",
+    "composer",
+    "2d-filter-effects"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-28T21:57:58.578Z"
+}
