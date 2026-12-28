@@ -1,0 +1,34 @@
+{
+  "id": "793aee7b-7adc-4deb-a3a4-43a6b6b5ce55",
+  "repo": "huggingface/funes",
+  "url": "https://github.com/huggingface/funes",
+  "category": "AI Agent/Automation",
+  "summary": "Hệ thống bộ nhớ bền vững và có thể tìm kiếm cho các phiên làm việc của agent AI, giúp lưu trữ và truy xuất ngữ cảnh trước đó. Viết bằng Rust, hỗ trợ MCP và các framework agent phổ biến.",
+  "usecases": [
+    "Lưu nhật ký tương tác của agent code để tiếp tục công việc sau khi khởi động lại",
+    "Truy xuất ngữ cảnh cuộc trò chuyện trước đó cho trợ lý AI cá nhân"
+  ],
+  "ideas": [
+    "Kết hợp với LanceDB để tìm kiếm vector bộ nhớ agent quy mô lớn",
+    "Xây dựng dashboard trực quan hóa lịch sử suy luận của agent theo thời gian"
+  ],
+  "stars": 1681,
+  "starsToday": 287,
+  "language": "Rust",
+  "topics": [
+    "agent-memory",
+    "claude-code",
+    "codex",
+    "lance",
+    "llm-agents",
+    "mcp",
+    "rust",
+    "ai-agents",
+    "hermes",
+    "pi",
+    "claude",
+    "antigravity"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-28T00:34:33.253Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "f4718591-c6e2-4ebd-9289-7d62ce58b36b",
+  "repo": "HeyPuter/everything",
+  "url": "https://github.com/HeyPuter/everything",
+  "category": "Web Frontend",
+  "summary": "Dự án mã nguồn mở tái tạo và cung cấp toàn bộ phần mềm thế giới từ đầu, bao gồm giải pháp thay thế cho Adobe, Office, Photoshop, CAD và spreadsheet.",
+  "usecases": [
+    "Thay thế các gói phần mềm văn phòng thương mại trong môi trường web.",
+    "Cung cấp khả năng tạo và chỉnh sửa tài liệu, bảng tính và đồ họa trực tiếp trên trình duyệt.",
+    "Dùng làm nền tảng SaaS mã nguồn mở cho doanh nghiệp và cá nhân."
+  ],
+  "ideas": [
+    "Kết hợp AI để tự động hóa tạo nội dung, thiết kế và xử lý dữ liệu trong ứng dụng.",
+    "Phát triển ứng dụng di động đồng bộ với phiên web để làm việc trên mọi thiết bị.",
+    "Thêm tính năng多人 real-time collaboration cho chỉnh sửa tài liệu cùng lúc."
+  ],
+  "stars": 14446,
+  "starsToday": 1529,
+  "language": "JavaScript",
+  "topics": [
+    "adobe",
+    "office",
+    "photoshop",
+    "cad",
+    "spreadsheet",
+    "saas",
+    "microsoft"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-28T00:34:33.253Z"
+}

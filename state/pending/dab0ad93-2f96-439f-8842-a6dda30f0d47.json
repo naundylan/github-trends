@@ -1,0 +1,31 @@
+{
+  "id": "dab0ad93-2f96-439f-8842-a6dda30f0d47",
+  "repo": "NVIDIA/warp",
+  "url": "https://github.com/NVIDIA/warp",
+  "category": "Machine Learning",
+  "summary": "Warp là framework Python cho phép tính trên GPU cao tốc cho mô hình hóa vật lý, mô phỏng robot học và học máy, với khả năng lập trình phân biệt (differentiable programming) trực tiếp trên CUDA.",
+  "usecases": [
+    "Mô phỏng động lực học học cho robotics trong môi trường thực thời.",
+    "Huấn luyện các mô hình học máy có thể phân biệt với tốc độ GPU.",
+    "Tối ưu hóa mô phỏng vật lý cho ứng dụng AI như tự động xe lái."
+  ],
+  "ideas": [
+    "Kết hợp Warp với LLM để tạo hệ thống điều khiển robot bằng ngôn ngữ tự nhiên.",
+    "Sử dụng Warp tạo dữ liệu tổng hợp cho training mô hình thị giác máy tính trong môi trường ảo.",
+    "Xây dựng nền tảng mô phỏng đa vật thể cho nghiên cứu AI về tương tác vật lý."
+  ],
+  "stars": 8070,
+  "starsToday": 230,
+  "language": "Python",
+  "topics": [
+    "differentiable-programming",
+    "python",
+    "gpu-acceleration",
+    "nvidia",
+    "gpu",
+    "cuda",
+    "nvidia-warp"
+  ],
+  "notePath": "notes/Machine-Learning.md",
+  "createdAt": "2026-12-28T00:34:33.253Z"
+}

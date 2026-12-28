@@ -1,0 +1,42 @@
+{
+  "id": "ce0b8e5e-d277-45e0-bae3-70d9179d91af",
+  "repo": "serhii-londar/open-source-mac-os-apps",
+  "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Một danh sách tổng hợp các ứng dụng mã nguồn mở cho macOS, giúp người dùng khám phá và sử dụng phần mềm chất lượng trên hệ điều hành Apple.",
+  "usecases": [
+    "Phát triển viên tìm kiếm app/app thay thế phần mềm trả phí cho macOS",
+    "Người dùng macOS khám phá các công cụ mã nguồn mở theo lĩnh vực thiết kế, productivity",
+    "Học tập và tham gia đóng góp dự án qua Hacktoberfest hoặc cải thiện documentation"
+  ],
+  "ideas": [
+    "Xây dựng web app tìm kiếm tương tác và lọc theo danh mục, license hoặc ngôn ngữ",
+    "Tạo desktop app lightweight hiển thị danh sách với khả năng bookmark và đánh giá",
+    "Tích hợp với GitHub API để tự động cập nhật danh sách mới nhất định kỳ"
+  ],
+  "stars": 52654,
+  "starsToday": 82,
+  "language": "JavaScript",
+  "topics": [
+    "macos",
+    "mac",
+    "macosx",
+    "apps",
+    "applications",
+    "awesome-list",
+    "opensource",
+    "open-source",
+    "awesome",
+    "swift",
+    "objective-c",
+    "javascript",
+    "python",
+    "ruby",
+    "c",
+    "c-plus-plus",
+    "macos-application",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2026-12-28T00:34:33.253Z"
+}

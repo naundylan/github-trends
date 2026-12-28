@@ -1,0 +1,40 @@
+{
+  "id": "00f14ecd-9209-4f25-a7de-649184261130",
+  "repo": "anhao/ai-pose-gallery-zh",
+  "url": "https://github.com/anhao/ai-pose-gallery-zh",
+  "category": "AI/LLM",
+  "summary": "Workbench tham khảo nhân vật AI mã nguồn mở, kết hợp thư viện ảnh nhân vật, tư thế, trang phục và chân dung với các mô hình sinh ảnh như GPT Image, Gemini, ComfyUI. Hỗ trợ nhiều ngôn ngữ và triển khai trên Cloudflare Pages/Workers.",
+  "usecases": [
+    "Tham khảo thiết kế nhân vật cho game và hoạt hình",
+    "Tạo prompt và pose chuẩn cho sinh ảnh AI ComfyUI/Stable Diffusion"
+  ],
+  "ideas": [
+    "Kết hợp với LLM để sinh tự động bộ mô tả nhân vật từ ảnh tham khảo",
+    "Xây dựng sàn trao đổi template nhân vật AI giữa các nhà thiết kế"
+  ],
+  "stars": 11976,
+  "starsToday": 492,
+  "language": "TypeScript",
+  "topics": [
+    "ai-art",
+    "chinese",
+    "cloudflare-pages",
+    "gallery",
+    "i18n",
+    "pose",
+    "reference-images",
+    "static-site",
+    "cloudflare-workers",
+    "comfyui",
+    "openai",
+    "react",
+    "typescript",
+    "character-design",
+    "character-reference",
+    "character-sheet",
+    "gemini",
+    "gpt-image"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-28T00:34:33.253Z"
+}

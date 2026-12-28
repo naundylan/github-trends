@@ -1,0 +1,23 @@
+{
+  "id": "586a773e-c460-4a88-9487-4d8e01ae43a5",
+  "repo": "hexgrad/kokoro",
+  "url": "https://github.com/hexgrad/kokoro",
+  "category": "AI/LLM",
+  "summary": "Mô hình Text-to-speech (TTS) nhẹ với 82M tham số, cho phép chuyển đổi văn bản thành giọng nói chất lượng cao, được triển khai và phổ biến qua JavaScript/Hugging Face.",
+  "usecases": [
+    "Tích hợp TTS vào ứng dụng web và bot thoại cho trải nghiệm người dùng tự nhiên",
+    "Sử dụng trong game hoặc ứng dụng di động để tạo giọng đọc động và đa ngôn ngữ",
+    "Triển khai trên các thiết bị edge nhờ kích thước nhẹ cho real-time speech synthesis"
+  ],
+  "ideas": [
+    "Kết hợp với các mô hình AI khác để tạo ra các nhân vật thoại có biểu cảm và cá nhân hóa",
+    "Phát triển nền tảng TTS đa ngôn ngữ với Kokoro làm lõi nhẹ và dễ dàng mở rộng",
+    "Sử dụng cho ứng dụng offline trên thiết bị có tài nguyên hạn chế như Raspberry Pi hoặc microcontroller"
+  ],
+  "stars": 11108,
+  "starsToday": 34,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-28T00:34:33.253Z"
+}

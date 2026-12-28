@@ -1,0 +1,33 @@
+{
+  "id": "11ea6b42-21fc-4c5c-b32e-ab5642168dd2",
+  "repo": "ccch1mneyyy/dsh-TUI",
+  "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+  "category": "CLI Tool",
+  "summary": "Plugin TUI cho terminal DSH, cung cấp giao diện người dùng terminal hiệu suất cao với chú chú pixel đáng yêu và tương tác chuột mượt mà, có thể cài đặt một lệnh qua npm.",
+  "usecases": [
+    "Tăng tốc quy trình làm việc terminal cho các AI coding agent như Claude Code hoặc DeepSeek Harness",
+    "Cung cấp phản hồi trực quan và tương tác trong các môi trường phát triển terminal",
+    "Làm làm việc nhẹ và hiện đại cho các terminal monitoring hoặc debugging sessions"
+  ],
+  "ideas": [
+    "Mở rộng chủ đề và hoạt ảnh tùy chỉnh ngoài chú whale để phù hợp với phong cách terminal cá nhân",
+    "Kết hợp với các plugin khác để tạo trải nghiệm IDE-like hoàn toàn trong terminal",
+    "Sử dụng làm nền tảng cho các ứng dụng CLI tương tác hoặc game dựa trên terminal"
+  ],
+  "stars": 9824,
+  "starsToday": 40,
+  "language": "TypeScript",
+  "topics": [
+    "claude-code",
+    "coding-agent",
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "ink",
+    "react",
+    "terminal",
+    "tui"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-28T00:34:33.253Z"
+}

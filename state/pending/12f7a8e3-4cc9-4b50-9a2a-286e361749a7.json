@@ -1,0 +1,29 @@
+{
+  "id": "12f7a8e3-4cc9-4b50-9a2a-286e361749a7",
+  "repo": "goldmansachs/gs-quant",
+  "url": "https://github.com/goldmansachs/gs-quant",
+  "category": "Developer Tool",
+  "summary": "gs-quant là bộ công cụ Python cho lượng tử tài chính, cho phép phát triển chiến lược giao dịch, quản lý rủi ro và giá sản phẩm phái biến với tích hợp dữ liệu tài chính.",
+  "usecases": [
+    "Phát triển và backtest chiến lược giao dịch tự động trên các sàn tài chính.",
+    "Tính toán giá và quản lý rủi ro cho sản phẩm phái biến (derivatives).",
+    "Tích hợp dữ liệu thị trường thời thực vào mô hình phân tích tài chính."
+  ],
+  "ideas": [
+    "Tự động hóa báo cáo rủi ro cho công ty đầu tư xuất kết quả gs-quant sang BI tools.",
+    "Xây dựng bot giao dịch cá nhân hóa dựa trên tín hiệu tài chính real-time và rủi ro cá nhân.",
+    "Kết hợp gs-quant với blockchain tạo sản phẩm tài chính phi tập trung (DeFi) có quản lý rủi ro minh bạch."
+  ],
+  "stars": 15188,
+  "starsToday": 156,
+  "language": "Python",
+  "topics": [
+    "gs-quant",
+    "goldman-sachs",
+    "risk-management",
+    "trading-strategies",
+    "derivatives"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-28T00:34:33.253Z"
+}
