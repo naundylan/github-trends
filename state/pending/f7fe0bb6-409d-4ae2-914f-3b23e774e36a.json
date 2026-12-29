@@ -1,0 +1,31 @@
+{
+  "id": "f7fe0bb6-409d-4ae2-914f-3b23e774e36a",
+  "repo": "MatthewPDingle/GTOpen",
+  "url": "https://github.com/MatthewPDingle/GTOpen",
+  "category": "AI/LLM",
+  "summary": "GTOpen là solver poker mã nguồn mở triển khai CFR (Counter-Factual Regret) cho lý thuyết trò chơi tối ưu, hỗ trợ giải bài postflop heads-up và preflop multiway kèm UI web không cần cài đặt.",
+  "usecases": [
+    "Phân tích và nghiên cứu chiến thuật poker chuyên nghiệp",
+    "Xây dựng bot poker tự động dựa trên giải pháp GTO",
+    "Hỗ trợ đào tạo người chơi thông qua việc phân tích lỗi so với chiến thuật tối ưu"
+  ],
+  "ideas": [
+    "Kết hợp dữ liệu chơi thật để tinh chỉnh mô hình CFR",
+    "Triển khai trên ứng dụng mobile để người chơi sử dụng trực tiếp",
+    "Mở rộng solver cho các biến thể poker khác như Omaha hoặc Short Deck"
+  ],
+  "stars": 244,
+  "starsToday": 25,
+  "language": "Python",
+  "topics": [
+    "cfr",
+    "cuda",
+    "game-theory",
+    "gto",
+    "poker",
+    "poker-solver",
+    "rust"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}

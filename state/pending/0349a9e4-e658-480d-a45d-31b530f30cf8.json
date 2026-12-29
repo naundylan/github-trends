@@ -1,0 +1,44 @@
+{
+  "id": "0349a9e4-e658-480d-a45d-31b530f30cf8",
+  "repo": "EthanYoQ/Pagekin",
+  "url": "https://github.com/EthanYoQ/Pagekin",
+  "category": "AI/LLM",
+  "summary": "Pagekin là phần mềm viết tiểu thuyết AI miễn phí và mã nguồn mở cho Windows và macOS. Nó hỗ trợ lên kế hoạch, theo dõi plot, nhân vật và ẩn dụ để tạo tác phẩm dài, kèm续写, sửa đổi và cho phép cấu hình mô hình AI tự chọn.",
+  "usecases": [
+    "Viết tiểu thuyết dài và web novel với hỗ trợ AI liên tục",
+    "Quản lý plot, nhân vật và ẩn dụ cho các dự án sáng tạo lớn",
+    "Sử dụng AI cục bộ mà không cần dữ liệu đám mây để bảo vệ quyền tác giả"
+  ],
+  "ideas": [
+    "Kết hợp voice input để phát âm chương mới bằng giọng nói",
+    "Tích hợp xuất bản sang định dạng ebook hoặc serialization trực tiếp",
+    "Tạo plugin cho các trình soạn thảo văn bản phổ biến để viết AI-assisted trong công cụ ưa thích"
+  ],
+  "stars": 3936,
+  "starsToday": 122,
+  "language": "TypeScript",
+  "topics": [
+    "ai-writing",
+    "electron",
+    "fiction-writing",
+    "local-first",
+    "novel-writing",
+    "ollama",
+    "creative-writing",
+    "long-form-fiction",
+    "worldbuilding",
+    "ai-novel",
+    "ai-writing-assistant",
+    "chinese",
+    "deepseek",
+    "desktop-app",
+    "openai",
+    "webnovel",
+    "novel-writing-software",
+    "pagekin",
+    "writing-software",
+    "writing-tools"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}

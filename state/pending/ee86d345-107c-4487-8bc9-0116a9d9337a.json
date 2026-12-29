@@ -1,0 +1,23 @@
+{
+  "id": "ee86d345-107c-4487-8bc9-0116a9d9337a",
+  "repo": "zalify/offdesk",
+  "url": "https://github.com/zalify/offdesk",
+  "category": "AI Agent/Automation",
+  "summary": "Offdesk là nền tảng self-hosted chạy đội ngũ AI Agents trên máy tính cá nhân. Nó tích hợp Claude Code, Codex và Antigravity để tự động hóa phát triển phần mềm và các tác vụ tự động, toàn bộ dữ liệu kiểm soát tại địa phương.",
+  "usecases": [
+    "Tự động hóa quy trình phát triển phần mềm như code review và sinh code trên local",
+    "Triển khai đội ngũ AI Agents cho quản lý dự án hoặc tự động hóa quy trình nghiệp vụ",
+    "Nghiên cứu và phát triển agent AI tùy chỉnh với kiểm soát dữ liệu hoàn toàn"
+  ],
+  "ideas": [
+    "Kết hợp vector database để agent có memory dài hạn giữa các phiên làm việc",
+    "Phát triển dashboard theo dõi tiến độ và hiệu suất của các agent",
+    "Tạo marketplace các skill hoặc prompt pack cho các agent Offdesk"
+  ],
+  "stars": 606,
+  "starsToday": 107,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}

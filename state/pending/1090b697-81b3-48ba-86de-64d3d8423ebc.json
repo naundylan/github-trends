@@ -1,0 +1,36 @@
+{
+  "id": "1090b697-81b3-48ba-86de-64d3d8423ebc",
+  "repo": "BytePioneer-AI/codex-host",
+  "url": "https://github.com/BytePioneer-AI/codex-host",
+  "category": "AI Agent/Automation",
+  "summary": "Giao diện đồ họa cấp Codex cho tự động hóa đa tác nhân, hỗ trợ giao phối chéo, hội thoại nhóm và cộng tác trên nhiều máy.",
+  "usecases": [
+    "Quản lý và điều khiển các tác nhân AI cho các dự án lập trình phức tạp qua giao diện đồ họa.",
+    "Cho phép tác nhân làm việc cùng nhau trên các máy tính khác nhau, chia sẻ tác vụ và kết quả qua mạng.",
+    "Tạo và quản lý các cuộc hội thoại nhóm giữa các tác nhân AI để tự động hóa quy trình phát triển phần mềm."
+  ],
+  "ideas": [
+    "Kết hợp với mô hình LLM cục bộ để tạo ra 'phòng làm việc AI' cá nhân có khả năng tự viết và sửa code.",
+    "Phát triển plugin cho VS Code để giao tiếp trực tiếp với codex-host từ editor.",
+    "Sử dụng cho các quy trình CI/CD phức tạp thông qua nhiều tác nhân đồng thời."
+  ],
+  "stars": 4647,
+  "starsToday": 78,
+  "language": "TypeScript",
+  "topics": [
+    "claude-code",
+    "codex",
+    "codex-desktop",
+    "pi-agent",
+    "codex-host",
+    "codexhost",
+    "agent-orchestration",
+    "ai-coding",
+    "antigravity",
+    "coding-agent",
+    "group-chat",
+    "multi-agent"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}

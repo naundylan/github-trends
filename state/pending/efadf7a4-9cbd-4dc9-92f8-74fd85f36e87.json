@@ -1,0 +1,23 @@
+{
+  "id": "efadf7a4-9cbd-4dc9-92f8-74fd85f36e87",
+  "repo": "herdrdev/herdr-app",
+  "url": "https://github.com/herdrdev/herdr-app",
+  "category": "Desktop App",
+  "summary": "Ứng dụng desktop mã nguồn mở viết bằng Rust, cung cấp giao diện đồ họa cho các tính năng liên quan đến herdr.",
+  "usecases": [
+    "Quản lý các dự án hoặc dịch vụ cục bộ thông qua giao diện đồ họa",
+    "Theo dõi và kiểm soát các quy trình nền trên hệ điều hành",
+    "Cung cấp thay thế trực quan cho các công cụ dòng lệnh"
+  ],
+  "ideas": [
+    "Tích hợp giám sát tài nguyên hệ thống theo thời gian thực",
+    "Hỗ trợ đa nền tảng (Windows, macOS, Linux) mượt mà",
+    "Cho phép tùy chỉnh giao diện và shortcuts để tối ưu hóa quy trình làm việc"
+  ],
+  "stars": 4449,
+  "starsToday": 30,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}

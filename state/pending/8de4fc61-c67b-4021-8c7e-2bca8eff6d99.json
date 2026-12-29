@@ -1,0 +1,32 @@
+{
+  "id": "8de4fc61-c67b-4021-8c7e-2bca8eff6d99",
+  "repo": "codeforreal1/compressO",
+  "url": "https://github.com/codeforreal1/compressO",
+  "category": "Desktop App",
+  "summary": "compressO là ứng dụng mã nguồn mở免费 dùng để nén video, ảnh và âm thanh thành kích thước nhỏ nhất, hỗ trợ Mac, Windows, Linux dựa trên Tauri và TypeScript.",
+  "usecases": [
+    "Giảm kích thước file média để lưu trữ và truyền tải nhanh hơn",
+    "Nén file cho mục đích web hoặc upload với giới hạn dung lượng",
+    "Tối ưu hóa bộ nhớ và băng thông cho dự án phát triển phần mềm"
+  ],
+  "ideas": [
+    "Tích hợp với dịch vụ đám mây để tự động nén khi upload",
+    "Thêm hỗ trợ định dạng nén hiện đại như WebP/AVIF cho web optimization",
+    "Phát triển plugin cho IDE để nén tài nguyên trực tiếp trong môi trường phát triển"
+  ],
+  "stars": 5236,
+  "starsToday": 23,
+  "language": "TypeScript",
+  "topics": [
+    "rust",
+    "tauri",
+    "typescript",
+    "ffmpeg",
+    "image-processing",
+    "v",
+    "video",
+    "vite"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}

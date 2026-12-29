@@ -1,0 +1,23 @@
+{
+  "id": "6cfd5944-3c15-4181-9fe5-87a99af4b3cf",
+  "repo": "tobi/qmd",
+  "url": "https://github.com/tobi/qmd",
+  "category": "CLI Tool",
+  "summary": "CLI tìm kiếm cục bộ cho tài liệu, cơ sở kiến thức và ghi chú, cho phép truy cập nhanh mà không cần kết nối mạng.",
+  "usecases": [
+    "Tìm kiếm nội dung trong các file tài liệu cục bộ",
+    "Quản lý và truy xuất thông tin từ các bộ ghi chú cá nhân",
+    "Tích hợp vào quy trình phát triển để tìm code snippets nhanh"
+  ],
+  "ideas": [
+    "Tự động index nhiều định dạng file (PDF, Markdown, code)",
+    "Kết hợp với LLM cục bộ để trả lời câu hỏi dựa trên nội dung tìm được",
+    "Phát triển plugin cho terminal và VS Code để truy cập nhanh"
+  ],
+  "stars": 32403,
+  "starsToday": 48,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "257a6cab-28f8-46fa-b5fc-acbea95d16f0",
+  "repo": "liabru/matter-js",
+  "url": "https://github.com/liabru/matter-js",
+  "category": "Game Engine",
+  "summary": "Matter.js là động cơ vật lý 2D cho web, cho phép mô phỏng các cơ thể cứng và tạo tương tác vật lý trong ứng dụng trình duyệt và game.",
+  "usecases": [
+    "Phát triển game 2D có vật lý thựcistic",
+    "Tạo các tương tác và animation dựa trên vật lý cho web",
+    "Dùng trong giáo dục và demo khoa học về cơ học"
+  ],
+  "ideas": [
+    "Kết hợp Matter.js với WebGL để tăng hiệu suất hiển thị",
+    "Xây dựng editor vật lý trực quan trong trình duyệt",
+    "Sử dụng trong thực tế tăng reality (AR) trên web"
+  ],
+  "stars": 18893,
+  "starsToday": 28,
+  "language": "JavaScript",
+  "topics": [
+    "physics",
+    "javascript",
+    "rigid-bodies",
+    "web",
+    "canvas",
+    "physics-engine"
+  ],
+  "notePath": "notes/Game-Engine.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}

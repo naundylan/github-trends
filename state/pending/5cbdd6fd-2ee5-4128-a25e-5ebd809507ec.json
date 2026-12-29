@@ -1,0 +1,27 @@
+{
+  "id": "5cbdd6fd-2ee5-4128-a25e-5ebd809507ec",
+  "repo": "jgraph/drawio",
+  "url": "https://github.com/jgraph/drawio",
+  "category": "Web Frontend",
+  "summary": "draw.io là trình soạn thảo đồ họa trực tiếp trên trình duyệt dựa trên JavaScript để tạo và chỉnh sửa đồ họa, luồng làm việc và biểu đồ đa dạng.",
+  "usecases": [
+    "Vẽ sơ đồ luồng làm việc (flowchart) cho báo cáo hoặc tài liệu dự án",
+    "Tạo biểu đồ kiến trúc hệ thống cho kỹ sư phần mềm",
+    "Dùng trong giáo dục hoặc làm việc nhóm để trực diện vẽ ý tưởng trên trình duyệt"
+  ],
+  "ideas": [
+    "Tích hợp với công cụ quản lý dự án như Jira hoặc Notion để xuất đồ họa trực tiếp",
+    "Thêm khả năng hợp tác thời gian thực cho nhiều người cùng sửa biểu đồ",
+    "Phát triển thư viện component nhúng vào ứng dụng nội bộ để vẽ diagram tùy chỉnh"
+  ],
+  "stars": 10110,
+  "starsToday": 20,
+  "language": "JavaScript",
+  "topics": [
+    "diagram",
+    "javascript",
+    "whiteboard"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-29T21:43:59.419Z"
+}
