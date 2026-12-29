@@ -1,0 +1,44 @@
+{
+  "id": "cf6bc9b5-0a03-46e2-8c5c-0e642116708a",
+  "repo": "coreyhaines31/marketingskills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "category": "AI Agent/Automation",
+  "summary": "Marketingskills là bộ kỹ năng tiếp thị (CRO, viết bản sao, SEO, phân tích) được thiết kế cho các agent AI như Claude, cho phép tự động hóa tăng trưởng và tối ưu hóa nội dung.",
+  "usecases": [
+    "Tự động kiểm tra SEO và tạo chiến lược từ khóa cho websites.",
+    "Thử nghiệm A/B và biến thể bản sao tăng tỷ lệ chuyển đổi qua agent AI.",
+    "Báo cáo analytics tăng trưởng và đánh giá hiệu quả chiến dịch."
+  ],
+  "ideas": [
+    "Kết hợp với APIs dữ liệu truy cập để điều chỉnh marketing theo thời gian thực.",
+    "Xây dựng nền tảng SaaS bán các kỹ năng agent như micro-services.",
+    "Điều chỉnh kỹ năng cho các domaine ngoài marketing như viết thuyết phục cho giáo dục hoặc fundraising."
+  ],
+  "stars": 69308,
+  "starsToday": 327,
+  "language": "JavaScript",
+  "topics": [
+    "claude",
+    "codex",
+    "marketing",
+    "agent-skills",
+    "ai-agents",
+    "ai-seo",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "content-marketing",
+    "conversion-rate-optimization",
+    "copywriting",
+    "cursor",
+    "email-marketing",
+    "generative-engine-optimization",
+    "growth-marketing",
+    "marketing-automation",
+    "saas-marketing",
+    "seo",
+    "skill-md"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-29T14:30:19.180Z"
+}

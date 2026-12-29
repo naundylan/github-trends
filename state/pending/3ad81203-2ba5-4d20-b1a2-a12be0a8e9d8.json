@@ -1,0 +1,43 @@
+{
+  "id": "3ad81203-2ba5-4d20-b1a2-a12be0a8e9d8",
+  "repo": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "category": "AI/LLM",
+  "summary": "Raea cho phép người dùng truyền lệnh cho AI tạo video, đồ họa chuyển động, 3D và game bằng React/TypeScript, render trên GPU riêng với Rust + Bevy trên macOS, Linux và Windows.",
+  "usecases": [
+    "Tạo video và motion graphics bằng prompt AI",
+    "Phát triển game 3D và interactivity từ mô tả văn bản",
+    "Render đồ họa trên GPU cá nhân cho các dự án creative"
+  ],
+  "ideas": [
+    "Kết hợp với Claude Code để tự động tạo asset game từ text prompt",
+    "Tạo nền tảng AI tạo video cho nhà sản xuất nội dung",
+    "Cho phép render real-time 3D scenes từ mô tả văn bản"
+  ],
+  "stars": 7207,
+  "starsToday": 222,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu",
+    "motion-graphics",
+    "react",
+    "rust",
+    "typescript",
+    "video-editing",
+    "3d",
+    "ai-agents",
+    "ai-video",
+    "linux",
+    "macos",
+    "motion-design",
+    "video-rendering",
+    "wgpu",
+    "windows"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-29T14:30:19.180Z"
+}

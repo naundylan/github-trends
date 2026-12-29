@@ -1,0 +1,27 @@
+{
+  "id": "33ba5580-fdce-4009-9180-1659ece672d9",
+  "repo": "remotion-dev/remotion",
+  "url": "https://github.com/remotion-dev/remotion",
+  "category": "Developer Tool",
+  "summary": "Thư viện TypeScript cho phép tạo video lập trình bằng React, render và xuất video trực tiếp từ mã nguồn trên trình duyệt và Node.js.",
+  "usecases": [
+    "Tự động sinh video quảng cáo hoặc giới thiệu sản phẩm từ dữ liệu và template React.",
+    "Tạo video minh họa dữ liệu động cho báo cáo và bài giảng trực tuyến.",
+    "Sinh video release notes hoặc hướng dẫn sử dụng từ các thay đổi trong kho code."
+  ],
+  "ideas": [
+    "Kết hợp với mô hình AI để viết script video tự động rồi render bằng Remotion.",
+    "Xây dựng nền tảng SaaS cho phép khách hàng tùy chỉnh video qua giao diện web kéo thả.",
+    "Tích hợp vào pipeline CI/CD để tự động tạo video demo mỗi khi có bản phát hành mới."
+  ],
+  "stars": 82249,
+  "starsToday": 214,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "video",
+    "javascript"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-29T14:30:19.180Z"
+}

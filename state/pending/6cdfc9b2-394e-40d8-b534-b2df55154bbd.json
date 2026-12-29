@@ -1,0 +1,36 @@
+{
+  "id": "6cdfc9b2-394e-40d8-b534-b2df55154bbd",
+  "repo": "physicsdolphin/nv-uefi-unlocker",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "category": "Security/Pentest",
+  "summary": "Cong cu Rust unlocker UEFI truoc driver de thao tac mo khoa tinh nang GPU NVIDIA, ho tro cac series RTX 20/30/40 va GTX 16 tren Windows, Linux va Hackintosh.",
+  "usecases": [
+    "Mo khoa cac tinh nang GPU NVIDIA bi khoa tren Hackintosh va he dieu chinh tuy chinh.",
+    "Nghien cuu va phan tich firmware UEFI/GPU de toi uu hieu suat tinh toan.",
+    "Tich hop vao cac moi truong da nang cap can ho tro do hoa cao voi phan cung cu/hien tai."
+  ],
+  "ideas": [
+    "Phat triển script tu dong patch firmware UEFI cho cac dong GPU khac.",
+    "Ket hop voi cac du an bao mat phan cang de phan tich vecto tan cong vao GPU.",
+    "Tao giao dien do hoa de visualize trang thai unlock va hieu suat sau khi patch."
+  ],
+  "stars": 4032,
+  "starsToday": 452,
+  "language": "Rust",
+  "topics": [
+    "ada",
+    "ampere",
+    "gpu-unlock",
+    "nv-uefi-unlocker",
+    "nvidia-gpu",
+    "rebar",
+    "tensor",
+    "tpc",
+    "turing",
+    "linux",
+    "uefi",
+    "windows"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-29T14:30:19.180Z"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "5c9a0a60-afea-40d7-8ddf-f4e2469d4ece",
+  "repo": "google/langextract",
+  "url": "https://github.com/google/langextract",
+  "category": "AI/LLM",
+  "summary": "Thư viện Python sử dụng LLM để trích xuất thông tin có cấu trúc từ văn bản phi cấu trúc, kèm theo grounding nguồn và trực quan hóa tương tác.",
+  "usecases": [
+    "Trích xuất dữ liệu có cấu trúc từ báo cáo văn bản, email hoặc tài liệu nghiên cứu",
+    "Hỗ trợ phân tích và tổng hợp thông tin từ nhiều nguồn văn bản với nguồn gốc rõ ràng",
+    "Tích hợp vào pipeline dữ liệu để tự động điền cơ sở dữ liệu từ tài liệu tự nhiên"
+  ],
+  "ideas": [
+    "Kết hợp với Gemini API để tạo công cụ tự động viết tóm tắt và trích xuất ý chính từ các cuộc họp",
+    "Phát triển module schema tùy chỉnh cho phép người dùng định nghĩa loại thông tin cần trích xuất",
+    "Sử dụng visualizer để tạo biểu đồ tương tác về độ tin cậy và phân tán thông tin được trích xuất"
+  ],
+  "stars": 40091,
+  "starsToday": 122,
+  "language": "Python",
+  "topics": [
+    "llm",
+    "nlp",
+    "python",
+    "gemini-ai",
+    "information-extration",
+    "large-language-models",
+    "structured-data",
+    "gemini",
+    "gemini-api",
+    "gemini-flash",
+    "gemini-pro"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-29T14:30:19.181Z"
+}

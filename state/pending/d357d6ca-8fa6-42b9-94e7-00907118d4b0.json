@@ -1,0 +1,42 @@
+{
+  "id": "d357d6ca-8fa6-42b9-94e7-00907118d4b0",
+  "repo": "bytedance/deer-flow",
+  "url": "https://github.com/bytedance/deer-flow",
+  "category": "AI Agent/Automation",
+  "summary": "Deer-flow là một framework SuperAgent mã nguồn mở cho phép tự nghiên cứu, viết code và tạo ra các dự án phức tạp trong thời gian dài, sử dụng các cặp bo móc, bộ nhớ, công cụ và các agent phụ để xử lý các tác vụ từ vài phút đến vài giờ.",
+  "usecases": [
+    "Tự động hóa nghiên cứu và tạo báo cáo về chủ đề phức tạp.",
+    "Sinh code và scaffolding dự án phần mềm qua nhiều bước liên tục.",
+    "Tự động hóa tác vụ đa bước liên dụng công cụ và phối hợp giữa các agent."
+  ],
+  "ideas": [
+    "Kết hợp với LLMs cục bộ để tạo agent riêng tư hoạt động offline.",
+    "Mở rộng ra các agent chuyên về lĩnh vực nhất định như nghiên cứu pháp lý hoặc phân tích tài chính.",
+    "Sử dụng bộ nhớ dài hạn để agent học hỏi qua nhiều phiên phiên."
+  ],
+  "stars": 87353,
+  "starsToday": 448,
+  "language": "Python",
+  "topics": [
+    "agent",
+    "agentic",
+    "agentic-framework",
+    "agentic-workflow",
+    "ai",
+    "ai-agents",
+    "deep-research",
+    "langchain",
+    "langgraph",
+    "llm",
+    "multi-agent",
+    "nodejs",
+    "podcast",
+    "python",
+    "langmanus",
+    "typescript",
+    "harness",
+    "superagent"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-29T14:30:19.180Z"
+}
