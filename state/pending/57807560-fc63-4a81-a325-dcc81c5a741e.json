@@ -1,0 +1,42 @@
+{
+  "id": "57807560-fc63-4a81-a325-dcc81c5a741e",
+  "repo": "2hjaito/davish",
+  "url": "https://github.com/2hjaito/davish",
+  "category": "Desktop App",
+  "summary": "Ứng dụng SSH nhẹ với giao diện giống hệ điều hành, cho phép quản lý server trên macOS, Windows, Linux, Android và iOS mà không cần cài đặt gì trên server.",
+  "usecases": [
+    "Quản lý và giám sát server homelab từ mọi thiết bị kết nối",
+    "Terminal SSH thay thế với UI trực quan cho sysadmin và DevOps",
+    "Truy cập an toàn server qua mobile khi di động"
+  ],
+  "ideas": [
+    "Tích hợp trực tiếp với Prometheus/Grafana cho dashboard monitoring trong UI",
+    "Thêm hỗ trợ SFTP file transfer kéo-thả trong ứng dụng",
+    "Phát triển plugin kết nối với các dịch vụ cloud management như AWS SSM"
+  ],
+  "stars": 964,
+  "starsToday": 26,
+  "language": "Go",
+  "topics": [
+    "devops",
+    "linux",
+    "server-monitor",
+    "ssh",
+    "ssh-client",
+    "server-management",
+    "terminal",
+    "golang",
+    "sftp",
+    "android",
+    "homelab",
+    "ios",
+    "macos",
+    "self-hosted",
+    "svelte",
+    "sysadmin",
+    "wails",
+    "windows"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}

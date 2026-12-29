@@ -1,0 +1,23 @@
+{
+  "id": "3a9b71fe-e1c0-474d-b239-94e076b3e537",
+  "repo": "zts212653/clowder-ai",
+  "url": "https://github.com/zts212653/clowder-ai",
+  "category": "AI Agent/Automation",
+  "summary": "Dự án sử dụng Go để xây dựng các đội AI có cấu trúc, tập trung vào hard rails và soft power, cho phép tạo ra các agent có nhiệmission chung và tương tác có tổ chức.",
+  "usecases": [
+    "Xây dựng các workflow đa agent cho tự động hóa doanh nghiệp",
+    "Prototyping nhanh các hệ thống AI có tương tác phức tạp",
+    "Quản lý và phối hợp các agent AI trong các dự án nghiên cứu"
+  ],
+  "ideas": [
+    "Hệ thống trợ lý AI phối hợp cho gia đình thông minh",
+    "Cơ sở dữ liệu phân tán cho các agent AI học tập cộng đồng",
+    "Plataform tự động hóa nghiên cứu khoa học dựa trên agent"
+  ],
+  "stars": 4527,
+  "starsToday": 26,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}

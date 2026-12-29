@@ -1,0 +1,44 @@
+{
+  "id": "2784225a-28ed-4f10-b19c-497701b13924",
+  "repo": "nilres/OpenECraft",
+  "url": "https://github.com/nilres/OpenECraft",
+  "category": "Desktop App",
+  "summary": "Trình biên tập CAE mã nguồn mở cho thiết kế điện, tạo sơ đồ mạch, bản vẽ panel 3D và báo cáo, viết bằng Rust và chạy trên desktop hoặc qua WebAssembly.",
+  "usecases": [
+    "Thiết kế sơ đồ mạch điện cho hệ thống tự động hóa và PLC",
+    "Tạo bản vẽ panel 3D cho dự án điều khiển công nghiệp",
+    "Phát triển nhanh các dự án điện công nghiệp với định dạng mã nguồn mở và tùy chỉnh"
+  ],
+  "ideas": [
+    "Kết hợp với phần mềm mô phỏng PLC để kiểm tra logic mạch trước khi sản xuất",
+    "Phát triển plugin cho CAD hiện có (AutoCAD, FreeCAD) để nhập/xuất OpenECraft",
+    "Tạo API tự động hóa tạo bản vẽ từ dữ liệu đầu vào cho quy trình sản xuất"
+  ],
+  "stars": 304,
+  "starsToday": 17,
+  "language": "Rust",
+  "topics": [
+    "cad",
+    "cae",
+    "egui",
+    "electrical-cad",
+    "eplan",
+    "plc",
+    "wasm",
+    "3d",
+    "control-panel",
+    "ecad",
+    "electrical-engineering",
+    "iec-60617",
+    "industrial-automation",
+    "mcp",
+    "mcp-server",
+    "panel-layout",
+    "rust",
+    "schematic",
+    "schematic-editor",
+    "wiring-diagram"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}

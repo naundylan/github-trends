@@ -1,0 +1,30 @@
+{
+  "id": "59cc7b4f-0dc2-4ec4-9f74-012cba5432d1",
+  "repo": "Companion-Inc/feynman",
+  "url": "https://github.com/Companion-Inc/feynman",
+  "category": "AI Agent/Automation",
+  "summary": "Trình tự tự nghiên cứu AI mã nguồn mở tự động hóa đánh giá tài liệu, tổng hợp bài báo arXiv và hỗ trợ lập trình cho quy trình nghiên cứu.",
+  "usecases": [
+    "Automating academic literature reviews and research paper summarization.",
+    "Assisting with code generation and debugging in research contexts.",
+    "Streamlining research workflows via CLI integration with AI models for citation and topic exploration."
+  ],
+  "ideas": [
+    "Integrate with personal knowledge bases for customized research assistance.",
+    "Add multi-modal support for images and tables extracted from research papers.",
+    "Enable collaborative mode where multiple agents research different aspects of a topic simultaneously."
+  ],
+  "stars": 10937,
+  "starsToday": 228,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agent",
+    "arxiv",
+    "cli",
+    "literature-review",
+    "pi-coding-agent",
+    "research"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}

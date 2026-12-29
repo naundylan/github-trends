@@ -1,0 +1,40 @@
+{
+  "id": "1cc0d187-7d47-4e54-8d52-1b79d4b1c40a",
+  "repo": "Hacker-Valley-Media/Interceptor",
+  "url": "https://github.com/Hacker-Valley-Media/Interceptor",
+  "category": "AI Agent/Automation",
+  "summary": "Nền tảng tự động hóa điều khiển trình duyệt và máy tính cho AI agents, hỗ trợ phiên bản trình duyệt đã đăng nhập, ứng dụng macOS native và tự động hóa iPhone thật qua CLI và MCP server.",
+  "usecases": [
+    "Automating web-based workflows and UI testing for AI-powered applications.",
+    "Controlling real iOS devices from CLI for mobile app testing and automation.",
+    "Enabling AI agents to interact with web services, fill forms, and extract data from browsers securely."
+  ],
+  "ideas": [
+    "Combine with vision models to enable 'human-in-the-loop' browser automation.",
+    "Add encryption and privacy features for sensitive session handling.",
+    "Extend support to headless Chrome/Firefox automation for CI/CD pipelines."
+  ],
+  "stars": 882,
+  "starsToday": 45,
+  "language": "TypeScript",
+  "topics": [
+    "ai-agents",
+    "ai-tools",
+    "browser-automation",
+    "browser-extension",
+    "browser-use",
+    "agent-skills",
+    "cli",
+    "computer-use",
+    "desktop-automation",
+    "ios",
+    "iphone",
+    "macos",
+    "mcp",
+    "mcp-server",
+    "ui-automation",
+    "workflow-automation"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}

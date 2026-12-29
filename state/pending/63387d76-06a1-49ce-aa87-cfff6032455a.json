@@ -1,0 +1,41 @@
+{
+  "id": "63387d76-06a1-49ce-aa87-cfff6032455a",
+  "repo": "Panniantong/Agent-Reach",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "category": "AI Agent/Automation",
+  "summary": "Cung cấp cho AI agent khả năng nhìn và tìm kiếm toàn bộ internet, hỗ trợ đọc và tìm kiếm Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu qua CLI duy nhất không cần phí API.",
+  "usecases": [
+    "AI agents tự động thu thập và phân tích dữ liệu từ mạng xã hội Twitter, Reddit để nghiên cứu xu hướng.",
+    "Tự động hóa trích xuất transcript YouTube và nội dung Bilibili cho nghiên cứu hoặc tạo nội dung.",
+    "Giúp AI agent tương tác với GitHub theo dõi repository và issues mà không cần chi phí API."
+  ],
+  "ideas": [
+    "Kết hợp với Claude Code hoặc Cursor để tạo AI developer tự động tìm tài liệu, ví dụ và giải quyết bugs bằng cách quét internet.",
+    "Xây dựng dashboard tổng hợp xu hướng từ nhiều nền tảng (Twitter, Reddit, Bilibili) điều khiển bằng giọng nói hoặc lệnh tự nhiên.",
+    "Sử dụng agent này để theo dõi và báo cáo các repository open source đang nóng trên GitHub và Bilibili cùng lúc."
+  ],
+  "stars": 129005,
+  "starsToday": 2232,
+  "language": "Python",
+  "topics": [
+    "agent-infrastructure",
+    "ai-agent",
+    "ai-search",
+    "automation",
+    "bilibili",
+    "claude-code",
+    "cli",
+    "cursor",
+    "free-api",
+    "llm-tools",
+    "mcp",
+    "python",
+    "reddit-scraper",
+    "twitter-scraper",
+    "web-scraper",
+    "xiaohongshu",
+    "youtube-transcript"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}

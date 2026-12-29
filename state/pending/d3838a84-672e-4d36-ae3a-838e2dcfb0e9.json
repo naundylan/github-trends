@@ -1,0 +1,36 @@
+{
+  "id": "d3838a84-672e-4d36-ae3a-838e2dcfb0e9",
+  "repo": "supermosh/supermosh.github.io",
+  "url": "https://github.com/supermosh/supermosh.github.io",
+  "category": "Web Frontend",
+  "summary": "Cho phép datamosh và tạo hiệu ứng glitch video trực tiếp trên trình duyệt sử dụng TypeScript, mang đến trải nghiệm video editing và tạo nghệ thuật algorithmic không cần phần mềm bên ngoài.",
+  "usecases": [
+    "Tạo hiệu ứng glitch cho video nhạc và nội dung mạng xã hội",
+    "Thử nghiệm thuật toán sửa đổi video trong thời gian thực cho mục đích sáng tạo",
+    "Chia sẻ nhanh các effect datamosh qua URL mà không cần cài đặt"
+  ],
+  "ideas": [
+    "Kết hợp WebGL để render video effect real-time trên GPU",
+    "Phát triển thành plugin cho các nền tảng biên tập video online",
+    "Sử dụng cho livestream tạo hiệu ứng tức thời kèm audio visualizer"
+  ],
+  "stars": 568,
+  "starsToday": 17,
+  "language": "TypeScript",
+  "topics": [
+    "datamosh",
+    "video",
+    "browser",
+    "video-editing",
+    "video-editing-software",
+    "datamoshing",
+    "glitch",
+    "glitch-art",
+    "glitch-effect",
+    "generative-art",
+    "art",
+    "algorithmic-art"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}

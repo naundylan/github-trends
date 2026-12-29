@@ -1,0 +1,23 @@
+{
+  "id": "463d14a4-2993-463f-8f2c-77dcc0537658",
+  "repo": "LootJunkieAzza/NVForever",
+  "url": "https://github.com/LootJunkieAzza/NVForever",
+  "category": "Game Engine",
+  "summary": "Dự án tái tạo lại engine game Fallout: New Vegas bằng Rust, nhằm hiện đại hóa mã nguồn, cải thiện hiệu suất và tận dụng tính năng bảo mật memory của Rust.",
+  "usecases": [
+    "Preservation và modding cho các game cổ điển",
+    "Học tập phát triển game hiện đại với Rust",
+    "Xây dựng game RPG hoặc open-world tùy chỉnh từ đầu"
+  ],
+  "ideas": [
+    "Tích hợp engine với các renderer hiện đại như wgpu hoặc Vulkan",
+    "Phát triển phiên bản cross-platform cho mobile và desktop",
+    "Tạo cộng đồng modding mở rộng nội dung game New Vegas"
+  ],
+  "stars": 555,
+  "starsToday": 23,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Game-Engine.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}

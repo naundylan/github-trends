@@ -1,0 +1,41 @@
+{
+  "id": "994d3d7b-6f62-470d-9bc4-84fbb4986165",
+  "repo": "rahilp/second-brain-cloudflare",
+  "url": "https://github.com/rahilp/second-brain-cloudflare",
+  "category": "AI/LLM",
+  "summary": "Lớp bộ nhớ AI tập trung cho phép lưu trữ dữ liệu một lần và truy cập từ các công cụ AI như Claude, ChatGPT, Cursor thông qua MCP, chạy trên Cloudflare Workers miễn phí.",
+  "usecases": [
+    "Tổng hợp kiến thức cá nhân và tái sử dụng ngữ cảnh giữa các ứng dụng AI",
+    "Tích hợp với Claude/ChatGPT cho trải nghiệm liên tục trên mọi thiết bị",
+    "Self-hosted knowledge base cho đội ngũ phát triển phần mềm"
+  ],
+  "ideas": [
+    "Kết hợp với Obsidian plugin để đồng bộ ghi chú local với cloud memory",
+    "Tạo dashboard cá nhân hiển thị metrics truy cập và tìm kiếm semantic",
+    "Phát triển mobile client cho iOS Shortcuts tương tác với memory layer"
+  ],
+  "stars": 1086,
+  "starsToday": 43,
+  "language": "TypeScript",
+  "topics": [
+    "ai-memory",
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "cloudflare",
+    "cloudflare-workers",
+    "d1",
+    "mcp",
+    "model-context-protocol",
+    "personal-knowledge-management",
+    "second-brain",
+    "semantic-search",
+    "typescript",
+    "vectorize",
+    "workers",
+    "ios-shortcuts",
+    "obsidian-plugin"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-29T05:29:24.010Z"
+}
