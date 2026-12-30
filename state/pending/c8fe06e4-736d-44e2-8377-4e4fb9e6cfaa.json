@@ -1,0 +1,43 @@
+{
+  "id": "c8fe06e4-736d-44e2-8377-4e4fb9e6cfaa",
+  "repo": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "category": "AI/LLM",
+  "summary": "Engine cho phép AI tạo ra video, đồ họa chuyển động, 3D và game bằng TypeScript, Solid và Three.js, render trên GPU riêng.",
+  "usecases": [
+    "AI tạo tự động video và motion graphics từ text prompt",
+    "Trình render 3D và game nhanh trên GPU cá nhân cho các dự án indie",
+    "Tích hợp với Claude Code hoặc các agent AI để generate assets tương tác"
+  ],
+  "ideas": [
+    "Kết hợp với WebGPU để render trực tiếp trên browser mà không cần cài đặt",
+    "Tạo plugin cho Blender/Solid để AI generate và render ngay trong workflow đồ họa",
+    "Phát triển nền tảng AI tạo game nơi người dùng chỉ cần mô tả và engine tự động build scene/assets"
+  ],
+  "stars": 8740,
+  "starsToday": 1575,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu",
+    "motion-graphics",
+    "react",
+    "rust",
+    "typescript",
+    "video-editing",
+    "3d",
+    "ai-agents",
+    "ai-video",
+    "linux",
+    "macos",
+    "motion-design",
+    "video-rendering",
+    "wgpu",
+    "windows"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-30T21:09:45.871Z"
+}

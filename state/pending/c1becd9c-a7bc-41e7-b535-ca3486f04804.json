@@ -1,0 +1,38 @@
+{
+  "id": "c1becd9c-a7bc-41e7-b535-ca3486f04804",
+  "repo": "usememos/memos",
+  "url": "https://github.com/usememos/memos",
+  "category": "Note-taking/Knowledge Management",
+  "summary": "Memos là ứng dụng ghi chú self-hosted mã nguồn mở, lưu trữ tư duy theo thời gian thực với cơ sở dữ liệu SQLite, giúp người dùng kiểm soát dữ liệu cá nhân và tùy chọn nội dung riêng tư hoặc chia sẻ.",
+  "usecases": [
+    "Ghi chép tư duy cá nhân và theo dõi timeline hàng ngày",
+    "Lưu trữ ghi chú với self-hosted, tuân thủ riêng dữ liệu",
+    "Chia sẻ công khai hoặc cộng tác qua instance memos cá nhân"
+  ],
+  "ideas": [
+    "Tích hợp calendar tạo timeline tư duy hàng ngày",
+    "Export markdown/PDF cho publishing hoặc lưu trữ dài hạn",
+    "Phát triển mobile client đồng bộ với instance self-hosted"
+  ],
+  "stars": 65389,
+  "starsToday": 31,
+  "language": "Go",
+  "topics": [
+    "react",
+    "go",
+    "sqlite",
+    "markdown",
+    "self-hosted",
+    "note-taking",
+    "memo",
+    "docker",
+    "microblog",
+    "foss",
+    "own-your-data",
+    "notes",
+    "open-source",
+    "timeline"
+  ],
+  "notePath": "notes/Note-taking-Knowledge-Management.md",
+  "createdAt": "2026-12-30T21:09:45.872Z"
+}

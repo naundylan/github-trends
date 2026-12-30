@@ -1,0 +1,33 @@
+{
+  "id": "e0fa63e3-4e77-49b4-a34d-ebe159cdfbbb",
+  "repo": "psf/black",
+  "url": "https://github.com/psf/black",
+  "category": "Developer Tool",
+  "summary": "Python code formatter tự động tuân theo PEP 8, loại bỏ tranh cãi về phong cách code.",
+  "usecases": [
+    "Định dạng tự động trong CI/CD để duy trì đồng nhất code",
+    "Cấu hình pre-commit hook để kiểm tra code trước khi commit",
+    "Tích hợp với IDE/Code editor để format trên-the-fly"
+  ],
+  "ideas": [
+    "Tự động kết hợp với Black formatter trong template project Python mới",
+    "Sử dụng Black làm chuẩn cơ bản để xây dựng linter tùy chỉnh cho team",
+    "Kết hợp với pre-commit để tự động format và review code trong quy trình mở PR"
+  ],
+  "stars": 42368,
+  "starsToday": 8,
+  "language": "Python",
+  "topics": [
+    "python",
+    "code",
+    "formatter",
+    "codeformatter",
+    "gofmt",
+    "yapf",
+    "autopep8",
+    "pre-commit-hook",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-30T21:09:45.872Z"
+}

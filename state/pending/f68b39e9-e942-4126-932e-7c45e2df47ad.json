@@ -1,0 +1,34 @@
+{
+  "id": "f68b39e9-e942-4126-932e-7c45e2df47ad",
+  "repo": "ai-dynamo/dynamo",
+  "url": "https://github.com/ai-dynamo/dynamo",
+  "category": "AI/LLM",
+  "summary": "Dynamo là framework phục vụ inference LLM phân tán trên quy mô dữ liệu trung tâm, tối ưu hóa hiệu suất và khả năng mở rộng trên Kubernetes.",
+  "usecases": [
+    "Phục vụ model LLM lớn cho nhiều ứng dụng khách cùng lúc trên datacenter.",
+    "Tối ưu hóa throughput và latency cho inference tensor trong sản xuất.",
+    "Tích hợp với Kubernetes để quản lý tài nguyên inference động."
+  ],
+  "ideas": [
+    "Kết hợp với edge devices để inference phân tán toàn bộ.",
+    "Tạo dashboard monitoring real-time cho các inference workload.",
+    "Hỗ trợ multiple LLM providers dưới cùng một framework."
+  ],
+  "stars": 8799,
+  "starsToday": 8,
+  "language": "Rust",
+  "topics": [
+    "diffusion",
+    "disaggregated-serving",
+    "kubernetes",
+    "llm-inference",
+    "omni",
+    "routing-engine",
+    "rust",
+    "sglang",
+    "tensorrt-llm",
+    "vllm"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-30T21:09:45.872Z"
+}

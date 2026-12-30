@@ -1,0 +1,44 @@
+{
+  "id": "7ea9f947-bb84-437e-b9ec-41cb120a45e8",
+  "repo": "go-gost/gost",
+  "url": "https://github.com/go-gost/gost",
+  "category": "Networking",
+  "summary": "Gói tunnel/m proxy đa protocol viết bằng Go, hỗ trợ SSH, SOCKS, HTTP/2, QUIC, gRPC và reverse proxy.",
+  "usecases": [
+    "Tạo tunnel an toàn để truy cập nội bộ từ bên ngoài (như ngrok)",
+    "Chuyển tiếp proxy SSH/SOCKS5 cho ứng dụng qua firewall",
+    "Hỗ trợ đa protocol QUIC/HTTP/3, gRPC cho ứng dụng cần low latency"
+  ],
+  "ideas": [
+    "Triển khai như lightweight thay thế cho ngrok cho internal services",
+    "Sử dụng tunnel kết nối database hoặc service nội bộ an toàn qua mạng công cộng",
+    "Kết hợp với DNS-over-HTTPS để tạo mạng riêng ảo (VPN) cá nhân"
+  ],
+  "stars": 8138,
+  "starsToday": 8,
+  "language": "Go",
+  "topics": [
+    "http",
+    "https",
+    "websocket",
+    "http2",
+    "quic",
+    "http3",
+    "shadowsocks",
+    "kcp",
+    "golang",
+    "tuntap",
+    "tunnel",
+    "dns",
+    "ssh",
+    "dtls",
+    "reverse-proxy",
+    "grpc",
+    "socks5",
+    "icmp-tunnel",
+    "socks4a",
+    "tun2socks"
+  ],
+  "notePath": "notes/Networking.md",
+  "createdAt": "2026-12-30T21:09:45.872Z"
+}

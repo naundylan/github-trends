@@ -1,0 +1,26 @@
+{
+  "id": "d9428893-7001-48e7-95ac-5808864d3568",
+  "repo": "EveryInc/compound-engineering-plugin",
+  "url": "https://github.com/EveryInc/compound-engineering-plugin",
+  "category": "Developer Tool",
+  "summary": "Compound Engineering plugin là tiện ích mở rộng cho các công cụ AI code, cung cấp các tính năng lập trình nâng cao cho Claude Code, Codex và Cursor.",
+  "usecases": [
+    "Tự động hóa việc viết code và review cho dự án phần mềm.",
+    "Giúp lập trình viên tạo ra các plugin/customization nhanh cho các công cụ AI code.",
+    "Tăng năng suất phát triển bằng cách tích hợp các quy trình engineering vào luồng làm việc AI."
+  ],
+  "ideas": [
+    "Phát triển thêm tính năng debug và testing tự động cho code do AI tạo.",
+    "Tích hợp với CI/CD pipeline cho các dự án AI code.",
+    "Mở API cho phép các bên thứ ba tùy chỉnh các quy trình engineering."
+  ],
+  "stars": 26590,
+  "starsToday": 6,
+  "language": "TypeScript",
+  "topics": [
+    "compound",
+    "engineering"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-30T21:09:45.872Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "e3962bf7-2f13-461f-a2f0-6915c1440e30",
+  "repo": "huanfeng/WindInput",
+  "url": "https://github.com/huanfeng/WindInput",
+  "category": "Desktop App",
+  "summary": "WindInput là một IME mã nguồn mở nhẹweight và nhanh chóng viết bằng Rust, chuyên hỗ trợ các phương án五笔 và mã bảng cho nhập Chinese, chạy trên Windows, macOS và Linux.",
+  "usecases": [
+    "Sử dụng các lược đồ五笔 hoặc mã bảng tùy chỉnh để nhập Chinese nhanh trên desktop Linux",
+    "Thay thế IME mặc định trên macOS/Windows bằng một phương án nhẹweight và có thể tùy chỉnh",
+    "Triển khai và đồng bộ cấu hình cá nhân hóa IME across nhiều hệ điều hành"
+  ],
+  "ideas": [
+    "Kết hợp lớp gợi ý được hỗ trợ bởi AI trên top của IME để tăng tốc độ nhập từ",
+    "Xây dựng quản lý cấu hình đám mây để cài đặt liền mạch trên các thiết bị",
+    "Tạo bộ điều khiển trực quan cho bản đồ Wubi/code table"
+  ],
+  "stars": 2252,
+  "starsToday": 86,
+  "language": "Rust",
+  "topics": [
+    "ime",
+    "tsf",
+    "wubi",
+    "windinput",
+    "input-method",
+    "macos",
+    "rust",
+    "fcitx5",
+    "linux-input"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-30T21:09:45.872Z"
+}
