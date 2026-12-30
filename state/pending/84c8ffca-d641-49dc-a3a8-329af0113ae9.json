@@ -1,0 +1,23 @@
+{
+  "id": "84c8ffca-d641-49dc-a3a8-329af0113ae9",
+  "repo": "zerx-lab/FluxDown",
+  "url": "https://github.com/zerx-lab/FluxDown",
+  "category": "Desktop App",
+  "summary": "Trình quản lý tải xuống đa nền tảng dùng Rust, hỗ trợ HTTP/FTP/BitTorrent và luồng HLS/DASH, tích hợp trình duyệt, giao diện đẹp, tốc độ cực cao, miễn phí vĩnh viễn, không quảng cáo.",
+  "usecases": [
+    "Tải xuống nhanh các file lớn qua HTTP/FTP hoặc BitTorrent/magnet link trên desktop.",
+    "Phát luồng trực tiếp (streaming) các video HLS/DASH mà không cần ứng dụng bên ngoài.",
+    "Tích hợp vào trình duyệt để quản lý tải xuống xuyên suốt giữa browser và ứng dụng desktop."
+  ],
+  "ideas": [
+    "Tích hợp với hệ điều hành để tự động bắt đầu tải khi phát hiện URL trong clipboard.",
+    "Phát triển plugin cho trình duyệt để chuyển đổi luồng HLS/DASH thành file download một cách mượt mà.",
+    "Sử dụng AI để tối ưu hóa tốc độ tải dựa trên điều kiện mạng và lịch sử tải trước."
+  ],
+  "stars": 7159,
+  "starsToday": 139,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}

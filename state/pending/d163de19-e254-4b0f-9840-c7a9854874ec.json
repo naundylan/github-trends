@@ -1,0 +1,23 @@
+{
+  "id": "d163de19-e254-4b0f-9840-c7a9854874ec",
+  "repo": "togg53192-cmd/jailbreaks",
+  "url": "https://github.com/togg53192-cmd/jailbreaks",
+  "category": "AI/LLM",
+  "summary": "Danh sách tổng hợp các jailbreak cho mô hình AI, dùng để nghiên cứu và phân tích các phương pháp bypass hệ thống LLM.",
+  "usecases": [
+    "Nghiên cứu an ninh LLM để phát hiện và vá lỗ hổng prompt injection",
+    "Phát triển bộ phòng thủ tự động dựa trên các kỹ thuật jailbreak đã biết",
+    "Giáo dục và đào tạo về bảo mật cho các nhà phát triển AI"
+  ],
+  "ideas": [
+    "Xây dựng bảng điều khiển trực quan để theo dõi và phân loại các jailbreak theo độ nguy hiểm",
+    "Tích hợp vào pipeline CI/CD để kiểm tra an ninh LLM tự động",
+    "Tạo bộ dữ liệu huấn luyện cho mô hình phát hiện prompt injection"
+  ],
+  "stars": 32350,
+  "starsToday": 1158,
+  "language": "",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}

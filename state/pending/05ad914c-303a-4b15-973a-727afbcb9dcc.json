@@ -1,0 +1,43 @@
+{
+  "id": "05ad914c-303a-4b15-973a-727afbcb9dcc",
+  "repo": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "category": "AI Agent/Automation",
+  "summary": "Firecrawl là nền tảng cơ sở hạ tầng kiến thức giúp các AI agent truy cập và trích xuất dữ liệu từ web, kết nối với thư viện Alexandria để cung cấp dữ liệu thực tế cho các ứng dụng AI.",
+  "usecases": [
+    "Trích xuất dữ liệu cấu trúc từ website cho training và fine-tuning các model AI",
+    "Tích hợp dữ liệu web real-time vào chatbot và AI agent để cung cấp thông tin cập nhật",
+    "Tự động hóa thu thập và làm sạch web data cho báo cáo nghiên cứu và thị trường"
+  ],
+  "ideas": [
+    "Kết hợp với RAG (Retrieval-Augmented Generation) để cải thiện accuracy câu trả lời có nguồn tham chiếu",
+    "Xây dựng marketplace dữ liệu web cho các nhà phát triển AI để mua bán dữ liệu chuyên biệt",
+    "Tạo tự động hóa competitive intelligence cho doanh nghiệp theo dõi đối thủ và xu hướng"
+  ],
+  "stars": 225862,
+  "starsToday": 504,
+  "language": "TypeScript",
+  "topics": [
+    "ai",
+    "crawler",
+    "markdown",
+    "scraper",
+    "html-to-markdown",
+    "llm",
+    "scraping",
+    "web-crawler",
+    "ai-scraping",
+    "webscraping",
+    "web-scraping",
+    "web-data",
+    "web-data-extraction",
+    "ai-agents",
+    "data-extraction",
+    "ai-crawler",
+    "ai-search",
+    "web-scraper",
+    "web-search"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}

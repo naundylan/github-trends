@@ -1,0 +1,44 @@
+{
+  "id": "01f6e090-af68-4af6-9846-15a6a8afb934",
+  "repo": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "category": "AI/LLM",
+  "summary": "Công cụ cho phép chạy và huấn luyện các mô hình LLM và diffusion cục bộ, hỗ trợ GGUF, MLX, Qwen, DeepSeek, Gemma, FLUX và nhiều định dạng khác để tự chủ AI.",
+  "usecases": [
+    "Phân tích viên dữ liệu và nhà nghiên cứu có thể huấn luyện mô hình LLM riêng trên máy tính cục bộ mà không cần cloud expensive.",
+    "Phát triển ứng dụng AI chatbot hoặc text-to-image với latency thấp bằng cách sử dụng các format model nhẹ như GGUF/MLX.",
+    "Cho phép hobbyist và startup thử nghiệm các model mới như Qwen4 hoặc DeepSeek-V4.1 trên hardware tiêu chuẩn."
+  ],
+  "ideas": [
+    "Triển khai local AI assistant trên máy cá nhân có khả năng reasoning và code generation mà không cần API key.",
+    "Kết hợp reinforcement learning để tạo các agent tự học trong môi trường cục bộ để tùy chỉnh hành vi.",
+    "Phát triển ứng dụng image-generation real-time cho người dùng cuối bằng FLUX model trên GPU tiêu chuẩn."
+  ],
+  "stars": 85829,
+  "starsToday": 154,
+  "language": "Python",
+  "topics": [
+    "fine-tuning",
+    "llama",
+    "llms",
+    "gemma",
+    "unsloth",
+    "llm",
+    "deepseek",
+    "text-to-speech",
+    "tts",
+    "qwen",
+    "agent",
+    "openai",
+    "reinforcement-learning",
+    "self-hosted",
+    "ui",
+    "image-generation",
+    "stable-diffusion",
+    "chatgpt",
+    "ai",
+    "python"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}

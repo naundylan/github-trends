@@ -1,0 +1,34 @@
+{
+  "id": "d6a8ee48-2b5b-47cd-8199-771434ee35c2",
+  "repo": "DietrichGebert/ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "category": "Developer Tool",
+  "summary": "Công cụ giúp AI agent viết code theo phong cách YAGNI, tối ưu bằng cách không viết code thừa, giống như 'lười biêt' nhất của các senior dev.",
+  "usecases": [
+    "Tối ưu hóa tác vụ của AI agent trong phát triển software, giảm lượng code sinh ra",
+    "Giúp agent tập trung vào các tính năng cốt lõi và tránh code thừa",
+    "Tích hợp vào quy trình làm việc team để cải thiện chất lượng code từ AI"
+  ],
+  "ideas": [
+    "Phát triển chế độ 'ultra lazy' où l'agent chỉ giữ lại code tối thiểu cần thiết",
+    "Tạo plugin cho IDE để agent đề xuất xóa code thừa trong thời gian thực",
+    "Kết hợp với prompt engineering để entren agent tự động refactor theo YAGNI"
+  ],
+  "stars": 222331,
+  "starsToday": 779,
+  "language": "JavaScript",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm",
+    "prompt-engineering",
+    "yagni"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}

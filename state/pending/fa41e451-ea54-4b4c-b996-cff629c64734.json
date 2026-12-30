@@ -1,0 +1,23 @@
+{
+  "id": "fa41e451-ea54-4b4c-b996-cff629c64734",
+  "repo": "rdev/liquid-glass-react",
+  "url": "https://github.com/rdev/liquid-glass-react",
+  "category": "UI/Component Library",
+  "summary": "Thư viện React triển khai hiệu ứng Liquid Glass của Apple, mang đến giao diện mượt mà, trong sáng và hiện đại cho ứng dụng web.",
+  "usecases": [
+    "Thêm hiệu ứng mượt mà cho giao diện đăng nhập hoặc màn hình chào mừng",
+    "Tạo trải nghiệm trực quan tương tự ứng dụng iOS trên web",
+    "Tăng tính hấp dẫn trực quan cho component UI tùy chỉnh"
+  ],
+  "ideas": [
+    "Kết hợp với Tailwind CSS để tùy chỉnh hiệu ứng ánh sáng và mờ",
+    "Áp dụng cho mobile web view tạo cảm giác ứng dụng native",
+    "Phát triển plugin Figma để designers preview hiệu ứng trước khi code"
+  ],
+  "stars": 7242,
+  "starsToday": 132,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}

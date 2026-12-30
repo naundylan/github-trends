@@ -1,0 +1,35 @@
+{
+  "id": "edbd8948-30c7-4ec7-a3d2-a13312277d96",
+  "repo": "thtbee/nectarlink",
+  "url": "https://github.com/thtbee/nectarlink",
+  "category": "Cross-platform Mobile",
+  "summary": "Công cụ kết nối giữa điện thoại Android và PC, hoạt động trên Windows/Mac/Linux, mã hóa end-to-end, nguyên bản cục bộ, không cần tài khoản, làm cho hai thiết bị hoạt động như một.",
+  "usecases": [
+    "Truy cập và quản lý tin nhắn, ảnh, file từ điện thoại Android trực tiếp trên màn hình PC.",
+    "Đồng bộ clipboard và dữ liệu giữa điện thoại và máy tính an toàn qua mã hóa end-to-end.",
+    "Sử dụng PC làm giao diện điều khiển cho ứng dụng hoặc nội dung trên điện thoại mà không cần cabling hay tài khoản đám mây."
+  ],
+  "ideas": [
+    "Mở rộng tính năng để hỗ trợ đồng bộ trò chơi mobile trên PC với điều khiển màn hình và input.",
+    "Tích hợp với các dịch vụ lưu trữ đám mây để tự động backup file từ điện thoại khi kết nối với PC.",
+    "Phát triển API cho phép các ứng dụng bên thứ ba kết nối an toàn với cặp thiết bị Android-PC qua giao thức local-first."
+  ],
+  "stars": 11396,
+  "starsToday": 137,
+  "language": "Rust",
+  "topics": [
+    "android",
+    "jetpack-compose",
+    "kde-connect-features",
+    "kotlin",
+    "phone-link",
+    "qt",
+    "rust",
+    "windows",
+    "localsend",
+    "linux",
+    "macos"
+  ],
+  "notePath": "notes/Cross-platform-Mobile.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}

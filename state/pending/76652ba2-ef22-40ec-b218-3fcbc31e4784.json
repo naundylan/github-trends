@@ -1,0 +1,40 @@
+{
+  "id": "76652ba2-ef22-40ec-b218-3fcbc31e4784",
+  "repo": "DavidHDev/react-bits",
+  "url": "https://github.com/DavidHDev/react-bits",
+  "category": "UI/Component Library",
+  "summary": "Thư viện components lớn nhất nguồn mở cho React & Next.js, cung cấp các component hoạt động động, tương tác và tùy chỉnh để xây dựng các sản phẩm web xuất sắc.",
+  "usecases": [
+    "Tạo giao diện user interface nhanh chóng cho web apps và dashboards mà không cần viết CSS/JS từ đầu.",
+    "Sử dụng cho các dự án landing page, portfolio, hoặc AI agent cần sinh component code tự động.",
+    "Kết hợp với Tailwind CSS để xây dựng các giao diện responsive có animation mượt mà."
+  ],
+  "ideas": [
+    "Phát triển plugin Figma-to-Code tự động chuyển đổi design thành các component react-bits tương thích.",
+    "Sử dụng trong các framework AI generation UI để sinh giao diện từ text prompt.",
+    "Tạo theme động tự động điều chỉnh dựa trên hệ dark/light mode của operating system."
+  ],
+  "stars": 55540,
+  "starsToday": 184,
+  "language": "JavaScript",
+  "topics": [
+    "animations",
+    "components",
+    "components-library",
+    "components-react",
+    "javascript",
+    "react",
+    "reactjs",
+    "web",
+    "3d",
+    "component-library",
+    "css-animations",
+    "tailwind",
+    "tailwindcss",
+    "ui-components",
+    "ui-library",
+    "react-components"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}

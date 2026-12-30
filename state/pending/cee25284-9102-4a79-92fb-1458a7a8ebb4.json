@@ -1,0 +1,23 @@
+{
+  "id": "cee25284-9102-4a79-92fb-1458a7a8ebb4",
+  "repo": "heydamir/unslop",
+  "url": "https://github.com/heydamir/unslop",
+  "category": "Developer Tool",
+  "summary": "Unslop là một skill cho Claude将AI生成的「vibecoded」界面转换为精美、符合设计规范的前端界面。",
+  "usecases": [
+    "将AI生成的代码快速转换为生产就绪的UI，提前端开发效率",
+    "帮助非设计师快速获得专业界面原型，缩短产品原型设计周期",
+    "自动化重构旧项目的前端界面以符合现代设计标准"
+  ],
+  "ideas": [
+    "集成到主流AI编码工具（如Cursor, GitHub Copilot）中实时重构UI",
+    "自动生成设计系统兼容的组件库代码",
+    "结合视觉反馈循环持续优化界面样式和可访问性"
+  ],
+  "stars": 35462,
+  "starsToday": 393,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-30T13:33:54.377Z"
+}
