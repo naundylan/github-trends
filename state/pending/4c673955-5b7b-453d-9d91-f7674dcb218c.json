@@ -1,0 +1,34 @@
+{
+  "id": "4c673955-5b7b-453d-9d91-f7674dcb218c",
+  "repo": "netbirdio/netbird",
+  "url": "https://github.com/netbirdio/netbird",
+  "category": "Security/Pentest",
+  "summary": "NetBird là nền tảng Zero Trust an toàn kết nối người, máy và AI agents trên bất kỳ mạng nào dựa trên WireGuard, cung cấp truy cập identity-based không cần infrastructure trung tâm.",
+  "usecases": [
+    "Kết nối an toàn giữa các remote team và thiết bị cá nhân trên mạng công khai.",
+    "Tạo mesh network an toàn cho micro-services cần giao tiếp nội bộ không expose port.",
+    "Cung cấp truy cập Zero Trust cho AI agents và automation scripts trên môi trường đa nền tảng."
+  ],
+  "ideas": [
+    "Kết hợp NetBird với Kubernetes để cấp quyền truy cập an toàn cho các pod tự động.",
+    "Áp dụng cho thiết bị IoT tại chỗ cần kết nối bảo mật qua mạng công cộng.",
+    "Thay thế VPN truyền thống cho các công ty phân tán với giải pháp mesh-based."
+  ],
+  "stars": 32342,
+  "starsToday": 45,
+  "language": "Go",
+  "topics": [
+    "wireguard",
+    "wireguard-vpn",
+    "vpn",
+    "nat-traversal",
+    "mesh-networks",
+    "mesh",
+    "golang",
+    "wiretrustee",
+    "zero-trust-network-access",
+    "netbird"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-30T04:28:57.967Z"
+}

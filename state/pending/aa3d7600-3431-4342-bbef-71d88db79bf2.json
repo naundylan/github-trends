@@ -1,0 +1,43 @@
+{
+  "id": "aa3d7600-3431-4342-bbef-71d88db79bf2",
+  "repo": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "category": "AI/LLM",
+  "summary": "Raea là engine render Anything dùng TypeScript, cho phép AI tạo video, đồ họa chuyển động, 3D và game bằng Solid và Three.js, chạy trên GPU cá nhân.",
+  "usecases": [
+    "Tự động tạo video và motion graphics từ prompt AI",
+    "Render 3D scene và game từ lệnh ngôn어 tự nhiên",
+    "Sử dụng làm engine sáng tạo nội dung cho ứng dụng desktop"
+  ],
+  "ideas": [
+    "Kết hợp với voice assistant để tạo video theo yêu cầu thoại",
+    "Phát triển plugin cho Blender hoặc Unity để import kết quả",
+    "Tạo marketplace các preset render AI tùy chỉnh"
+  ],
+  "stars": 8083,
+  "starsToday": 295,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "bevy",
+    "claude-code",
+    "game-engine",
+    "gpu",
+    "motion-graphics",
+    "react",
+    "rust",
+    "typescript",
+    "video-editing",
+    "3d",
+    "ai-agents",
+    "ai-video",
+    "linux",
+    "macos",
+    "motion-design",
+    "video-rendering",
+    "wgpu",
+    "windows"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-30T04:28:57.967Z"
+}

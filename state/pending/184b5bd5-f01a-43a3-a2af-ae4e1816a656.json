@@ -1,0 +1,40 @@
+{
+  "id": "184b5bd5-f01a-43a3-a2af-ae4e1816a656",
+  "repo": "infiniflow/ragflow",
+  "url": "https://github.com/infiniflow/ragflow",
+  "category": "AI Agent/Automation",
+  "summary": "RAGFlow là cơ sở dữ liệu agent-native, cung cấp engine Retrieval-Augmented Generation (RAG) đã phát triển thành cơ sở hạ tầng context cho ứng dụng AI.",
+  "usecases": [
+    "Triển khai chatbot nội bộ có khả năng truy xuất tài liệu chính xác",
+    "Xây dựng hệ thống AI assistant có thể reasoning trên tập dữ liệu lớn phi cấu trúc",
+    "Hỗ trợ phát triển ứng dụng agentic AI cần quản lý context và knowledge compilation"
+  ],
+  "ideas": [
+    "Kết hợp mô hình ngôn ngữ cục bộ để tạo RAG self-hosted cho doanh nghiệp",
+    "Sử dụng agentic retrieval để tự động hóa tổng hợp báo cáo từ nhiều nguồn dữ liệu",
+    "Xây dựng platform multi-tenant cho team chia sẻ cùng một knowledge base RAG"
+  ],
+  "stars": 96787,
+  "starsToday": 280,
+  "language": "Go",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "rag",
+    "retrieval-augmented-generation",
+    "agentic-ai",
+    "agentic-retrieval",
+    "agentic-search",
+    "context-management",
+    "knowledge-compilation",
+    "agent-harness",
+    "context-engineering",
+    "harness-engineering",
+    "search-harness",
+    "agent-native-database",
+    "context-engine",
+    "retrieval-harness"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-30T04:28:57.967Z"
+}

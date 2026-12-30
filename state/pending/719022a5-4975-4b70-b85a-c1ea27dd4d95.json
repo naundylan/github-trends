@@ -1,0 +1,31 @@
+{
+  "id": "719022a5-4975-4b70-b85a-c1ea27dd4d95",
+  "repo": "schollz/croc",
+  "url": "https://github.com/schollz/croc",
+  "category": "CLI Tool",
+  "summary": "Croc là một công cụ dòng lệnh (CLI) nhẹ và an toàn để truyền file giữa các máy tính, sử dụng kết nối peer-to-peer để truyền dữ liệu nhanh và mã hóa end-to-end, phù hợp cho việc chia sẻ file lớn hoặc nhanh chóng giữa các môi trường khác nhau.",
+  "usecases": [
+    "Chuyển file nhanh an toàn giữa các máy tính trong mạng nội bộ hoặc Internet mà không cần cài đặt phức tạp.",
+    "Tích hợp vào các script tự động hóa hoặc quy trình DevOps để truyền mã nguồn, cấu hình giữa các server.",
+    "Phù hợp cho tình huống remote work cần chia sẻ file lớn giữa các team khác nhau mà không phụ thuộc vào đám mây bên thứ ba."
+  ],
+  "ideas": [
+    "Tạo ra một giao diện web nhẹ wrapper cho Croc để quản lý lịch sử truyền file.",
+    "Kết hợp với các công cụ mã hóa để tăng cường bảo mật cho dữ liệu nhạy cảm.",
+    "Phát triển chế độ relay qua server đám mây để vượt qua NAT/Firewall phức tạp mà vẫn giữ tốc độ cao."
+  ],
+  "stars": 41297,
+  "starsToday": 5,
+  "language": "Go",
+  "topics": [
+    "file-sharing",
+    "tcp",
+    "golang",
+    "peer-to-peer",
+    "data-transfer",
+    "pake",
+    "transfer"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-30T04:28:57.967Z"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "459a197c-c381-4974-af08-d3c0978b5883",
+  "repo": "runkids/skillshare",
+  "url": "https://github.com/runkids/skillshare",
+  "category": "CLI Tool",
+  "summary": "Skillshare là công cụ CLI đồng bộ hóa skills, agents và plugins cho các công cụ AI CLI như Claude Code, giúp quản lý và chia sẻ cấu hình giữa các máy móc và team một cách đơn giản.",
+  "usecases": [
+    "Đồng bộ hóa prompts và skills cho developer dùng Claude Code trên nhiều máy tính khác nhau.",
+    "Cho phép team chia sẻ và quản lý tập hợp plugins/agents AI cho các dự án chung.",
+    "Tự động hóa cập nhật agents MCP khi có phiên bản mới ra mắt."
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để tự động deploy skills mới khi có commit.",
+    "Phát triển plugin VS Code quản lý skills trực tiếp từ editor.",
+    "Dùng cho AI researcher đồng bộ nhiều agents khác nhau trên các môi trường test."
+  ],
+  "stars": 3904,
+  "starsToday": 12,
+  "language": "Go",
+  "topics": [
+    "cli",
+    "codex",
+    "skills",
+    "skillshare",
+    "cross-machine-sync",
+    "claude-code",
+    "openclaw",
+    "skills-audit",
+    "skills-manager",
+    "ai-agents",
+    "desktop-app",
+    "hooks",
+    "mcp",
+    "opencode",
+    "team-collaboration",
+    "agent-plugins",
+    "pi",
+    "pi-package",
+    "herdr-layout",
+    "herdr-mod"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-30T04:28:57.967Z"
+}

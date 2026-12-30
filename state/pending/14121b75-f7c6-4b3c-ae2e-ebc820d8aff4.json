@@ -1,0 +1,40 @@
+{
+  "id": "14121b75-f7c6-4b3c-ae2e-ebc820d8aff4",
+  "repo": "t8y2/motty",
+  "url": "https://github.com/t8y2/motty",
+  "category": "Desktop App",
+  "summary": "Motty là ứng dụng desktop native viết bằng Go, kết hợp SSH, SFTP, port forwarding, VNC/RDP và AI assistant vào một cửa sổ duy nhất.",
+  "usecases": [
+    "Quản lý truy cập server/NAS trong homelab thông qua SSH/SFTP/RDP một cách native",
+    "Sử dụng AI assistant tích hợp để giúp giải mã lệnh hoặc tự động hóa tác vụ qua terminal",
+    "Chạy terminal/web-terminal an toàn trong Docker để truy cập từ xa mà không cần cài đặt phức tạp"
+  ],
+  "ideas": [
+    "Phát triển plugin cho Motty hỗ trợ tự động hóa tác vụ hệ thống thông qua lệnh voice hoặc text",
+    "Kết hợp MCP (Model Context Protocol) để Motty tương tác với dịch vụ AI khác trực tiếp từ terminal",
+    "Tạo phiên bản multi-window quản lý nhiều kết nối network và AI assistant cùng lúc trên desktop"
+  ],
+  "stars": 6034,
+  "starsToday": 151,
+  "language": "Go",
+  "topics": [
+    "golang",
+    "native",
+    "rdp",
+    "sftp",
+    "ssh",
+    "terminal",
+    "vnc",
+    "ai-assistant",
+    "port-forwarding",
+    "ssh-client",
+    "viva",
+    "docker",
+    "homelab",
+    "nas",
+    "self-hosted",
+    "web-terminal"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-30T04:28:57.967Z"
+}

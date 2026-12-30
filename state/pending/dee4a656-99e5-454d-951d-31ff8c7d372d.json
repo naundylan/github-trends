@@ -1,0 +1,36 @@
+{
+  "id": "dee4a656-99e5-454d-951d-31ff8c7d372d",
+  "repo": "physicsdolphin/nv-uefi-unlocker",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "category": "Security/Pentest",
+  "summary": "Công cụ UEFI-based unlocker cho GPU NVIDIA, bật tính năng REBAR, TPC và tối ưu hiệu suất trên Windows, Linux và Hackintosh thông qua sửa đổi firmware và payload tùy chỉnh.",
+  "usecases": [
+    "Mở khóa REBAR/TPC cho Hackintosh và cấu hình GPU nâng cao",
+    "Tối ưu hiệu suất GPU Linux cho tính toán và render",
+    "Nghiên cứu và sửa đổi firmware UEFI hỗ trợ GPU NVIDIA trên hệ điều hành không chính thức"
+  ],
+  "ideas": [
+    "Tích hợp vào tự động hóa overclocking điều chỉnh động dựa trên tải",
+    "Phát triển giao diện quản lý nhiều GPU cho station tính toán phân tán",
+    "Kết hợp với firmware mã nguồn mở tạo giải pháp unlock GPU đa nền tảng hoàn toàn"
+  ],
+  "stars": 4648,
+  "starsToday": 541,
+  "language": "Rust",
+  "topics": [
+    "ada",
+    "ampere",
+    "gpu-unlock",
+    "nv-uefi-unlocker",
+    "nvidia-gpu",
+    "rebar",
+    "tensor",
+    "tpc",
+    "turing",
+    "linux",
+    "uefi",
+    "windows"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-30T04:28:57.967Z"
+}

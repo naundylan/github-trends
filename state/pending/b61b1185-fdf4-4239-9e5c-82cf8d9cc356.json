@@ -1,0 +1,41 @@
+{
+  "id": "b61b1185-fdf4-4239-9e5c-82cf8d9cc356",
+  "repo": "chu0119/Pojun",
+  "url": "https://github.com/chu0119/Pojun",
+  "category": "Security/Pentest",
+  "summary": "Pojun là một nền tảng tự động hóa an ninh mạng và kiểm thử xâm nhập dựa trên AI, cho phép nhiều agent LLM hoạt động độc lập để thực hiện tác chiến đỏ, thu thập thông tin lỗ hổng và theo dõi toàn bộ bằng chứng từ đầu đến cuối.",
+  "usecases": [
+    "Tự động hóa các cuộc tấn công xâm nhập và đánh giá lỗ hổng trong môi trường doanh nghiệp.",
+    "Triển khai đội ngũ agent AI cho hoạt động red team và kiểm tra an ninh chủ động.",
+    "Theo dõi và báo cáo toàn bộ bằng chứng kỹ thuật cho các cuộc kiểm tra bảo mật."
+  ],
+  "ideas": [
+    "Kết hợp với hệ thống C2 (Command & Control) hiện có để tạo ra một lộ trình tấn công hoàn toàn do AI điều khiển.",
+    "Phát triển module phân tích dự đoán lỗ hổng dựa trên dữ liệu thu thập từ nhiều agent.",
+    "Sử dụng trong các bài tập Capture The Flag (CTF) hoặc training an ninh mạng để train kỹ năng red team."
+  ],
+  "stars": 1018,
+  "starsToday": 12,
+  "language": "Go",
+  "topics": [
+    "ai-agent",
+    "autonomous-agents",
+    "docker",
+    "llm",
+    "penetration-testing",
+    "pentest",
+    "security",
+    "autonomous-pentest",
+    "c2",
+    "cybersecurity",
+    "go",
+    "nextjs",
+    "offensive-security",
+    "post-exploitation",
+    "red-team",
+    "vulnerability-assessment",
+    "pojun"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2026-12-30T04:28:57.967Z"
+}
