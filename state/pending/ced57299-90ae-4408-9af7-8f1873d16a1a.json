@@ -1,0 +1,40 @@
+{
+  "id": "ced57299-90ae-4408-9af7-8f1873d16a1a",
+  "repo": "t8y2/motty",
+  "url": "https://github.com/t8y2/motty",
+  "category": "Desktop App",
+  "summary": "Ứng dụng desktop Go cung cấp SSH, SFTP, port forwarding, VNC/RDP và AI assistant trong cửa sổ gốc, không dùng webview; cũng chạy được qua Docker.",
+  "usecases": [
+    "Quản trị từ xa và truy cập shell an toàn trong homelab.",
+    "Chạy trình duyệt container hóa cho phát triển/thử nghiệm mà không cần webview.",
+    "Tích hợp trợ lý AI thông qua MCP để tự động hóa lệnh."
+  ],
+  "ideas": [
+    "Thêm hỗ trợ nhiều màn hình và chia sẻ màn hình trực tiếp.",
+    "Phát triển trình quản lý dịch vụ nhẹ dựa trên các port đã mở.",
+    "Kết nối với các công cụ AI agent để tự động nhận diện dịch vụ đang chạy."
+  ],
+  "stars": 6488,
+  "starsToday": 304,
+  "language": "Go",
+  "topics": [
+    "golang",
+    "native",
+    "rdp",
+    "sftp",
+    "ssh",
+    "terminal",
+    "vnc",
+    "ai-assistant",
+    "port-forwarding",
+    "ssh-client",
+    "viva",
+    "docker",
+    "homelab",
+    "nas",
+    "self-hosted",
+    "web-terminal"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2026-12-31T19:26:12.009Z"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "400408e7-e638-4428-8210-9fdd3a7ce3f3",
+  "repo": "bilawalsidhu/gods-eye-view",
+  "url": "https://github.com/bilawalsidhu/gods-eye-view",
+  "category": "Data Visualization",
+  "summary": "Ứng dụng web 3D sử dụng Cesium và WebGL hiển thị dữ liệu địa lý thực thời trên cầu toàn photorealistic, cung cấp spatial intelligence và theo dõi vệ tinh live.",
+  "usecases": [
+    "Theo dõi chuyến bay và tàu thuyền trong thời gian thực trên bản đồ 3D",
+    "Phân tích dữ liệu vệ tinh cho mục đích báo cáo hoặc nghiên cứu",
+    "Cung cấp giao diện spatial intelligence cho các tác vụ OSINT hoặc dự báo thiên tai"
+  ],
+  "ideas": [
+    "Kết hợp với dữ liệu khí tượng để hiển thị xu hướng thời tiết trên toàn cầu",
+    "Tạo cảnh báo an ninh địa lý dựa trên hoạt động bất thường phát hiện",
+    "Phát triển plugin cho phép xuất dữ liệu visualisation ra các báo cáo GIS chuyên nghiệp"
+  ],
+  "stars": 70893,
+  "starsToday": 204,
+  "language": "JavaScript",
+  "topics": [
+    "3d-globe",
+    "cesium",
+    "flight-tracking",
+    "geospatial",
+    "geospatial-intelligence",
+    "gis",
+    "osint",
+    "photogrammetry",
+    "satellite-tracking",
+    "spatial-intelligence",
+    "webgl",
+    "worldview"
+  ],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2026-12-31T19:26:12.009Z"
+}

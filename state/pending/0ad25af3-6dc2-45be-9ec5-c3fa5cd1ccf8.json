@@ -1,0 +1,26 @@
+{
+  "id": "0ad25af3-6dc2-45be-9ec5-c3fa5cd1ccf8",
+  "repo": "LadybirdBrowser/ladybird",
+  "url": "https://github.com/LadybirdBrowser/ladybird",
+  "category": "Web Frontend",
+  "summary": "Browsers độc lập thực sự, viết bằng Rust, mang lại trải nghiệm web không phụ thuộc vào engine khác.",
+  "usecases": [
+    "Người dùng ưu tiên bảo mật, muốn tránh quảng cáo và theo dõi.",
+    "Phát triển trang web cần render nhanh trên nền tảng không cần webview.",
+    "Cung cấp giao diện thân thiện, dễ sử dụng cho mọi nền tảng."
+  ],
+  "ideas": [
+    "Tích hợp mô hình ngôn ngữ lớn để gợi ý trang web phù hợp.",
+    "Hỗ trợ đa nền tảng (Windows, macOS, Linux) với một mã nguồn chung.",
+    "Sử dụng CSS/HTML/RTK để tạo giao diện nhẹ, tối giản."
+  ],
+  "stars": 73313,
+  "starsToday": 265,
+  "language": "Rust",
+  "topics": [
+    "browser",
+    "browser-engine"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2026-12-31T19:26:12.009Z"
+}

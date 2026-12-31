@@ -1,0 +1,26 @@
+{
+  "id": "ce6d959f-3a07-4da1-a920-fc8cebb74073",
+  "repo": "google-gemini/gemini-api-cli",
+  "url": "https://github.com/google-gemini/gemini-api-cli",
+  "category": "CLI Tool",
+  "summary": "CLI thử nghiệm cho Gemini API, cho phép gọi và tương tác với mô hình Gemini trực tiếp từ terminal bằng Go.",
+  "usecases": [
+    "Tương tác nhanh với Gemini API để test prompts mà không cần viết code.",
+    "Tích hợp vào scripts tự động hóa cho các tác vụ AI.",
+    "Dùng làm công cụ giáo dục/học tập để làm quen với Gemini API."
+  ],
+  "ideas": [
+    "Kết hợp với các framework CI/CD để deploy prompts tự động.",
+    "Tạo alias shell hoặc script wrapper để gọi Gemini nhanh hơn.",
+    "Phát triển plugin cho IDE để chèn kết quả Gemini trực tiếp."
+  ],
+  "stars": 6291,
+  "starsToday": 192,
+  "language": "Go",
+  "topics": [
+    "gemini",
+    "gemini-api"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2026-12-31T19:26:12.009Z"
+}

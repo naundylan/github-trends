@@ -1,0 +1,26 @@
+{
+  "id": "a817fde4-9971-4a74-a260-180cdb71ad05",
+  "repo": "cloudflare/kitesurf",
+  "url": "https://github.com/cloudflare/kitesurf",
+  "category": "AI Agent/Automation",
+  "summary": "Trình duyệt thử nghiệm chạy trên Cloudflare Workers, hỗ trợ tự động hóa và xây dựng AI Agent tại biên.",
+  "usecases": [
+    "Tự động hóa kiểm thử giao diện web trên Cloudflare Workers.",
+    "Xây dựng AI Agent có khả năng duyệt web và tương tác với trang web.",
+    "Phát triển các ứng dụng dịch vụ biên (edge) cần render hoặc tự động hóa trình duyệt."
+  ],
+  "ideas": [
+    "Kết hợp với LangChain hoặc các framework AI Agent để xây dựng các agent tự hành.",
+    "Sử dụng làm nền tảng cho các công cụ tự động hóa SEO hoặc thu thập dữ liệu web.",
+    "Triển khai trên Cloudflare Workers để cung cấp dịch vụ browser-as-a-service."
+  ],
+  "stars": 3370,
+  "starsToday": 172,
+  "language": "TypeScript",
+  "topics": [
+    "agents",
+    "browser-automation"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-31T19:26:12.009Z"
+}

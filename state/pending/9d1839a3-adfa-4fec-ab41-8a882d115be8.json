@@ -1,0 +1,29 @@
+{
+  "id": "9d1839a3-adfa-4fec-ab41-8a882d115be8",
+  "repo": "google/osv-scanner",
+  "url": "https://github.com/google/osv-scanner",
+  "category": "Other",
+  "summary": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+  "usecases": [
+    "Khám phá và đánh giá google/osv-scanner cho các dự án phần mềm phù hợp.",
+    "Tham khảo cách dự án được tổ chức và triển khai."
+  ],
+  "ideas": [
+    "Kết hợp dự án này với các công cụ AI hoặc automation để xây dựng workflow mới.",
+    "Phân tích source code để tìm các thành phần có thể tái sử dụng trong dự án khác."
+  ],
+  "stars": 12319,
+  "starsToday": 310,
+  "language": "Go",
+  "topics": [
+    "scanner",
+    "security-audit",
+    "security-tools",
+    "vulnerability-scanner",
+    "osv",
+    "osv-scanner",
+    "osv-schema"
+  ],
+  "notePath": "notes/Other.md",
+  "createdAt": "2026-12-31T19:26:12.009Z"
+}

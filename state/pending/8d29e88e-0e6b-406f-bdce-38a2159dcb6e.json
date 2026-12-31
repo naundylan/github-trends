@@ -1,0 +1,28 @@
+{
+  "id": "8d29e88e-0e6b-406f-bdce-38a2159dcb6e",
+  "repo": "OpenBMB/MiniCPM-o",
+  "url": "https://github.com/OpenBMB/MiniCPM-o",
+  "category": "AI/LLM",
+  "summary": "Mô hình ngôn ngữ đa phương thức MiniCPM-o có khả năng xử lý đầu vào thị giác, âm thanh và văn bản cùng lúc, thực hiện reasoning và tác vụ action.",
+  "usecases": [
+    "Trợ lý thoại có khả năng nhìn và hiểu môi trường",
+    "Phân tích video trực tiếp với reasoning tự động",
+    "Tích hợp vào robot hoặc drone cho nhận thức môi trường"
+  ],
+  "ideas": [
+    "Xây dựng trợ lý cá nhân đa phương thức chạy trên thiết bị di động",
+    "Dùng cho giáo dục tương tác với nội dung hình ảnh",
+    "Kết hợp với AR để cung cấp thông tin thực thời về vật thể đang nhìn"
+  ],
+  "stars": 27975,
+  "starsToday": 208,
+  "language": "Python",
+  "topics": [
+    "minicpm",
+    "minicpm-v",
+    "multi-modal",
+    "minicpm-o"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2026-12-31T19:26:12.009Z"
+}
