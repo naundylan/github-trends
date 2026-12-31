@@ -1,0 +1,23 @@
+{
+  "id": "7214bab8-1d19-432f-97d7-140027d7d653",
+  "repo": "heydamir/unslop",
+  "url": "https://github.com/heydamir/unslop",
+  "category": "UI/Component Library",
+  "summary": "Một skill Claude将把 vibecoded, giao diện trông như do AI tạo ra chuyển thành giao diện UI thiết kế đẹp và có thể sản xuất được.",
+  "usecases": [
+    "Cho phép triển khai nhanh giao diện UI từ đầu ra AI cho dự án khởi nghiệp",
+    "Giúp chuyển đổi giao diện thô thành thiết kế sản xuất được mà không cần thiết kế thủ công",
+    "Cho phép lập trình viên tập trung vào logic ứng dụng thay vì lo lắng về bố cục UI ban đầu"
+  ],
+  "ideas": [
+    "Kết hợp với Figma API để tự động đồng bộ giao diện UI được cải thiện",
+    "Sử dụng như plugin cho IDE để cải thiện code UI do AI sinh ra",
+    "Áp dụng trong giáo dục dạy thiết kế UI cho sinh viên lập trình"
+  ],
+  "stars": 35626,
+  "starsToday": 403,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-31T01:37:48.674Z"
+}

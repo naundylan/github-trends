@@ -1,0 +1,23 @@
+{
+  "id": "272a1bec-8c54-4d0e-8b0c-b74a8c720e98",
+  "repo": "rdev/liquid-glass-react",
+  "url": "https://github.com/rdev/liquid-glass-react",
+  "category": "UI/Component Library",
+  "summary": "Thư viện React TypeScript triển khai hiệu ứng Liquid Glass của Apple, tạo giao diện trong suốt và mượt mà với chuyển động lỏng lẻo.",
+  "usecases": [
+    "Hiển thị trang giới thiệu với hiệu ứng nền lỏng lẻo hiện đại.",
+    "Tạo cửa sổ dialog hoặc modal có hiệu ứng kính lỏng.",
+    "Thêm chuyển động mượt mà cho các component UI trong dashboard admin."
+  ],
+  "ideas": [
+    "Kết hợp với Three.js để tạo hiệu ứng tương tác 3D kính lỏng.",
+    "Áp dụng vào thiết kế giao diện VR/AR mượt mà.",
+    "Sử dụng làm hiệu ứng tải (loading screen) với giao diện sang trọng."
+  ],
+  "stars": 7272,
+  "starsToday": 116,
+  "language": "TypeScript",
+  "topics": [],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2026-12-31T01:37:48.674Z"
+}

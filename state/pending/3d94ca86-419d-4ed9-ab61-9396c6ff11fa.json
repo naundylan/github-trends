@@ -1,0 +1,37 @@
+{
+  "id": "3d94ca86-419d-4ed9-ab61-9396c6ff11fa",
+  "repo": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "category": "AI Agent/Automation",
+  "summary": "AI agent linh hoạt được thiết kế để phát triển và cùng người dùng tăng trưởng, hỗ trợ các tác vụ tự động hóa thông minh với các mô hình LLM.",
+  "usecases": [
+    "Sử dụng làm trợ lý cá nhân tự học và thích nghi với phong cách sử dụng của người dùng qua thời gian.",
+    "Tự động hóa các tác vụ lặp đi lặp lại trong nghiên cứu hoặc phát triển sản phẩm bằng cách gọi LLM theo yêu cầu.",
+    "Tích hợp với các nền tảng chat để cung cấp các tính năng agent trực tiếp trong hội thoại."
+  ],
+  "ideas": [
+    "Xây dựng hệ thống agent có memory dài hạn để nhớ các dự án cũ và đề xuất cải tiến.",
+    "Kết hợp với cơ sở dữ liệu vector để agent có thể truy vấn và phân tích dữ liệu tự động.",
+    "Tạo ra một phiên bản self-hosted cho doanh nghiệp để agent làm việc trên dữ liệu nội bộ an toàn."
+  ],
+  "stars": 278241,
+  "starsToday": 776,
+  "language": "Python",
+  "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "llm",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex",
+    "hermes",
+    "hermes-agent",
+    "nous-research",
+    "openai"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-31T01:37:48.674Z"
+}

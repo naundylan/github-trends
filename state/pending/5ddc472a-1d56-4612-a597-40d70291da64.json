@@ -1,0 +1,26 @@
+{
+  "id": "5ddc472a-1d56-4612-a597-40d70291da64",
+  "repo": "open-telemetry/opentelemetry-collector-contrib",
+  "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
+  "category": "DevOps/CI-CD",
+  "summary": "OpenTelemetry Collector Contrib cung cấp các thành phần mở rộng cho Collector, thu thập, xử lý và xuất telemetry (logs, metrics, traces) cho các nền tảng quan sát.",
+  "usecases": [
+    "Thu thập logs và metrics từ microservices và gửi đến backend monitoring như Jaeger hoặc Prometheus.",
+    "Tích hợp các exporter tùy chỉnh để gửi telemetry đến các dịch vụ đám mây cụ thể.",
+    "Định tuyến và biến đổi dữ liệu telemetry trong pipelines CI/CD phức tạp."
+  ],
+  "ideas": [
+    "Xây dựng pipeline giám sát tự động cho các ứng dụng containerized bằng Collector Contrib.",
+    "Sử dụng các component contrib để thực hiện correlation traces giữa các dịch vụ đa ngôn ngữ.",
+    "Phát triển exporter tùy chỉnh để tích hợp với các giải pháp bảo mật monitoring."
+  ],
+  "stars": 5127,
+  "starsToday": 4,
+  "language": "Go",
+  "topics": [
+    "opentelemetry",
+    "open-telemetry"
+  ],
+  "notePath": "notes/DevOps-CI-CD.md",
+  "createdAt": "2026-12-31T01:37:48.675Z"
+}

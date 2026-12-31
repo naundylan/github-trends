@@ -1,0 +1,35 @@
+{
+  "id": "f075ee38-8017-4534-9271-269a30b8460a",
+  "repo": "thtbee/nectarlink",
+  "url": "https://github.com/thtbee/nectarlink",
+  "category": "Cross-platform Mobile",
+  "summary": "Ứng dụng local-first mã nguồn mở kết nối Android với PC, cung cấp trải nghiệm mượt mà giữa điện thoại và máy tính với mã hóa end-to-end, không cần tài khoản.",
+  "usecases": [
+    "Đồng bộ thông báo, tin nhắn và tệp giữa Android và desktop",
+    "Phản chiếu màn hình và điều khiển Android từ máy tính để làm việc đa nền tảng",
+    "Truy cập an toàn vào dữ liệu thiết bị di động mà không cần đám mây hay tài khoản"
+  ],
+  "ideas": [
+    "Tích hợp với các ứng dụng productivity để dùng điện thoại làm thiết bị đầu vào cho PC",
+    "Phát triển phiên bản cho iOS để mở rộng hỗ trợ đa nền tảng",
+    "Sử dụng protocol local-first để xây dựng các ứng dụng offline-first khác liên quan đến thiết bị di động"
+  ],
+  "stars": 11448,
+  "starsToday": 144,
+  "language": "Rust",
+  "topics": [
+    "android",
+    "jetpack-compose",
+    "kde-connect-features",
+    "kotlin",
+    "phone-link",
+    "qt",
+    "rust",
+    "windows",
+    "localsend",
+    "linux",
+    "macos"
+  ],
+  "notePath": "notes/Cross-platform-Mobile.md",
+  "createdAt": "2026-12-31T01:37:48.674Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "74fc97b3-d79c-4672-b81c-450f5bed5c26",
+  "repo": "markedjs/marked",
+  "url": "https://github.com/markedjs/marked",
+  "category": "Developer Tool",
+  "summary": "Trình biên dịch Markdown tốc độ cao cho JavaScript, tuân thủ CommonMark và GFM, dùng để chuyển đổi Markdown thành HTML trong web và ứng dụng.",
+  "usecases": [
+    "Chuyển đổi file Markdown thành HTML trong static site generators như Hugo hoặc Docusaurus.",
+    "Xử lý nhập liệu người dùng trong blog platform hoặc hệ thống tài liệu.",
+    "Tích hợp vào CLI tools để render Markdown bài viết trên terminal."
+  ],
+  "ideas": [
+    "Xây dựng trình soạn thảo Markdown thời gian thực trong ứng dụng viết văn.",
+    "Kết hợp với AI LLM để tạo nội dung Markdown tự động từ prompt.",
+    "Dùng làm engine phân tích Markdown trong hệ thống ticket hoặc báo cáo tự động."
+  ],
+  "stars": 37389,
+  "starsToday": 4,
+  "language": "JavaScript",
+  "topics": [
+    "markdown",
+    "compiler",
+    "parser",
+    "commonmark",
+    "gfm",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2026-12-31T01:37:48.674Z"
+}

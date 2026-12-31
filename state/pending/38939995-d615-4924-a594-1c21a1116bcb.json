@@ -1,0 +1,35 @@
+{
+  "id": "38939995-d615-4924-a594-1c21a1116bcb",
+  "repo": "superplanehq/superplane",
+  "url": "https://github.com/superplanehq/superplane",
+  "category": "AI Agent/Automation",
+  "summary": "Một engine workflow mã nguồn mở để tự động hóa và phối hợp các tác vụ phát triển phần mềm, tích hợp AI agents để xây dựng software factory tự động.",
+  "usecases": [
+    "Tự động hóa quy trình CI/CD và build code",
+    "Phối hợp các AI agent để viết code và review tự động",
+    "Quản lý và orchestrate các microservice trong quá trình phát triển phần mềm"
+  ],
+  "ideas": [
+    "Kết hợp với local LMs để tạo ra một developer IDE plugin tự động hoàn thành code",
+    "Sử dụng làm nền tảng cho các hệ thống tự động test và deploy đa môi trường",
+    "Phát triển plugin cho các framework AI coding hiện có để quản lý luồng làm việc"
+  ],
+  "stars": 11199,
+  "starsToday": 167,
+  "language": "Go",
+  "topics": [
+    "self-hosted",
+    "workflow-automation",
+    "react",
+    "go",
+    "agent-orchestration",
+    "agentic-workflows",
+    "ai-agents",
+    "ai-coding",
+    "ai-software-engineering",
+    "developer-tools",
+    "software-factory"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-31T01:37:48.674Z"
+}

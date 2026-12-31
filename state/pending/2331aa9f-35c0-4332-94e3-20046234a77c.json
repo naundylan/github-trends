@@ -1,0 +1,32 @@
+{
+  "id": "2331aa9f-35c0-4332-94e3-20046234a77c",
+  "repo": "pingdotgg/t3code",
+  "url": "https://github.com/pingdotgg/t3code",
+  "category": "AI Agent/Automation",
+  "summary": "Công cụ điều khiển và phối hợp Claude Code, Codex và các agent AI khác từ bất kỳ thiết bị nào, cho phép quản lý luồng làm việc vibe-coding từ máy tính hoặc điện thoại.",
+  "usecases": [
+    "Quản lý và điều khiển nhiều AI agent song song từ thiết bị di động để tự động hóa tác vụ lập trình.",
+    "Tích hợp vào quy trình phát triển để tự động sinh code, review và deploy thông qua lệnh thoại hoặc giao diện web.",
+    "Cho phép team phối hợp với các AI model khác nhau (Claude, Code, ChatGPT) trong cùng một phiên làm việc."
+  ],
+  "ideas": [
+    "Phát triển plugin cho VS Code để tận dụng t3code làm gateway cho các AI agent.",
+    "Kết hợp với hệ thống lưu lịch sử chat để tạo ra một AI developer assistant cá nhân có memory.",
+    "Tự động hóa quy trình CI/CD bằng cách điều khiển agent để test và fix issue tự động."
+  ],
+  "stars": 118506,
+  "starsToday": 1488,
+  "language": "TypeScript",
+  "topics": [
+    "agent-orchestration",
+    "agents",
+    "ai",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "code",
+    "vibe-coding"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2026-12-31T01:37:48.674Z"
+}

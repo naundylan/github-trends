@@ -1,0 +1,31 @@
+{
+  "id": "a87b54b6-a818-4463-9f01-140c70ab87c2",
+  "repo": "charmbracelet/lipgloss",
+  "url": "https://github.com/charmbracelet/lipgloss",
+  "category": "CSS/Styling",
+  "summary": "Lipgloss là thư viện Go cho phép định nghĩa và kết hợp kiểu dáng cho giao diện terminal, tạo nên các bố cục TUI trực quan và bắt mắt.",
+  "usecases": [
+    "Thêm phong cách và màu sắc cho các ứng dụng CLI như tmux hay git prompts.",
+    "Tạo giao diện người dùng terminal có cấu trúc cho các công cụ quản lý hệ thống.",
+    "Kết hợp với các thư viện charmbracelet khác để xây dựng ứng dụng TUI toàn diện."
+  ],
+  "ideas": [
+    "Sử dụng lipgloss làm lớp trình bày cho báo cáo tự động trong terminal.",
+    "Phát triển theme cá thể cho các ứng dụng CLI dựa trên lipgloss.",
+    "Kết hợp lipgloss với markdown rendering để hiển thị nội dung có định dạng trong terminal."
+  ],
+  "stars": 12181,
+  "starsToday": 4,
+  "language": "Go",
+  "topics": [
+    "tui",
+    "go",
+    "golang",
+    "cli",
+    "layout",
+    "style",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/CSS-Styling.md",
+  "createdAt": "2026-12-31T01:37:48.674Z"
+}
