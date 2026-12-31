@@ -1,0 +1,32 @@
+{
+  "id": "09373e76-04ee-4f2e-aa6b-a206135bf5d3",
+  "repo": "Azure/azure-sdk-for-go",
+  "url": "https://github.com/Azure/azure-sdk-for-go",
+  "category": "Cloud/Hosting",
+  "summary": "Azure SDK for Go là bộ thư viện chính thức giúp các ứng dụng Go tương tác với các dịch vụ Azure, cung cấp client library dễ sử dụng, hỗ trợ quản lý tài nguyên cloud và truy cập REST APIs một cách hiệu quả.",
+  "usecases": [
+    "Phát triển và quản lý tài nguyên Azure (như VM, Storage, Database) bằng ngôn ngữ Go.",
+    "Tích hợp các dịch vụ Azure vào ứng dụng cloud-native hoặc nội bộ sử dụng Go.",
+    "Tự động hóa các tác vụ quản lý cloud và quy trình CI/CD cho workloads Azure."
+  ],
+  "ideas": [
+    "Xây dựng công cụ quản lý đa-cloud đơn nhất kết hợp Azure SDK for Go với các nền tảng cloud khác.",
+    "Tạo bot tự động theo dõi và báo cáo chi phí Azure dựa trên metrics và logs API.",
+    "Phát triển plugin cho VS Code để tự động sinh code tương tác Azure từ cấu hình."
+  ],
+  "stars": 1863,
+  "starsToday": 2,
+  "language": "Go",
+  "topics": [
+    "azure",
+    "go",
+    "rest",
+    "azure-sdk",
+    "microsoft",
+    "golang",
+    "sdk",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Cloud-Hosting.md",
+  "createdAt": "2026-12-31T10:00:59.847Z"
+}
