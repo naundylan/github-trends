@@ -1,0 +1,44 @@
+{
+  "id": "3e7742f5-6af6-4dff-b94d-d692feb3c7eb",
+  "repo": "genspark-ai/genoffice",
+  "url": "https://github.com/genspark-ai/genoffice",
+  "category": "AI/LLM",
+  "summary": "Phần mềm văn phòng mã nguồn mở miễn phí tích hợp AI Agent, cho phép tạo/xử lý tài liệu .docx, .xlsx, .pptx, PDF, Markdown, HTML trên desktop với khả năng tự động hóa qua CLI.",
+  "usecases": [
+    "Tạo và chỉnh sửa báo cáo tài chính tự động bằng lệnh CLI.",
+    "Hỗ trợ sinh viên tạo bài tập và trình bày với AI agent nội bộ.",
+    "Cho phép các công cụ như Claude Code, Codex tự động tạo file Office mà không cần phần mềm thương mại."
+  ],
+  "ideas": [
+    "Kết hợp với các mô hình AI để tạo tự động slide từ nội dung thô.",
+    "Tính năng đồng bộ thư mục cục bộ với cloud storage an toàn.",
+    "Phát triển plugin cho VS Code để chỉnh sửa file Office trực tiếp từ editor."
+  ],
+  "stars": 16399,
+  "starsToday": 88,
+  "language": "TypeScript",
+  "topics": [
+    "office-suite",
+    "ai-agent",
+    "ai",
+    "spreadsheet",
+    "pdf-editor",
+    "docx",
+    "xlsx",
+    "pptx",
+    "excel",
+    "powerpoint",
+    "markdown-editor",
+    "libreoffice-alternative",
+    "local-first",
+    "microsoft-office-alternative",
+    "pdf-to-word",
+    "claude-code",
+    "cli",
+    "codex",
+    "cursor",
+    "skills"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2027-01-01T10:36:49.486Z"
+}

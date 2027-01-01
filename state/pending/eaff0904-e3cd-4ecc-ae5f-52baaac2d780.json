@@ -1,0 +1,31 @@
+{
+  "id": "eaff0904-e3cd-4ecc-ae5f-52baaac2d780",
+  "repo": "antithesishq/bombadil",
+  "url": "https://github.com/antithesishq/bombadil",
+  "category": "Testing/QA",
+  "summary": "Bộ công cụ thử nghiệm dựa trên thuộc tính (property-based testing) cho giao diện web và terminal, tự động sinh test cases và xác thực hành vi UI.",
+  "usecases": [
+    "Tự động tạo và chạy property-based test cho tương tác web như click, input, navigation qua Playwright.",
+    "Kiểm thử giao diện terminal với các đầu vào đa dạng để đảm bảo tính nhất quán của lệnh.",
+    "Tích hợp trong CI/CD để phát hiện sớm lỗi logic UI dựa trên thuộc tính thay vì test case tĩnh."
+  ],
+  "ideas": [
+    "Kết hợp với AI để tự động generate property specifications cho các component UI.",
+    "Phát triển plugin cho React/Vue để tự động sinh test properties dựa trên component tree.",
+    "Sử dụng trong đào tạo sinh viên về kỹ thuật kiểm thử tự động và tư duy thuộc tính."
+  ],
+  "stars": 4615,
+  "starsToday": 62,
+  "language": "Rust",
+  "topics": [
+    "antithesis",
+    "pbt",
+    "playwright",
+    "property-based-testing",
+    "testing",
+    "ui",
+    "web"
+  ],
+  "notePath": "notes/Testing-QA.md",
+  "createdAt": "2027-01-01T10:36:49.486Z"
+}

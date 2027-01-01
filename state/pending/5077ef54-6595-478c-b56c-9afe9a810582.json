@@ -1,0 +1,44 @@
+{
+  "id": "5077ef54-6595-478c-b56c-9afe9a810582",
+  "repo": "kajisho5/ffmpeg-skill",
+  "url": "https://github.com/kajisho5/ffmpeg-skill",
+  "category": "CLI Tool",
+  "summary": "Công cụ CLI dựa trên Rust cho việc chỉnh sửa video cho AI agents. Một lệnh duy nhất thực hiện mọi thay đổi cần thiết, bao gồm phụ đề, định dạng dọc, dừng lại, chuẩn hoá âm thanh và kiểm tra file, không sử dụng dịch vụ đám mây.",
+  "usecases": [
+    "AI agents tự động chỉnh sửa video trong pipeline workflow.",
+    "Nhà phát triển video cần chuẩn hoá độ dài, độ ồn và phụ đề mà không muốn dùng dịch vụ cloud.",
+    "Hệ thống tích hợp MCP để điều khiển video qua lệnh."
+  ],
+  "ideas": [
+    "Kết hợp với LangChain để tự động chỉnh sửa video qua chat.",
+    "Plugin VS Code để chỉnh sửa video nhanh qua command palette.",
+    "Áp dụng trong edge computing để xử lý video trực tiếp trên thiết bị."
+  ],
+  "stars": 19922,
+  "starsToday": 429,
+  "language": "Rust",
+  "topics": [
+    "audio-processing",
+    "captions",
+    "ffmpeg",
+    "subtitles",
+    "video",
+    "video-editing",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor",
+    "loudness-normalization",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "transcoding",
+    "whisper",
+    "gemini-cli-extension"
+  ],
+  "notePath": "notes/CLI-Tool.md",
+  "createdAt": "2027-01-01T10:36:49.486Z"
+}

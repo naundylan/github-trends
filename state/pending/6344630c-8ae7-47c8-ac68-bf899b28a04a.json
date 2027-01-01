@@ -1,0 +1,44 @@
+{
+  "id": "6344630c-8ae7-47c8-ac68-bf899b28a04a",
+  "repo": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "category": "Developer Tool",
+  "summary": "Thư viện JavaScript giúp biến ý tưởng, kế hoạch hoặc mã nguồn thành các sơ đồ tương tác và trả lời một trang, hỗ trợ nhiều loại sơ đồ, video trình bày và walkthrough PR, tích hợp với các agent như Claude Code, Codex, Cursor.",
+  "usecases": [
+    "Tạo sơ đồ kiến trúc hệ thống từ mô tả văn bản trong dự án phần mềm.",
+    "Tạo video trình bày và walkthrough pull request để giải thích thay đổi mã.",
+    "Hỗ trợ các agent AI tạo diagram cho tài liệu thiết kế hệ thống."
+  ],
+  "ideas": [
+    "Tích hợp với Notion hoặc Obsidian để tạo diagram trực tiếp từ các note.",
+    "Kết hợp với CI/CD pipeline để tự động tạo sơ đồ kiến trúc khi thay đổi code.",
+    "Sử dụng để tạo tài liệu hướng dẫn cho các agent AI, biến code thành sơ đồ flowchart."
+  ],
+  "stars": 116477,
+  "starsToday": 372,
+  "language": "JavaScript",
+  "topics": [
+    "architecture-diagram",
+    "developer-tools",
+    "system-design",
+    "agent-skills",
+    "codex",
+    "opencode",
+    "deepseek-harness",
+    "dsh-plugin",
+    "coding-agents",
+    "diagrams",
+    "diagrams-as-code",
+    "software-architecture",
+    "ai-agents",
+    "claude-code",
+    "claude-skills",
+    "flowchart",
+    "llm",
+    "mermaid",
+    "visualization",
+    "code-analysis"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2027-01-01T10:36:49.486Z"
+}

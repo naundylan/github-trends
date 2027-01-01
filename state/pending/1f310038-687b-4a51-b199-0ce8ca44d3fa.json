@@ -1,0 +1,35 @@
+{
+  "id": "1f310038-687b-4a51-b199-0ce8ca44d3fa",
+  "repo": "kingcharleslzy-ai/dsh-purge",
+  "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+  "category": "AI Agent/Automation",
+  "summary": "Phần mềm quản lý và purge agent DeepSeek Harness, hỗ trợ backup, rollback, quản lý prompt và chống jailbreak/prompt injection.",
+  "usecases": [
+    "Quản lý và sao lưu trạng thái agent DeepSeek Harness tự động.",
+    "Phục hồi và rollback phiên bản prompt/agent khi gặp lỗi hoặc jailbreak.",
+    "Giám sát diagnostics trạng thái chạy của agent trong production."
+  ],
+  "ideas": [
+    "Tích hợp với các nền tảng AI khác để so sánh hiệu quả prompt.",
+    "Tạo UI dashboard trực quan cho lịch sử backup/restore.",
+    "Tự động hóa schedule purge/backup dựa trên thời gian hoặc kích thước."
+  ],
+  "stars": 23792,
+  "starsToday": 234,
+  "language": "JavaScript",
+  "topics": [
+    "agent-tools",
+    "backup",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "prompt-management",
+    "rollback",
+    "purge-community",
+    "jailbreak",
+    "prompt-injection"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-01T10:36:49.486Z"
+}

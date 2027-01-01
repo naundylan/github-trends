@@ -1,0 +1,44 @@
+{
+  "id": "392af40f-0c1f-41d7-8228-32531dbafb6c",
+  "repo": "NVIDIA/SkillEvaluator",
+  "url": "https://github.com/NVIDIA/SkillEvaluator",
+  "category": "AI Agent/Automation",
+  "summary": "Khung multi-tier để đánh giá kỹ năng và plugin của AI agents, bao gồm cổng chất lượng, quét bảo mật, kiểm tra tương thích harness, phát hiện chồng chéo ngữ nghĩa, tạo dữ liệu đánh giá синтетический, và đánh giá live agents để đo tác động kỹ năng đến hành vi.",
+  "usecases": [
+    "Đánh giá và benchmark kỹ năng AI agents trước khi deploy",
+    "Quét bảo mật và kiểm tra plugin cho AI agents",
+    "Tích hợp CI templates để tự động hóa đánh giá chất lượng cho các repository khác"
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để tự động đánh giá agents mỗi khi có commit",
+    "Tạo dashboard trực quan hóa kỹ năng và bảo mật agents",
+    "Mở rộng để hỗ trợ đánh giá agents trên các nền tảng như Claude Code, Codex"
+  ],
+  "stars": 5375,
+  "starsToday": 153,
+  "language": "Python",
+  "topics": [
+    "agentic-ai",
+    "evaluation",
+    "agent-evaluation",
+    "agent-security",
+    "skills",
+    "agent-skills",
+    "benchmark",
+    "claude-code",
+    "codex",
+    "security-scanner",
+    "skill-evaluation",
+    "skill-evaluator",
+    "agent-plugins",
+    "plugin",
+    "plugin-evaluation",
+    "ci-templates",
+    "harness",
+    "ai-agents",
+    "github-actions",
+    "harbor-framework"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-01T10:36:49.486Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "8898ebba-10b9-4689-90e2-9e68219b2599",
+  "repo": "grafana/grafana",
+  "url": "https://github.com/grafana/grafana",
+  "category": "Data Visualization",
+  "summary": "Nền tảng trực quan hóa và quan sát dữ liệu mã nguồn mở, cho phép theo dõi metrics, logs, traces từ nhiều nguồn như Prometheus, Loki, Elasticsearch và hơn thế nữa.",
+  "usecases": [
+    "Đo lường và trực quan hóa hiệu suất hệ thống (metrics) từ các microservices trong môi trường production.",
+    "Tạo dashboard tổng hợp để theo dõi logs và traces, giúp phát hiện bottlenecks và lỗi ứng dụng nhanh chóng.",
+    "Cung cấp giao diện cho team kinh doanh để theo dõi KPIs và metrics doanh nghiệp theo thời gian thực."
+  ],
+  "ideas": [
+    "Tích hợp mô hình dự báo AI để cảnh báo sớm các điểm nghẽn hệ thống dựa trên dữ liệu lịch sử.",
+    "Sử dụng làm nền tảng cho các ứng dụng nội bộ đo lường năng suất và trải nghiệm người dùng (UX).",
+    "Phát triển plugin để kết nối với các nguồn dữ liệu mới nổi như vector databases cho visualização vector search results."
+  ],
+  "stars": 78707,
+  "starsToday": 54,
+  "language": "Go",
+  "topics": [
+    "grafana",
+    "monitoring",
+    "analytics",
+    "metrics",
+    "influxdb",
+    "prometheus",
+    "elasticsearch",
+    "alerting",
+    "data-visualization",
+    "go",
+    "dashboard",
+    "business-intelligence",
+    "mysql",
+    "postgres",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2027-01-01T10:36:49.486Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "140273b9-3c9f-4f78-a571-2acffdfacfb4",
+  "repo": "prometheus/prometheus",
+  "url": "https://github.com/prometheus/prometheus",
+  "category": "Database",
+  "summary": "Hệ thống giám sát mã nguồn mở và cơ sở dữ liệu thời gian thực, thu thập metrics và cung cấp ngôn ngữ truy vấn PromQL.",
+  "usecases": [
+    "Giám sát hiệu suất ứng dụng và hạ tầng trong môi trường Kubernetes.",
+    "Phát cảnh báo khi tài nguyên mạng hoặc CPU vượt ngưỡng an toàn.",
+    "Thu thập và phân tích dữ liệu lưu lượng mạng theo thời gian thực cho các dịch vụ lớn."
+  ],
+  "ideas": [
+    "Kết hợp với Grafana để tạo dashboard tùy chỉnh cho doanh nghiệp.",
+    "Sử dụng Prometheus làm nền tảng cho các hệ thống phán đoán bảo trì dự báo.",
+    "Triển khai bộ сборщик metrics cho các thiết bị IoT rẽ rơi."
+  ],
+  "stars": 68624,
+  "starsToday": 66,
+  "language": "Go",
+  "topics": [
+    "monitoring",
+    "metrics",
+    "alerting",
+    "graphing",
+    "time-series",
+    "prometheus",
+    "hacktoberfest"
+  ],
+  "notePath": "notes/Database.md",
+  "createdAt": "2027-01-01T10:36:49.486Z"
+}
