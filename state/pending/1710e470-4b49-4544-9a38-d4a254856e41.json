@@ -1,0 +1,37 @@
+{
+  "id": "1710e470-4b49-4544-9a38-d4a254856e41",
+  "repo": "hatchet-dev/hatchet",
+  "url": "https://github.com/hatchet-dev/hatchet",
+  "category": "Microservices",
+  "summary": "Hatchet là engine điều phối cho tác vụ nền và AI agents, cung cấp thực thi workflow bền vững trên hệ thống phânributed bằng Go.",
+  "usecases": [
+    "Quản lý và thực thi các tác vụ nền dài hạn cho ứng dụng AI (ví dụ: xử lý dữ liệu, gọi API bên ngoài).",
+    "Koordinasikan workflow phức tạp giữa các microservice trong hệ thống phânributed.",
+    "Tạo các AI agent có khả năng nhớ trạng thái và thực hiện tác vụ liên tục mà không mất context."
+  ],
+  "ideas": [
+    "Xây dựng nền tảng orchestrator cho các AI workflows phức tạp, kết hợp với LangChain hoặc các framework AI khác.",
+    "Tạo hệ thống tác vụ định kỳ và xử lý dữ liệu lớn (ETL) bền vững mà không lo mất trạng thái.",
+    "Kết hợp Hatchet với các dịch vụ đám mây (AWS, GCP) để tạo các durablen workflows cho serverless functions."
+  ],
+  "stars": 8775,
+  "starsToday": 35,
+  "language": "Go",
+  "topics": [
+    "event-driven",
+    "golang",
+    "workflow-engine",
+    "distributed",
+    "distributed-systems",
+    "fastapi",
+    "nodejs",
+    "python",
+    "queue",
+    "typescript",
+    "concurrency",
+    "dag",
+    "durable-execution"
+  ],
+  "notePath": "notes/Microservices.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}

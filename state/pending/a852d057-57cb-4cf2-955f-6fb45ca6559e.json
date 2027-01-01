@@ -1,0 +1,44 @@
+{
+  "id": "a852d057-57cb-4cf2-955f-6fb45ca6559e",
+  "repo": "nocobase/nocobase",
+  "url": "https://github.com/nocobase/nocobase",
+  "category": "Developer Tool",
+  "summary": "NocoBase là nền tảng mã nguồn mở để xây dựng phần mềm doanh nghiệp với AI, tích hợp xác thực, quản lý tổ chức và các tính năng quy trình để phát triển ứng dụng nội bộ nhanh chóng.",
+  "usecases": [
+    "Xây dựng nhanh dashboard quản trị nội bộ và hệ thống CRM cho doanh nghiệp",
+    "Tạo ứng dụng quản lý quy trình làm việc (workflow) và nội bộ tools tùy chỉnh",
+    "Phát triển ứng dụng quản lý dữ liệu khách hàng với khả năng AI governance"
+  ],
+  "ideas": [
+    "Sử dụng làm nền tảng cho AI agents tự quản lý và thực hiện tác vụ doanh nghiệp",
+    "Kết hợp với mô hình LLM để tự động tạo giao diện admin và quy trình dựa trên yêu cầu ngôn ngữ tự nhiên",
+    "Triển khai platform internal-tool cho startup muốn skip bước phát triển backend cơ bản"
+  ],
+  "stars": 25502,
+  "starsToday": 21,
+  "language": "TypeScript",
+  "topics": [
+    "no-code",
+    "low-code",
+    "internal-tools",
+    "admin-dashboard",
+    "workflows",
+    "crm",
+    "ai-governance",
+    "opencode",
+    "vibe-coding",
+    "workflow-engine",
+    "agent-harness",
+    "agent-orchestration",
+    "ai-tools",
+    "coding-agent",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "multi-agent",
+    "project-management",
+    "workflow-automation"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}

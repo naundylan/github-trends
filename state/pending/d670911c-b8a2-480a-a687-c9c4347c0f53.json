@@ -1,0 +1,35 @@
+{
+  "id": "d670911c-b8a2-480a-a687-c9c4347c0f53",
+  "repo": "withastro/astro",
+  "url": "https://github.com/withastro/astro",
+  "category": "Web Framework",
+  "summary": "Astro là framework web cho các website nội dung, nổi bật với islands architecture giúp tải chỉ component cần thiết, hỗ trợ nhiều framework frontend cùng lúc.",
+  "usecases": [
+    "Xây dựng blog cá nhân hoặc hội trường với tốc độ tải trang cực nhanh.",
+    "Phát triển trang marketing hoặc docs site với SEO tối ưu và gói client JS nhẹ.",
+    "Kết hợp nhiều framework frontend (React, Vue, Svelte) trong cùng một dự án."
+  ],
+  "ideas": [
+    "Xây dựng nền tảng CMS headless kết hợp Astro cho các blog/tin tức tốc độ cao.",
+    "Tích hợp Astro với các framework UI để tạo trải nghiệm app-like trên mạng tĩnh.",
+    "Sử dụng Astro cho các trang web đa ngôn ngữ với hiệu suất vượt trội trên toàn cầu."
+  ],
+  "stars": 65115,
+  "starsToday": 56,
+  "language": "TypeScript",
+  "topics": [
+    "static-site-generator",
+    "blog",
+    "islands",
+    "components",
+    "node",
+    "browser",
+    "server",
+    "hybrid",
+    "universal",
+    "astro",
+    "static"
+  ],
+  "notePath": "notes/Web-Framework.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}

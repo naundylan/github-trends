@@ -1,0 +1,23 @@
+{
+  "id": "0cdbb733-64bb-49ab-afbc-8b6fc46a3ede",
+  "repo": "storytold/gridcraft",
+  "url": "https://github.com/storytold/gridcraft",
+  "category": "Desktop App",
+  "summary": "GridCraft là một bảng tính mã nguồn mở viết hoàn toàn bằng Rust, cung cấp giao diện spreadsheet nhẹ và hiệu suất cao.",
+  "usecases": [
+    "Tính toán và trực quan hóa dữ liệu trong môi trường desktop",
+    "Tích hợp làm thư viện spreadsheet cho các dự án Rust khác",
+    "Phân tán xử lý spreadsheet trên hệ thống Rust hiện có"
+  ],
+  "ideas": [
+    "Biến GridCraft thành plugin VS Code để chỉnh sửa bảng tính trực tiếp trong editor",
+    "Kết hợp với AI để tự động phân tích và trực quan hóa dữ liệu từ spreadsheet",
+    "Triển khai làm spreadsheet server-side cho ứng dụng web real-time collaboration"
+  ],
+  "stars": 8532,
+  "starsToday": 31,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}

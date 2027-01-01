@@ -1,0 +1,44 @@
+{
+  "id": "f5e72056-9a1a-4ed2-8563-5087d998eab6",
+  "repo": "nexu-io/openmotion",
+  "url": "https://github.com/nexu-io/openmotion",
+  "category": "AI Agent/Automation",
+  "summary": "Tự động tạo motion graphics và chỉnh sửa video từ video tham chiếu, xuất cho các nền tảng xã hội với hỗ trợ 22 agent AI.",
+  "usecases": [
+    "Tạo nội dung video tự động cho TikTok, YouTube Shorts từ video nguồn",
+    "Sinh motion graphics theo phong cách brand kit cho marketing và quảng cáo",
+    "Chỉnh sửa video nhanh với các agent AI như Claude Code và Codex"
+  ],
+  "ideas": [
+    "Tạo storyboard tự động từ prompt text kết hợp với agent AI",
+    "Phát triển plugin cho nền tảng thương mại điện tử sinh video sản phẩm tự động",
+    "Kết hợp text-to-video với motion graphics cho nội giáo và training"
+  ],
+  "stars": 21874,
+  "starsToday": 103,
+  "language": "TypeScript",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "generative-ai",
+    "local-first",
+    "codex",
+    "deepseek-harness",
+    "dsh-plugin",
+    "mcp",
+    "motion-graphics",
+    "video-editing",
+    "video-generation",
+    "ai",
+    "animation",
+    "dsh",
+    "ffmpeg",
+    "html",
+    "typescript",
+    "javascript",
+    "openmotion"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}

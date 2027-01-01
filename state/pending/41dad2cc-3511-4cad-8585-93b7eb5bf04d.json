@@ -1,0 +1,35 @@
+{
+  "id": "41dad2cc-3511-4cad-8585-93b7eb5bf04d",
+  "repo": "thtbee/nectarlink",
+  "url": "https://github.com/thtbee/nectarlink",
+  "category": "Cross-platform Mobile",
+  "summary": "Kết nối Android với PC liền mạch, hỗ trợ chia sẻ tệp tin, thông báo và điều khiển giữa thiết bị, được thiết kế local-first với mã hóa end-to-end.",
+  "usecases": [
+    "Chia sẻ tệp tin giữa điện thoại và máy tính không cần trung tâm đám mây",
+    "Phản hồi thông báo và tin nhắn điện thoại trên giao diện máy tính",
+    "Điều khiển phát nhạc hoặc nhập text từ điện thoại lên máy tính"
+  ],
+  "ideas": [
+    "Tích hợp với ứng dụng văn phòng để chèn tệp tin nhanh qua điện thoại",
+    "Phát triển tính năng điều khiển Smart Home từ PC kết nối với điện thoại",
+    "Đồng bộ lịch và nhắc nhở giữa nhiều thiết bị"
+  ],
+  "stars": 11597,
+  "starsToday": 130,
+  "language": "Rust",
+  "topics": [
+    "android",
+    "jetpack-compose",
+    "kde-connect-features",
+    "kotlin",
+    "phone-link",
+    "qt",
+    "rust",
+    "windows",
+    "localsend",
+    "linux",
+    "macos"
+  ],
+  "notePath": "notes/Cross-platform-Mobile.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}

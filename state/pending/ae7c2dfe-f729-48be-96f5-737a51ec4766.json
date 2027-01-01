@@ -1,0 +1,44 @@
+{
+  "id": "ae7c2dfe-f729-48be-96f5-737a51ec4766",
+  "repo": "soxoj/maigret",
+  "url": "https://github.com/soxoj/maigret",
+  "category": "Security/Pentest",
+  "summary": "Một công cụ OSINT thu thập dossier cá nhân theo username từ hơn 30K website, dùng để truy cứu thông tin và phân tích chân dung số trên mạng.",
+  "usecases": [
+    "Tuyển dụng: kiểm tra lịch sử hoạt động và sự hiện diện online của ứng viên qua username.",
+    "An ninh mạng: theo dõi và thu thập thông tin về mục tiêu cho mục đích kiểm tra bảo mật.",
+    "Phát hiện gian lận: xác minh tính xác thực của người dùng trên nhiều nền tảng."
+  ],
+  "ideas": [
+    "Kết hợp với các công cụ phishing giáo dục để cảnh báo nguy cơ lộ thông tin.",
+    "Phát triển plugin cho browser hiển thị bảo mật username khi đăng nhập.",
+    "Sử dụng trong nghiên cứu xã hội số để theo dõi lưu đồ di động của cộng đồng."
+  ],
+  "stars": 42968,
+  "starsToday": 152,
+  "language": "Python",
+  "topics": [
+    "osint",
+    "social-network",
+    "identification",
+    "socmint",
+    "sherlock",
+    "investigation",
+    "python",
+    "python3",
+    "open-source",
+    "cybersecurity",
+    "scraping",
+    "osint-python",
+    "redteam",
+    "osint-framework",
+    "cli",
+    "reconnaissance",
+    "infosec",
+    "pentesting",
+    "information-gathering",
+    "username"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}

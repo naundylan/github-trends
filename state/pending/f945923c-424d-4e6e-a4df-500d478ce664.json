@@ -1,0 +1,30 @@
+{
+  "id": "f945923c-424d-4e6e-a4df-500d478ce664",
+  "repo": "schlagmichdoch/PairDrop",
+  "url": "https://github.com/schlagmichdoch/PairDrop",
+  "category": "Web Frontend",
+  "summary": "Ứng dụng web cross-platform (PWA) cho phép truyền tệp giữa các thiết bị trên cùng mạng không cần cài đặt hoặc đăng ký tài khoản, sử dụng WebRTC và WebSockets.",
+  "usecases": [
+    "Chuyển nhanh tệp giữa laptop và desktop trong cùng mạng LAN cho công việc hoặc cá nhân.",
+    "Chia sẻ hình ảnh và video giữa điện thoại và máy tính mà không cần ứng dụng bên thứ ba.",
+    "Hỗ trợ truyền tệp trong môi trường làm việc từ xa hoặc học tập trực tuyến giữa các thiết bị khác nhau."
+  ],
+  "ideas": [
+    "Thêm hỗ trợ truyền tệ qua mạng Internet (thông qua signaling server) để chia sẻ tệp giữa các mạng khác nhau.",
+    "Tích hợp mã hóa end-to-end để đảm bảo an toàn khi truyền tệp nhạy cảm.",
+    "Phát triển plugin cho trình duyệt để dễ dàng bắt đầu chia sẻ tệp mà không cần mở ứng dụng riêng."
+  ],
+  "stars": 12148,
+  "starsToday": 10,
+  "language": "JavaScript",
+  "topics": [
+    "nodejs",
+    "pwa",
+    "webrtc",
+    "websockets",
+    "file-sharing",
+    "indexeddb"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "4f72b43e-bb76-4a90-9136-1911d674b19a",
+  "repo": "multica-ai/multica",
+  "url": "https://github.com/multica-ai/multica",
+  "category": "AI Agent/Automation",
+  "summary": "Là một không gian làm việc chung cho các coding agent, cho phép kết nối Antigravity, Claude Code, Codex và các agent khác vào một bảng chung, hỗ trợ self-hosting để tự động hóa quy trình phát triển phần mềm.",
+  "usecases": [
+    "Tự động hóa review code và phát triển phần mềm bằng nhiều AI agent cùng lúc.",
+    "Phòng làm chung cho team muốn phối hợp giữa các coding agent khác nhau.",
+    "Self-hosted workflow cho các công ty ưu tiên dữ liệu riêng tư."
+  ],
+  "ideas": [
+    "Kết hợp với CI/CD để tự động chạy các agent phát triển code trên mỗi commit.",
+    "Tạo dashboard quản lý tiến độ nhiều agent cùng một dự án.",
+    "Sử dụng làm nền tảng cho các AI assistant cá nhân hóa trong môi trường lập trình."
+  ],
+  "stars": 62617,
+  "starsToday": 165,
+  "language": "Go",
+  "topics": [],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-01T01:49:16.199Z"
+}
