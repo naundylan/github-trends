@@ -1,0 +1,44 @@
+{
+  "id": "235b8f19-a120-41aa-8998-e98a12e0c104",
+  "repo": "Kaos599/Maglev",
+  "url": "https://github.com/Kaos599/Maglev",
+  "category": "Mobile (iOS/Android)",
+  "summary": "Maglev là ứng dụng Android toàn diện kết hợp torrent client, download manager và video downloader, hỗ trợ tải từ YouTube, Instagram, X và 50+ nguồn khác, tự động fetch phụ đề, quản RSS và duyệt ad-free mà không cần tài khoản.",
+  "usecases": [
+    "Tải video và nhạc từ YouTube hoặc Instagram Reels để xem ngoại tuyến trên thiết bị Android.",
+    "Quản lý và tải torrent trực tiếp trên điện thoại với khả năng pause/resume và fetch phụ đề tự động.",
+    "Thay thế ứng dụng quản lý download thương mại như 1DM hoặc Seal với giao diện ad-free và mã nguồn mở."
+  ],
+  "ideas": [
+    "Thêm tính năng chuyển đổi định dạng video và nén trực tiếp trong ứng dụng.",
+    "Tích hợp API đa nền tảng để đồng bộ lịch tải giữa Android và desktop.",
+    "Xây dựng chế độ 'Smart Download' sử dụng AI để lọc và tải nội dung theo sở thích người dùng."
+  ],
+  "stars": 2263,
+  "starsToday": 97,
+  "language": "TypeScript",
+  "topics": [
+    "android",
+    "torrent-client",
+    "video-downloader",
+    "torrent-search",
+    "1dm-alternative",
+    "subtitle-downloader",
+    "instagram-reels-downloader",
+    "twitter-video-downloader",
+    "youtube-downloader",
+    "adblock",
+    "bittorrent",
+    "bittorrent-client",
+    "download-manager",
+    "idm-alternative",
+    "magnet",
+    "obtainium",
+    "seal-alternative",
+    "subtitles",
+    "torrent",
+    "torrent-downloader"
+  ],
+  "notePath": "notes/Mobile-iOS-Android.md",
+  "createdAt": "2027-01-01T19:22:23.936Z"
+}

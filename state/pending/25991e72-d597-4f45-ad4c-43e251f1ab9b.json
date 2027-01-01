@@ -1,0 +1,41 @@
+{
+  "id": "25991e72-d597-4f45-ad4c-43e251f1ab9b",
+  "repo": "zhayujie/CowAgent",
+  "url": "https://github.com/zhayujie/CowAgent",
+  "category": "AI Agent/Automation",
+  "summary": "Open-source personal AI assistant & Agent Harness lên kế hoạch tác vụ, chạy công cụ và kỹ năng, tự tiến hóa với bộ nhớ và kiến thức, hỗ trợ đa-agent, đa-mô hình, đa-kênh.",
+  "usecases": [
+    "Tự động hóa tác vụ cá nhân như quản lý lịch, gửi email, trích xuất dữ liệu thông qua lệnh đơn lẻ.",
+    "Triển khai đa-agent cho ứng dụng hỗ trợ khách tự động, nghiên cứu dữ liệu hoặc đồng tác giả code.",
+    "Tích hợp với nhiều LLM (OpenAI, Claude, DeepSeek, v.v.) để tạo hệ thống AI linh hoạt cho nhiều trường hợp sử dụng."
+  ],
+  "ideas": [
+    "Kết hợp với cơ sở dữ liệu vector để agent truy cứu thông tin thực thời và thực hiện tác vụ dựa trên ngữ cảnh.",
+    "Phát triển plugin cho nền tảng chat như WeChat, Slack hoặc Discord để agent hoạt động trực tiếp trong hội thoại.",
+    "Tạo hệ thống tự học cải thiện (self-evolving) bằng cách ghi lại lịch sử tác vụ và suggestions để tinh chỉnh hiệu suất sau này."
+  ],
+  "stars": 48668,
+  "starsToday": 35,
+  "language": "Python",
+  "topics": [
+    "openai",
+    "ai",
+    "llm",
+    "ai-agent",
+    "deepseek",
+    "mcp",
+    "skills",
+    "claude",
+    "openclaw",
+    "chatgpt-on-wechat",
+    "harness",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cowagent",
+    "multi-agent",
+    "personal-agent"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-01T19:22:23.937Z"
+}

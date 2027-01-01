@@ -1,0 +1,23 @@
+{
+  "id": "05889a49-2b4c-464c-9778-17222c38414f",
+  "repo": "dgreenheck/ez-tree",
+  "url": "https://github.com/dgreenheck/ez-tree",
+  "category": "Web Frontend",
+  "summary": "Thư viện JavaScript tạo cây 3D procedural qua Three.js, phù hợp cho hiệu ứng thị giác và trải nghiệm tương tác trên web.",
+  "usecases": [
+    "Tạo cảnh rừng 3D cho game web hoặc trải nghiệm tương tác",
+    "Thiết kế nền màn hình hoặc hiệu ứng nền cho website",
+    "Phát biểu đồ học hoặc trực quan hóa cấu trúc dữ liệu dạng cây"
+  ],
+  "ideas": [
+    "Sử dụng trong portfolio cá nhân để hiển thị kỹ năng Three.js",
+    "Kết hợp với dữ liệu thời tiết để tạo cây thay đổi mùa",
+    "Triển khai trên WebGL viewer cho các dự án kiến trúc hoặc môi trường ảo"
+  ],
+  "stars": 2004,
+  "starsToday": 38,
+  "language": "JavaScript",
+  "topics": [],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2027-01-01T19:22:23.937Z"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "65a14a42-9fc9-4e98-9e8f-0b4fb267af9e",
+  "repo": "hatchet-dev/hatchet",
+  "url": "https://github.com/hatchet-dev/hatchet",
+  "category": "AI Agent/Automation",
+  "summary": "Động cơ phối cho tác vụ nền, AI agents và workflow bền vững, viết bằng Go để đảm bảo thực thi nhiệm vụ phân tán và có độ tin cậy cao.",
+  "usecases": [
+    "Quản lý vòng đời tác vụ cho ứng dụng AI, đảm bảo thực thi liên tục même khi server restart.",
+    "Koordinasikan các tác vụ nền phức tạp trong kiến trúc microservices.",
+    "Triển khai workflow bền vững cho các ứng dụng cần độ tin cậy cao như xử lý thanh toán hoặc gửi email."
+  ],
+  "ideas": [
+    "Kết hợp với LangChain/LlamaIndex để quản lý memory và các agent AI có trạng thái.",
+    "Sử dụng làm nền tảng cho hệ thống ticketing tự động hoặc xử lý dữ liệu thời gian thực.",
+    "Triển khai orchestrator cho các thiết bị edge computing trong IoT."
+  ],
+  "stars": 9052,
+  "starsToday": 313,
+  "language": "Go",
+  "topics": [
+    "event-driven",
+    "golang",
+    "workflow-engine",
+    "distributed",
+    "distributed-systems",
+    "fastapi",
+    "nodejs",
+    "python",
+    "queue",
+    "typescript",
+    "concurrency",
+    "dag",
+    "durable-execution"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-01T19:22:23.936Z"
+}

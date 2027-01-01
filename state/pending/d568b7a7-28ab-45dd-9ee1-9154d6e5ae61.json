@@ -1,0 +1,23 @@
+{
+  "id": "d568b7a7-28ab-45dd-9ee1-9154d6e5ae61",
+  "repo": "s1dashu/quiet-md",
+  "url": "https://github.com/s1dashu/quiet-md",
+  "category": "Note-taking/Knowledge Management",
+  "summary": "Quiet là ứng dụng ghi chú nhẹ, mã nguồn mở viết bằng Rust, cung cấp trải nghiệm native trên macOS, Windows và Linux, lưu dữ liệu dưới dạng file văn bản đơn giản mà người dùng sở hữu, kèm tính năng đồng bộ tự-host tùy chọn phù hợp cho cả người và agent.",
+  "usecases": [
+    "Ghi chú cá nhân an toàn với dữ liệu nằm hoàn toàn trên thiết bị của bạn.",
+    "Kết hợp với agent/automation để đọc/ghi dữ liệu ghi chú theo chương trình.",
+    "Sử dụng làm hệ thống ghi chú cho workflow đa nền tảng mà không phụ thuộc cloud."
+  ],
+  "ideas": [
+    "Tích hợp với LLM cục bộ để tạo tóm tắt hoặc phân loại ghi chú tự động.",
+    "Phát triển plugin cho VS Code để sync ghi chú giữa Quiet và editor.",
+    "Xây dựng giao diện web nhẹ để xem ghi chú qua trình duyệt mà vẫn giữ file gốc trên đĩa."
+  ],
+  "stars": 5411,
+  "starsToday": 190,
+  "language": "Rust",
+  "topics": [],
+  "notePath": "notes/Note-taking-Knowledge-Management.md",
+  "createdAt": "2027-01-01T19:22:23.936Z"
+}

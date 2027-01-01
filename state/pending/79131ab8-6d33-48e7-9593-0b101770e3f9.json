@@ -1,0 +1,26 @@
+{
+  "id": "79131ab8-6d33-48e7-9593-0b101770e3f9",
+  "repo": "TecharoHQ/anubis",
+  "url": "https://github.com/TecharoHQ/anubis",
+  "category": "Security/Pentest",
+  "summary": "Dự án Go phân tích yêu cầu HTTP để phát hiện và chặn crawler AI, tăng bảo mật cho ứng dụng web.",
+  "usecases": [
+    "Chặn crawler AI không mong muốn truy cập API",
+    "Bảo vệ tài nguyên nội dung khỏi scrape tự động",
+    "Giảm tải server bằng cách lọc request trước khi xử lý"
+  ],
+  "ideas": [
+    "Kết hợp với firewall để chặn theo địa chỉ IP đáng ngờ",
+    "Phát triển plugin cho các framework web phổ biến để bảo vệ tự động",
+    "Sử dụng để theo dõi và phân tích hành vi crawler để cải thiện bảo mật"
+  ],
+  "stars": 25440,
+  "starsToday": 40,
+  "language": "Go",
+  "topics": [
+    "defense",
+    "security"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2027-01-01T19:22:23.937Z"
+}

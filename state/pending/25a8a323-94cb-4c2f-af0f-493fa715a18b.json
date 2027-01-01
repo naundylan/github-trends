@@ -1,0 +1,23 @@
+{
+  "id": "25a8a323-94cb-4c2f-af0f-493fa715a18b",
+  "repo": "stanfordnlp/dspy",
+  "url": "https://github.com/stanfordnlp/dspy",
+  "category": "AI/LLM",
+  "summary": "DSPy: framework cho phép lập trình chứ không phải prompt cho ngôn ngữ mô hình, tự động tối ưu hóa pipeline LM thông qua code thay vì thủ công prompt engineering.",
+  "usecases": [
+    "Tự động xây dựng và tối ưu hóa pipeline trích xuất thông tin, phân loại hoặc trả lời câu hỏi cho ứng dụng doanh nghiệp.",
+    "Giảm thiểu thời gian và kỹ năng cần thiết cho prompt engineering trong dự án nghiên cứu hoặc sản xuất liên quan đến LM.",
+    "Cho phép tái sử dụng và modular hóa các thành phần LM trong các dự án đa dạng mà không cần viết lại prompt."
+  ],
+  "ideas": [
+    "Kết hợp DSPy với Retrieval-Augmented Generation (RAG) để tạo hệ thống trả lời câu hỏi thông minh tự động điều chỉnh tham số LM.",
+    "Sử dụng DSPy để phát triển tác vụ đa-step reasoning trong tự động hóa quy trình làm việc (workflow automation).",
+    "Áp dụng DSPy trong giáo dục hoặc nghiên cứu để dễ dàng thử nghiệm và so sánh nhiều architecture LM khác nhau một cách khoa học."
+  ],
+  "stars": 40019,
+  "starsToday": 34,
+  "language": "Python",
+  "topics": [],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2027-01-01T19:22:23.937Z"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "f3179edc-508f-4b1e-a72e-c35246a53ef4",
+  "repo": "PavelDoGreat/WebGL-Fluid-Simulation",
+  "url": "https://github.com/PavelDoGreat/WebGL-Fluid-Simulation",
+  "category": "Web Frontend",
+  "summary": "WebGL-Fluid-Simulation là một demo tương tác trong trình duyệt sử dụng WebGL để mô phỏng dòng chảy chất lỏng real-time, hỗ trợ cả thiết bị di động.",
+  "usecases": [
+    "Trang web giới thiệu sản phẩm hoặc nghệ thuật tương tác",
+    "Học tập và nghiên cứu về đồ họa máy tính và tính toán trên GPU",
+    "Tích hợp vào game hoặc simulation để tạo hiệu ứng môi trường như nước, khói"
+  ],
+  "ideas": [
+    "Kết hợp với Web Audio để tạo trải nghiệm đa cảm",
+    "Phát triển thành công cụ giáo dục trực quan cho bài toán vật lý",
+    "Sử dụng làm benchmark hiệu suất GPU trên các trình duyệt khác"
+  ],
+  "stars": 17177,
+  "starsToday": 40,
+  "language": "JavaScript",
+  "topics": [
+    "fluid",
+    "webgl",
+    "simulation",
+    "gpu",
+    "navier-stokes"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2027-01-01T19:22:23.937Z"
+}

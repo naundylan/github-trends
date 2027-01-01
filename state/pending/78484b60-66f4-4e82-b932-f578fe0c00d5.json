@@ -1,0 +1,37 @@
+{
+  "id": "78484b60-66f4-4e82-b932-f578fe0c00d5",
+  "repo": "CherryHQ/cherry-studio",
+  "url": "https://github.com/CherryHQ/cherry-studio",
+  "category": "AI Agent/Automation",
+  "summary": "CherryStudio là một workspace mã nguồn mở cho AI đa mô hình, cho phép tạo và quản lý các AI agent với Skills, MCP và khả năng sử dụng máy tính, hỗ trợ tự động hóa quy trình và trò chuyện đa mô hình.",
+  "usecases": [
+    "Tự động hóa tác vụ lặp đi lặp lại trong công việc thông qua AI agents",
+    "Xây dựng trợ lý cá nhân có thể tương tác với ứng dụng desktop và browser",
+    "Tích hợp nhiều LLM vào quy trình làm việc cho các dự án phức tạp"
+  ],
+  "ideas": [
+    "Kết hợp agent với cơ sở dữ liệu riêng để tạo trợ lý có ngữ cảnh dài",
+    "Sử dụng làm nền tảng cho tự động test và debug code",
+    "Triển khai trên thiết bị cục bộ (local-ai) để đảm bảo quyền riêng tư trong môi trường doanh nghiệp"
+  ],
+  "stars": 55056,
+  "starsToday": 43,
+  "language": "TypeScript",
+  "topics": [
+    "agent-workspace",
+    "ai-workspace",
+    "agent-skills",
+    "mcp-client",
+    "computer-use",
+    "mcp",
+    "ai-automation",
+    "workflow-automation",
+    "ai-assistant",
+    "ai-chat",
+    "browser-use",
+    "llm-client",
+    "local-ai"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-01T19:22:23.937Z"
+}
