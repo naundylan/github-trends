@@ -1,0 +1,27 @@
+{
+  "id": "7fc90382-7b4d-4749-8e8b-4a19193a65ad",
+  "repo": "paper-design/shaders",
+  "url": "https://github.com/paper-design/shaders",
+  "category": "Web Frontend",
+  "summary": "Thư viện shader zero-dependency cho React/WebGL, có thể cài đặt từ npm hoặc thiết kế trực tiếp trong Paper cho hiệu ứng đồ họa trên web.",
+  "usecases": [
+    "Thêm hiệu ứng hình ảnh động và shader cho ứng dụng web React.",
+    "Tạo nền động hoặc hiệu ứng trực quan cho game web và trải nghiệm người dùng.",
+    "Sử dụng trong thiết kế interactive canvas cho các bài trình bày hoặc portfolio online."
+  ],
+  "ideas": [
+    "Tích hợp shader vào hệ thống design system để tùy biến chủ đề trực quan cho sản phẩm web.",
+    "Phát triển thư viện shader tương tác cho mục đích giáo dục học WebGL.",
+    "Kết hợp với AI để tạo tự động shader dựa trên mô tả văn bản."
+  ],
+  "stars": 4386,
+  "starsToday": 17,
+  "language": "TypeScript",
+  "topics": [
+    "react",
+    "shaders",
+    "webgl"
+  ],
+  "notePath": "notes/Web-Frontend.md",
+  "createdAt": "2027-01-02T09:50:32.950Z"
+}

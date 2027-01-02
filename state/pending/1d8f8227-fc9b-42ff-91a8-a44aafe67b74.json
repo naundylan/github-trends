@@ -1,0 +1,38 @@
+{
+  "id": "1d8f8227-fc9b-42ff-91a8-a44aafe67b74",
+  "repo": "evcc-io/evcc",
+  "url": "https://github.com/evcc-io/evcc",
+  "category": "Embedded/IoT",
+  "summary": "Hệ thống sạc thông minh cho xe điện, tích hợp năng lượng mặt trời, pin và tường sạc, tự động hóa quy trình sạc dựa trên điều kiện năng lượng.",
+  "usecases": [
+    "Sạc xe điện tự động khi năng lượng mặt trời dư hoặc giá điện thấp.",
+    "Giám sát và điều khiển tường sạc qua MQTT/Modbus từ giao diện Home Assistant.",
+    "Cân bằng tải giữa nhiều xe điện và thiết bị gia đình để tối ưu chi phí điện."
+  ],
+  "ideas": [
+    "Kết hợp dự báo thời tiết để điều chỉnh lịch sạc và dự trữ năng lượng.",
+    "Tích hợp trợ lý giọng nói để điều khiển sạc bằng giọng nói.",
+    "Tự động chuyển đổi nguồn sạc giữa lưới và pin dự phòng dựa trên mức dự báo."
+  ],
+  "stars": 7813,
+  "starsToday": 2,
+  "language": "Go",
+  "topics": [
+    "mqtt",
+    "golang",
+    "pv",
+    "wallbox",
+    "emobility",
+    "charger",
+    "home-automation",
+    "modbus",
+    "sunspec",
+    "ocpp",
+    "eebus",
+    "semp",
+    "battery",
+    "solar"
+  ],
+  "notePath": "notes/Embedded-IoT.md",
+  "createdAt": "2027-01-02T09:50:32.950Z"
+}

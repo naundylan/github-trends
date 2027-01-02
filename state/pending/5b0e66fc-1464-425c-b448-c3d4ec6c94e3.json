@@ -1,0 +1,44 @@
+{
+  "id": "5b0e66fc-1464-425c-b448-c3d4ec6c94e3",
+  "repo": "4gray/iptvnator",
+  "url": "https://github.com/4gray/iptvnator",
+  "category": "Desktop App",
+  "summary": "Ứng dụng phát IPTV đa nền tảng với hỗ trợ playlist m3u/m3u8, hướng dẫn TV, xem lại và chế độ yêu thích, được xây dựng trên Electron.",
+  "usecases": [
+    "Xem livestream TV trực tiếp trên desktop Linux, macOS và Windows.",
+    "Quản lý và phát playlist IPTV cá nhân với tính năng favorites và EPG.",
+    "Chạy như PWA hoặc Snap trên ChromeOS và hệ điều hành nhẹ."
+  ],
+  "ideas": [
+    "Kết hợp AI để gợi ý kênh TV dựa trên lịch sử xem và sở thích thể loại.",
+    "Thêm tính năng điều khiển bằng giọng nói để điều hướng và tìm kiếm nội dung.",
+    "Phát triển phiên Smart TV để đồng bộ dữ liệu kênh qua đám mây."
+  ],
+  "stars": 8291,
+  "starsToday": 17,
+  "language": "TypeScript",
+  "topics": [
+    "iptv",
+    "pwa",
+    "chromeos",
+    "tv",
+    "m3u",
+    "m3u8",
+    "iptv-player",
+    "electron",
+    "linux",
+    "player",
+    "snap",
+    "macos",
+    "player-video",
+    "video",
+    "iptv-player-application",
+    "iptv-m3u",
+    "playlist",
+    "epg",
+    "fair-source",
+    "xtream-codes"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2027-01-02T09:50:32.950Z"
+}

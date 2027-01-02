@@ -1,0 +1,44 @@
+{
+  "id": "6224d8b6-41d8-4916-852a-ebb3f0400039",
+  "repo": "rcourtman/Pulse",
+  "url": "https://github.com/rcourtman/Pulse",
+  "category": "Data Visualization",
+  "summary": "Dashboard giám sát real-time cho Proxmox VE, PBS, Docker, Kubernetes, TrueNAS và vSphere, với cảnh báo tự động về backup thất bại, đĩa đầy và trạng thái node.",
+  "usecases": [
+    "Homelab owner giám sát sức khỏe VM và container Proxmox từ xa.",
+    "IT admin nhận cảnh báo tức thời khi backup thất bại hoặc dung lượng đĩa đầy.",
+    "Quản lý dịch vụ (MSP) kiểm soát nhiều môi trường Proxmox/vSphere trên một dashboard tập trung."
+  ],
+  "ideas": [
+    "Tích hợp AI để dự đoán sự cố đĩa và cảnh báo sớm.",
+    "Phát triển ứng dụng di động compagnon để theo dõi trạng thái node trên đi lại.",
+    "Kết nối với hệ thống tự động hóa nhà thông minh để thực hiện hành động khi node offline."
+  ],
+  "stars": 7443,
+  "starsToday": 7,
+  "language": "Go",
+  "topics": [
+    "monitoring",
+    "proxmox",
+    "alerts",
+    "docker",
+    "docker-monitoring",
+    "go",
+    "homelab",
+    "infrastructure-monitoring",
+    "proxmox-backup-server",
+    "proxmox-mail-gateway",
+    "proxmox-ve",
+    "self-hosted",
+    "typescript",
+    "webhooks",
+    "ai",
+    "dashboard",
+    "kubernetes",
+    "truenas",
+    "vsphere",
+    "msp"
+  ],
+  "notePath": "notes/Data-Visualization.md",
+  "createdAt": "2027-01-02T09:50:32.950Z"
+}

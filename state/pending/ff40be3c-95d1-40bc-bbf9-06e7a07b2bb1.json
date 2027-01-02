@@ -1,0 +1,44 @@
+{
+  "id": "ff40be3c-95d1-40bc-bbf9-06e7a07b2bb1",
+  "repo": "awarexone/Agentic-Bug-Hunter",
+  "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
+  "category": "Security/Pentest",
+  "summary": "Bộ công cụ tìm lỗi bảo mật bằng AI, hoạt động với hoặc không cần đăng ký, hỗ trợ quét lỗ hổng, recon và scanner cho bug bounty và penetration testing.",
+  "usecases": [
+    "Tự động quét và báo cáo lỗ hổng bảo mật cho các chương trình bug bounty trên HackerOne và Bugcrowd.",
+    "Thực hiện recon và thu thập thông tin OSINT cho mục đích penetration testing.",
+    "Phân tích và scanner lỗ hổng GraphQL/LLM với khả năng agentic AI."
+  ],
+  "ideas": [
+    "Kết hợp với LLM cục bộ để tạo ra một security assistant tự động cho developers.",
+    "Phát triển plugin cho IDE để cảnh báo lỗ hổng khi code.",
+    "Tạo dashboard tổng hợp kết quả quét từ nhiều nguồn vào một nơi."
+  ],
+  "stars": 6476,
+  "starsToday": 19,
+  "language": "Python",
+  "topics": [
+    "ai-security",
+    "bug-bounty",
+    "bugcrowd",
+    "claude-ai",
+    "ethical-hacking",
+    "hackerone",
+    "penetration-testing",
+    "recon",
+    "vulnerability-scanner",
+    "claude-code",
+    "hacking-tool",
+    "agentic-ai",
+    "appsec",
+    "graphql-security",
+    "llm-security",
+    "mcp",
+    "osint",
+    "python",
+    "red-team",
+    "security-tools"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2027-01-02T09:50:32.949Z"
+}
