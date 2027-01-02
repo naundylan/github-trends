@@ -1,0 +1,39 @@
+{
+  "id": "36b876bf-c316-447c-a565-ffdc00de7bfd",
+  "repo": "jub0t/Concat",
+  "url": "https://github.com/jub0t/Concat",
+  "category": "Desktop App",
+  "summary": "Phần mềm chỉnh sửa video mã nguồn mở kiểu CapCut, viết bằng Rust với hỗ trợ ffmpeg, MCP, voice cloning và chế độ offline-first.",
+  "usecases": [
+    "Chỉnh sửa video local không cần internet (offline-first).",
+    "Tự động hóa tạo video cho YouTube Shorts với các hiệu ứng AI.",
+    "Tích hợp voice cloning và model-context-protocol cho các dự án tự động hóa video."
+  ],
+  "ideas": [
+    "Kết hợp với các nền tảng tự động tạo video AI để tạo luồng làm việc chỉnh sửa hoàn toàn tự động.",
+    "Phát triển plugin cho các trình duyệt để trực tiếp export video sang Concat.",
+    "Sử dụng MCP để kết nối nhiều mô hình AI tạo nội dung cùng một dự án video."
+  ],
+  "stars": 31421,
+  "starsToday": 271,
+  "language": "Rust",
+  "topics": [
+    "free-video-editor",
+    "non-linear-editor",
+    "open-source-video-editor",
+    "video-editing-software",
+    "video-editing",
+    "video-editing-automation",
+    "video-editing-tools",
+    "video-editor",
+    "ffmpeg",
+    "model-context-protocol",
+    "voice-cloning",
+    "offline-first",
+    "self-hosted",
+    "youtube-shorts",
+    "youtube-automation"
+  ],
+  "notePath": "notes/Desktop-App.md",
+  "createdAt": "2027-01-02T01:49:07.242Z"
+}

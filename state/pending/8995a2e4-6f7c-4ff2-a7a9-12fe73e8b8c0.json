@@ -1,0 +1,36 @@
+{
+  "id": "8995a2e4-6f7c-4ff2-a7a9-12fe73e8b8c0",
+  "repo": "GetStream/Agents",
+  "url": "https://github.com/GetStream/Agents",
+  "category": "AI Agent/Automation",
+  "summary": "Một backend dựa Go để xây dựng nhanh chóng các agent text, voice và video với SDKs, bộ nhớ liên tục và hỗ trợ telephony.",
+  "usecases": [
+    "Prototyping nhanh các agent voice hỗ trợ cho tự động hỗ trợ khách hàng.",
+    "Xây dựng ứng dụng AI chủ quyền với bộ nhớ liên tục và sandbox an toàn.",
+    "Triển khai agent đa phương thức text + vision + video với streaming thời gian thực."
+  ],
+  "ideas": [
+    "Kết hợp với RAG để cung cấp kiến thức chuyên cho agent.",
+    "Tạo nền tảng AI chủ quyền self-hosted thay thế các API thương mại.",
+    "Kết hợp với IoT để điều khiển tự động nhà thông minh bằng giọng nói."
+  ],
+  "stars": 8322,
+  "starsToday": 24,
+  "language": "Go",
+  "topics": [
+    "ai",
+    "ai-agents",
+    "vision-ai",
+    "voice-ai",
+    "video-agents",
+    "agentic-ai",
+    "agents",
+    "realtime",
+    "stt",
+    "tts",
+    "video-ai",
+    "sovereign-ai"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-02T01:49:07.242Z"
+}

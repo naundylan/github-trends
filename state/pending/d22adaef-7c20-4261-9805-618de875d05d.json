@@ -1,0 +1,30 @@
+{
+  "id": "d22adaef-7c20-4261-9805-618de875d05d",
+  "repo": "shadow1ng/fscan",
+  "url": "https://github.com/shadow1ng/fscan",
+  "category": "Security/Pentest",
+  "summary": "Công cụ quét bảo mật nội mạng toàn diện cho phép quét lỗ hổng tự động một phím, hỗ trợ quét dịch vụ và lỗ hổng trong mạng nội địa.",
+  "usecases": [
+    "Quét bảo mật định kỳ cho mạng nội doanh企业 để phát hiện dịch vụ và cổng mở không được phép",
+    "Tích hợp vào pipeline CI/CD để quét tự động trước khi deploy",
+    "Phát hiện và ánh xạ cấu trúc mạng nội mạng để quản lý tài sản"
+  ],
+  "ideas": [
+    "Tự động tạo báo cáo bảo mật định kỳ và gửi email cho đội ngũ quản trị",
+    "Kết hợp với threat intelligence feeds để enrich kết quả quét và phát hiện mối đe dọa mới",
+    "Phát triển module quét đám mây nội mạng riêng (internal cloud) với chính sách tùy chỉnh"
+  ],
+  "stars": 14995,
+  "starsToday": 21,
+  "language": "Go",
+  "topics": [
+    "fscan",
+    "scanner",
+    "scanning",
+    "sec",
+    "security-tools",
+    "security"
+  ],
+  "notePath": "notes/Security-Pentest.md",
+  "createdAt": "2027-01-02T01:49:07.243Z"
+}

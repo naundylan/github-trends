@@ -1,0 +1,34 @@
+{
+  "id": "65c5eebb-823a-4fc8-ba8c-f40a05c142e9",
+  "repo": "lucide-icons/lucide",
+  "url": "https://github.com/lucide-icons/lucide",
+  "category": "UI/Component Library",
+  "summary": "Lucide là thư viện icon open-source cung cấp 2000+ SVG nhất quán, dùng cho giao diện và dự án số.",
+  "usecases": [
+    "Sử dụng làm bộ icon cho giao diện web và ứng dụng di động.",
+    "Tích hợp vào React/Vue components để hiển thị icon nhất quán.",
+    "Thay thế icon thủ công trong tài liệu, bài thuyết trình hoặc đồ họa."
+  ],
+  "ideas": [
+    "Tạo bộ icon riêng cho thương hiệu dựa trên Lucide SVG.",
+    "Kết hợp với hệ thống thiết kế để đồng bộ icon giữa web, iOS, Android.",
+    "Sử dụng trong báo cáo trực quan bằng cách xuất SVG sang định dạng khác."
+  ],
+  "stars": 26944,
+  "starsToday": 30,
+  "language": "TypeScript",
+  "topics": [
+    "svgs",
+    "icons",
+    "feather-icons",
+    "figma",
+    "ui-design",
+    "ui-components",
+    "react",
+    "vue",
+    "svg",
+    "svg-icons"
+  ],
+  "notePath": "notes/UI-Component-Library.md",
+  "createdAt": "2027-01-02T01:49:07.242Z"
+}

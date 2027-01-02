@@ -1,0 +1,44 @@
+{
+  "id": "3277335d-8624-424e-bfd5-075acf903279",
+  "repo": "michael-denyer/pstack-claude",
+  "url": "https://github.com/michael-denyer/pstack-claude",
+  "category": "AI Agent/Automation",
+  "summary": "Bộ công cụ agent AI đa nền tảng tổng hợp các phiên bản pstack cho Claude, Codex, Gemini và các harness khác, cung cấp quy trình làm việc agent khắt khe với primitives từ Cursor.",
+  "usecases": [
+    "Tự động hóa code review và refactoring cho dự án lớn",
+    "Quản lý và điều khiển các workflow agent tùy chỉnh across nhiều LLM harness",
+    "Tích hợp với CLI để tự động tạo mã và sửa lỗi dựa trên yêu cầu agent"
+  ],
+  "ideas": [
+    "Phát triển plugin VS Code để điều khiển agent thông qua lệnh tự nhiên",
+    "Tạo dashboard theo dõi hiệu suất và chi phí các agent across different harness",
+    "Kết hợp với cơ sở dữ liệu kiến thức để agent có thể tham chiếu tài liệu nội bộ khi code"
+  ],
+  "stars": 5994,
+  "starsToday": 22,
+  "language": "JavaScript",
+  "topics": [
+    "agent-skills",
+    "agentic-ai",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "code-review",
+    "codex",
+    "gemini-cli",
+    "opencode",
+    "pstack",
+    "chatgpt",
+    "codex-cli",
+    "codex-plugin",
+    "codex-skills",
+    "agent-plugin",
+    "claude-plugin",
+    "muse-plugin",
+    "antigravity-skills"
+  ],
+  "notePath": "notes/AI-Agent-Automation.md",
+  "createdAt": "2027-01-02T01:49:07.242Z"
+}

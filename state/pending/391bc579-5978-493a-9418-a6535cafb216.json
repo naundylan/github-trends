@@ -1,0 +1,35 @@
+{
+  "id": "391bc579-5978-493a-9418-a6535cafb216",
+  "repo": "kingcharleslzy-ai/dsh-purge",
+  "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+  "category": "AI/LLM",
+  "summary": "Công cụ DeepSeek Harness dựa trên JavaScript để quản lý prompt, backup/restore, diagnostics và chống jailbreak/prompt-injection cho cộng đồng.",
+  "usecases": [
+    "Quản lý và backup prompt cho các ứng dụng DeepSeek, phòng chống mất dữ liệu.",
+    "Tự động rollback và khôi phục trạng thái sau khi test prompt injection/jailbreak.",
+    "Giám sát trạng thái host và diagnostics cho DeepSeek Harness trong môi trường sản xuất."
+  ],
+  "ideas": [
+    "Tích hợp vào pipeline CI/CD để tự động test và validate prompt safety trước khi deploy.",
+    "Xây dựng dashboard giám sát real-time cho nhiều instance DeepSeek cùng lúc.",
+    "Tạo chế độ multi-user collaboration với history versioning và conflict resolution cho prompt teams."
+  ],
+  "stars": 23933,
+  "starsToday": 246,
+  "language": "JavaScript",
+  "topics": [
+    "agent-tools",
+    "backup",
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "prompt-management",
+    "rollback",
+    "purge-community",
+    "jailbreak",
+    "prompt-injection"
+  ],
+  "notePath": "notes/AI-LLM.md",
+  "createdAt": "2027-01-02T01:49:07.242Z"
+}

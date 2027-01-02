@@ -1,0 +1,31 @@
+{
+  "id": "b92acd2f-4d22-40b9-bf76-229da2bbc8de",
+  "repo": "gorhill/uBlock",
+  "url": "https://github.com/gorhill/uBlock",
+  "category": "Developer Tool",
+  "summary": "uBlock Origin là trình mở rộng trình duyệt chặn quảng cáo và tracker hiệu quả, nhẹ và nhanh cho Chromium với Firefox.",
+  "usecases": [
+    "Chặn quảng cáo và tracker khi phát triển web để test trải nghiệm người dùng.",
+    "Bảo mật và riêng tư cho cá nhân khi duyệt web.",
+    "Tối ưu tốc độ tải trang bằng cách loại bỏ nội dung không cần thiết."
+  ],
+  "ideas": [
+    "Kết hợp với CSP để tạo môi trường test an toàn cho web app.",
+    "Phát triển bộ lọc tùy chỉnh để chặn các yếu tố độc hại trong nội dung doanh nghiệp.",
+    "Sử dụng trong môi trường IoT/hình thức hiển thị giới hạn để giảm tải dữ liệu."
+  ],
+  "stars": 70739,
+  "starsToday": 33,
+  "language": "JavaScript",
+  "topics": [
+    "ublock-origin",
+    "blocker",
+    "firefox",
+    "chromium",
+    "ublock",
+    "javascript",
+    "browser-extension"
+  ],
+  "notePath": "notes/Developer-Tool.md",
+  "createdAt": "2027-01-02T01:49:07.242Z"
+}

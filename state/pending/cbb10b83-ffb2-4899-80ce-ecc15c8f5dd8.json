@@ -1,0 +1,32 @@
+{
+  "id": "cbb10b83-ffb2-4899-80ce-ecc15c8f5dd8",
+  "repo": "github/awesome-copilot",
+  "url": "https://github.com/github/awesome-copilot",
+  "category": "Awesome List/Curated Resource",
+  "summary": "Một danh sách cộng đồng được curate các hướng dẫn, agent, kỹ năng và cấu hình để tận dụng tối đa khả năng của GitHub Copilot.",
+  "usecases": [
+    "Khám phá và chia sẻ các agent và kỹ năng Copilot tùy chỉnh.",
+    "Tối ưu hóa quy trình viết code bằng AI với các prompt do cộng đồng cung cấp.",
+    "Đóng góp vào công cụ AI nguồn mở trong các sự kiện như Hacktoberfest."
+  ],
+  "ideas": [
+    "Kết hợp cơ sở dữ liệu kiến thức chuyên ngành với Copilot thông qua các agent tùy chỉnh.",
+    "Xây dựng extension Copilot riêng cho doanh nghiệp nội bộ.",
+    "Sử dụng repo làm mẫu cho các danh sách công cụ AI khác."
+  ],
+  "stars": 42617,
+  "starsToday": 29,
+  "language": "JavaScript",
+  "topics": [
+    "ai",
+    "github-copilot",
+    "prompt-engineering",
+    "hacktoberfest",
+    "agent-skills",
+    "agents",
+    "awesome",
+    "custom-agents"
+  ],
+  "notePath": "notes/Awesome-List-Curated-Resource.md",
+  "createdAt": "2027-01-02T01:49:07.242Z"
+}
